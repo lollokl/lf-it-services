@@ -1,0 +1,171 @@
+---
+// Navigation - cinematic obsidian header with high contrast logo, multilingual switcher & mobile menu
+import Container from '@/components/Container.astro';
+import LanguageSwitcher from '@/components/LanguageSwitcher.astro';
+import { SITE } from '@/config/site';
+import { getRelativeLocaleUrl } from 'astro:i18n';
+
+export interface Props {
+  logo?: string;
+}
+
+const { logo = SITE.name } = Astro.props;
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+
+const navLabels = isEn
+  ? {
+      services: 'Services',
+      check: 'Quick Test',
+      launchOffer: 'Launch Offer',
+      work: 'Showcase',
+      about: 'About',
+      blog: 'Blog',
+      quote: 'Request a Quote',
+    }
+  : {
+      services: 'Leistungen',
+      check: 'Schnelltest',
+      launchOffer: 'Launch-Angebot',
+      work: 'Showcase',
+      about: 'Über mich',
+      blog: 'Blog',
+      quote: 'Angebot anfordern',
+    };
+
+const getHref = (hash: string) => {
+  return isEn ? `/en/${hash}` : `/${hash}`;
+};
+const homeHref = isEn ? '/en/' : '/';
+---
+
+<header id="navbar" class="sticky top-0 z-40 bg-background/90 backdrop-blur-lg border-b border-border/80 transition-colors duration-300" data-ps="src/components/Navigation.astro:dt8k87">
+  <nav class="py-3.5" data-ps="src/components/Navigation.astro:m59h3b">
+    <Container class="flex justify-between items-center">
+      <a href={homeHref} class="flex items-center gap-3 no-underline group" aria-label="LF IT Services Homepage" data-ps="src/components/Navigation.astro:kd8n5y">
+        <div class="h-10 w-10 rounded-lg bg-dark-background border border-dark-border flex items-center justify-center p-1.5 transition-colors group-hover:border-primary/50 shadow-sm" data-ps="src/components/Navigation.astro:gqvsde">
+          <img
+            src="https://pagesmith-cdn.com/59512783/images/logolfw-220.webp"
+            alt="LF IT Services"
+            width="220"
+            height="189"
+            class="h-7 w-auto object-contain"
+            loading="eager" data-ps="src/components/Navigation.astro:d4d69v" />
+        </div>
+        <span class="text-lg font-bold text-foreground tracking-tight group-hover:text-primary transition-colors" data-ps="src/components/Navigation.astro:i2om6g">
+          LF IT Services
+        </span>
+      </a>
+
+      <div class="flex items-center gap-4 lg:gap-6" data-ps="src/components/Navigation.astro:gqvsdc">
+        <div class="hidden md:flex gap-5 lg:gap-6 items-center" data-ps="src/components/Navigation.astro:gqvsdd">
+          <a href={getHref('#services')} class="text-sm font-medium text-muted-foreground no-underline hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:7vkjsb">{navLabels.services}</a>
+          <a href={isEn ? '/en/website-check' : '/website-check'} class="text-sm font-medium text-primary no-underline hover:text-primary-hover transition-colors flex items-center gap-1 font-semibold" data-ps="src/components/Navigation.astro:7vkjs_check">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" data-ps="src/components/Navigation.astro:i2om6i"></span>
+            {navLabels.check}
+          </a>
+          <a href={getHref('#launch-offer')} class="text-sm font-medium text-muted-foreground no-underline hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:7vkjsc">{navLabels.launchOffer}</a>
+          <a href={getHref('#work')} class="text-sm font-medium text-muted-foreground no-underline hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:7vkjsd">{navLabels.work}</a>
+          <a href={getHref('#about')} class="text-sm font-medium text-muted-foreground no-underline hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:7vkjse">{navLabels.about}</a>
+          <a href={getHref('#blog')} class="text-sm font-medium text-muted-foreground no-underline hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:7vkjsf">{navLabels.blog}</a>
+          
+          <!-- Language Switcher -->
+          <LanguageSwitcher />
+
+          <a href={getHref('#contact')} class="inline-flex items-center justify-center px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-semibold hover:bg-primary-hover transition-colors shadow-sm" data-ps="src/components/Navigation.astro:kd8n5z">
+            {navLabels.quote}
+          </a>
+        </div>
+
+        <div class="flex md:hidden items-center gap-2" data-ps="src/components/Navigation.astro:gqvsde">
+          <LanguageSwitcher />
+
+          <button
+            id="mobile-menu-button"
+            type="button"
+            class="p-2 text-foreground hover:text-primary transition-colors rounded-lg bg-surface border border-border"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            data-ps="src/components/Navigation.astro:5ds1"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </Container>
+  </nav>
+
+  <div
+    id="mobile-menu"
+    class="hidden md:hidden overflow-hidden bg-surface border-b border-border shadow-2xl"
+    role="navigation"
+    aria-label="Mobile navigation"
+    data-ps="src/components/Navigation.astro:gqvsde"
+  >
+    <nav class="flex flex-col py-5 px-6 gap-3" data-ps="src/components/Navigation.astro:m59h3a">
+      <a href={getHref('#services')} class="text-base font-medium text-muted-foreground py-2 hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:kd8n5y">{navLabels.services}</a>
+      <a href={isEn ? '/en/website-check' : '/website-check'} class="text-base font-semibold text-primary py-2 hover:text-primary-hover transition-colors" data-ps="src/components/Navigation.astro:kd8n5_check">{navLabels.check}</a>
+      <a href={getHref('#launch-offer')} class="text-base font-medium text-muted-foreground py-2 hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:kd8n5x">{navLabels.launchOffer}</a>
+      <a href={getHref('#work')} class="text-base font-medium text-muted-foreground py-2 hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:kd8n5w">{navLabels.work}</a>
+      <a href={getHref('#about')} class="text-base font-medium text-muted-foreground py-2 hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:kd8n5v">{navLabels.about}</a>
+      <a href={getHref('#blog')} class="text-base font-medium text-muted-foreground py-2 hover:text-foreground transition-colors" data-ps="src/components/Navigation.astro:kd8n5u">{navLabels.blog}</a>
+      <a href={getHref('#contact')} class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-primary text-primary-foreground font-semibold text-center hover:bg-primary-hover transition-colors" data-ps="src/components/Navigation.astro:kd8n5t">
+        {navLabels.quote}
+      </a>
+    </nav>
+  </div>
+</header>
+
+<script is:inline>
+  const navbar = document.getElementById('navbar');
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuIconOpen = document.getElementById('menu-icon-open');
+  const menuIconClose = document.getElementById('menu-icon-close');
+
+  function updateNavbar() {
+    if (window.scrollY > 40) {
+      navbar?.classList.add('shadow-lg', 'bg-background/95');
+    } else {
+      navbar?.classList.remove('shadow-lg');
+    }
+  }
+  window.addEventListener('scroll', updateNavbar, { passive: true });
+  updateNavbar();
+
+  function toggleMenu() {
+    const isOpen = !mobileMenu?.classList.contains('hidden');
+    if (isOpen) {
+      mobileMenu?.classList.add('hidden');
+      menuIconOpen?.classList.remove('hidden');
+      menuIconClose?.classList.add('hidden');
+      mobileMenuButton?.setAttribute('aria-expanded', 'false');
+    } else {
+      mobileMenu?.classList.remove('hidden');
+      menuIconOpen?.classList.add('hidden');
+      menuIconClose?.classList.remove('hidden');
+      mobileMenuButton?.setAttribute('aria-expanded', 'true');
+    }
+  }
+
+  mobileMenuButton?.addEventListener('click', toggleMenu);
+  mobileMenu?.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu?.classList.add('hidden');
+      menuIconOpen?.classList.remove('hidden');
+      menuIconClose?.classList.add('hidden');
+      mobileMenuButton?.setAttribute('aria-expanded', 'false');
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !mobileMenu?.classList.contains('hidden')) {
+      toggleMenu();
+    }
+  });
+</script>

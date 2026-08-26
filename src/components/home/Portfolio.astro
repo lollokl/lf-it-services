@@ -1,0 +1,120 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+const getHref = (hash: string) => (isEn ? `/en/${hash}` : `/${hash}`);
+---
+
+<section id="work" class="py-16 md:py-24 bg-background border-b border-border/80" data-ps="src/components/home/Portfolio.astro:section">
+  <Container>
+    <div class="max-w-3xl mb-12" data-ps="src/components/home/Portfolio.astro:35xkgi">
+      <span class="text-xs uppercase font-mono tracking-widest text-primary block mb-3" data-ps="src/components/home/Portfolio.astro:28t2k7">Showcase</span>
+      <h2 class="text-h2 font-bold tracking-tight text-foreground mb-4" data-ps="src/components/home/Portfolio.astro:ai7za2">
+        {isEn ? 'Selected Projects' : 'Ausgewählte Projekte'}
+      </h2>
+      <p class="text-lg text-muted-foreground leading-relaxed" data-ps="src/components/home/Portfolio.astro:x4mfsg">
+        {isEn
+          ? 'A selection of recent websites -- built directly, no agency layers.'
+          : 'Eine Auswahl aktueller Websites – direkt umgesetzt, ohne Agentur-Overhead.'}
+      </p>
+    </div>
+
+    <!-- Case Studies (3 Cards) -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12" data-ps="src/components/home/Portfolio.astro:35xkgj">
+      <!-- Project 1: California Robotics -->
+      <div class="bg-surface border border-border rounded-2xl p-4 md:p-5 flex flex-col justify-between shadow-sm group hover:border-primary/50 transition-colors" data-ps="src/components/home/Portfolio.astro:kipn57">
+        <div data-ps="src/components/home/Portfolio.astro:kipn56">
+          <div class="aspect-[16/10] overflow-hidden rounded-xl bg-black/40 mb-5 relative" data-ps="src/components/home/Portfolio.astro:kipn55">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/california-1536.webp"
+              srcset="
+                https://pagesmith-cdn.com/59512783/images/california-320.webp 320w,
+                https://pagesmith-cdn.com/59512783/images/california-640.webp 640w,
+                https://pagesmith-cdn.com/59512783/images/california-768.webp 768w,
+                https://pagesmith-cdn.com/59512783/images/california-1024.webp 1024w,
+                https://pagesmith-cdn.com/59512783/images/california-1536.webp 1536w
+              "
+              sizes="(max-width: 1024px) 100vw, 380px"
+              alt="California Robotics"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy" data-ps="src/components/home/Portfolio.astro:nog4z" />
+          </div>
+          <h3 class="text-h3 font-bold text-foreground mb-3" data-ps="src/components/home/Portfolio.astro:p6mwhp">
+            California Robotics
+          </h3>
+          <p class="text-sm text-muted-foreground leading-relaxed" data-ps="src/components/home/Portfolio.astro:x4mfsh">
+            {isEn
+              ? 'Development of a multilingual corporate website for a US-based provider of robotics and AI solutions.'
+              : 'Entwicklung einer mehrsprachigen Unternehmenswebsite für einen US-amerikanischen Anbieter von Robotik- und KI-Lösungen.'}
+          </p>
+        </div>
+      </div>
+
+      <!-- Project 2: Mein Alpeadria -->
+      <div class="bg-surface border border-border rounded-2xl p-4 md:p-5 flex flex-col justify-between shadow-sm group hover:border-primary/50 transition-colors" data-ps="src/components/home/Portfolio.astro:kipn54">
+        <div data-ps="src/components/home/Portfolio.astro:kipn53">
+          <div class="aspect-[16/10] overflow-hidden rounded-xl bg-black/40 mb-5 relative" data-ps="src/components/home/Portfolio.astro:kipn52">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/meinalpeadria-1536.webp"
+              srcset="
+                https://pagesmith-cdn.com/59512783/images/meinalpeadria-320.webp 320w,
+                https://pagesmith-cdn.com/59512783/images/meinalpeadria-640.webp 640w,
+                https://pagesmith-cdn.com/59512783/images/meinalpeadria-768.webp 768w,
+                https://pagesmith-cdn.com/59512783/images/meinalpeadria-1024.webp 1024w,
+                https://pagesmith-cdn.com/59512783/images/meinalpeadria-1536.webp 1536w
+              "
+              sizes="(max-width: 1024px) 100vw, 380px"
+              alt="Mein Alpeadria"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy" data-ps="src/components/home/Portfolio.astro:nog50" />
+          </div>
+          <h3 class="text-h3 font-bold text-foreground mb-3" data-ps="src/components/home/Portfolio.astro:p6mwho">
+            Mein Alpeadria
+          </h3>
+          <p class="text-sm text-muted-foreground leading-relaxed" data-ps="src/components/home/Portfolio.astro:x4mfsi">
+            {isEn
+              ? 'An advanced cross-border regional platform featuring intelligent AI agent integrations, interactive map scaling, and automated scheduling workflows.'
+              : 'Fortschrittliche grenzüberschreitende Regionalplattform mit intelligenten KI-Agenten, interaktiver Kartenskalierung und automatisierten Buchungsworkflows.'}
+          </p>
+        </div>
+      </div>
+
+      <!-- Project 3: Sir Ferdinand -->
+      <div class="bg-surface border border-border rounded-2xl p-4 md:p-5 flex flex-col justify-between shadow-sm group hover:border-primary/50 transition-colors" data-ps="src/components/home/Portfolio.astro:kipn51">
+        <div data-ps="src/components/home/Portfolio.astro:kipn50">
+          <div class="aspect-[16/10] overflow-hidden rounded-xl bg-black/40 mb-5 relative" data-ps="src/components/home/Portfolio.astro:kipn4z">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/sirferdinand2-1536.webp"
+              srcset="
+                https://pagesmith-cdn.com/59512783/images/sirferdinand2-320.webp 320w,
+                https://pagesmith-cdn.com/59512783/images/sirferdinand2-640.webp 640w,
+                https://pagesmith-cdn.com/59512783/images/sirferdinand2-768.webp 768w,
+                https://pagesmith-cdn.com/59512783/images/sirferdinand2-1024.webp 1024w,
+                https://pagesmith-cdn.com/59512783/images/sirferdinand2-1536.webp 1536w
+              "
+              sizes="(max-width: 1024px) 100vw, 380px"
+              alt="Sir Ferdinand"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy" data-ps="src/components/home/Portfolio.astro:nog51" />
+          </div>
+          <h3 class="text-h3 font-bold text-foreground mb-3" data-ps="src/components/home/Portfolio.astro:p6mwhn">
+            Sir Ferdinand
+          </h3>
+          <p class="text-sm text-muted-foreground leading-relaxed" data-ps="src/components/home/Portfolio.astro:x4mft4">
+            {isEn
+              ? 'Elegant design layout integrated with a rock-solid codebase, highlighting high-end product presentation and scalable web elements.'
+              : 'Elegantes Designlayout kombiniert mit solider Codebasis für exklusive Produktpräsentation und performante Web-Elemente.'}
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portfolio Footer Link -->
+    <div class="text-center" data-ps="src/components/home/Portfolio.astro:kipn4y">
+      <a href={getHref('#contact')} class="inline-flex items-center justify-center px-7 py-3 rounded-full bg-surface border border-border text-foreground font-semibold hover:border-primary/50 hover:text-primary transition-colors text-sm" data-ps="src/components/home/Portfolio.astro:usjpgw">
+        {isEn ? 'View more projects' : 'Alle Projekte ansehen'}
+      </a>
+    </div>
+  </Container>
+</section>

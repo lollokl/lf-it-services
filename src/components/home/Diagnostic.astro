@@ -1,0 +1,72 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+const getHref = (hash: string) => (isEn ? `/en/${hash}` : `/${hash}`);
+---
+
+<section id="diagnostic" class="py-16 md:py-20 bg-background border-b border-border/80" data-ps="src/components/home/Diagnostic.astro:section">
+  <Container>
+    <div class="rounded-3xl bg-surface border border-border p-8 md:p-12 relative overflow-hidden" data-ps="src/components/home/Diagnostic.astro:1rheb">
+      <!-- Glow accent -->
+      <div class="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none" data-ps="src/components/home/Diagnostic.astro:1rhec"></div>
+
+      <div class="relative z-10 max-w-3xl" data-ps="src/components/home/Diagnostic.astro:1rhed">
+        <span class="text-xs uppercase font-mono tracking-widest text-primary block mb-3" data-ps="src/components/home/Diagnostic.astro:d8ifp0">
+          {isEn ? 'FREE QUICK TEST' : 'KOSTENLOSER SCHNELLTEST'}
+        </span>
+        <h2 class="text-h2 font-bold tracking-tight text-foreground mb-4" data-ps="src/components/home/Diagnostic.astro:wr9k0m">
+          {isEn ? 'Starting fresh or improving what you have? Find out in 2 minutes.' : 'Neu starten oder Bestehendes verbessern? In 2 Minuten herausfinden.'}
+        </h2>
+        <p class="text-base md:text-lg text-muted-foreground leading-relaxed mb-8" data-ps="src/components/home/Diagnostic.astro:nhvh8u">
+          {isEn
+            ? "Whether you're starting from scratch or want to improve an existing site -- 9 short questions, an honest assessment straight to your inbox, with concrete next steps."
+            : 'Egal ob Sie ganz neu anfangen oder eine bestehende Website optimieren wollen – 9 kurze Fragen, eine ehrliche Einschätzung direkt in Ihr Postfach mit konkreten nächsten Schritten.'}
+        </p>
+
+        <!-- Metrics Callouts -->
+        <div class="flex flex-wrap items-center gap-6 md:gap-10 mb-8 py-4 border-y border-border/60" data-ps="src/components/home/Diagnostic.astro:1rhee">
+          <div data-ps="src/components/home/Diagnostic.astro:21pu">
+            <div class="text-2xl md:text-3xl font-extrabold text-foreground" data-ps="src/components/home/Diagnostic.astro:21pv">9</div>
+            <div class="text-xs text-muted-foreground uppercase font-mono" data-ps="src/components/home/Diagnostic.astro:21pw">
+              {isEn ? 'Questions' : 'Fragen'}
+            </div>
+          </div>
+          <div data-ps="src/components/home/Diagnostic.astro:21px">
+            <div class="text-2xl md:text-3xl font-extrabold text-foreground" data-ps="src/components/home/Diagnostic.astro:21py">2</div>
+            <div class="text-xs text-muted-foreground uppercase font-mono" data-ps="src/components/home/Diagnostic.astro:21pz">
+              {isEn ? 'Minutes' : 'Minuten'}
+            </div>
+          </div>
+          <div data-ps="src/components/home/Diagnostic.astro:21q0">
+            <div class="text-2xl md:text-3xl font-extrabold text-primary" data-ps="src/components/home/Diagnostic.astro:21q1">100%</div>
+            <div class="text-xs text-muted-foreground uppercase font-mono" data-ps="src/components/home/Diagnostic.astro:21q2">
+              {isEn ? 'Free' : 'Kostenlos'}
+            </div>
+          </div>
+        </div>
+
+        <!-- Diagnostic options -->
+        <div class="flex flex-wrap gap-4 mb-4" data-ps="src/components/home/Diagnostic.astro:21q3">
+          <a href={isEn ? '/en/website-check?start=website' : '/website-check?start=website'} class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-colors text-sm shadow-sm" data-ps="src/components/home/Diagnostic.astro:ultdxt">
+            <span data-ps="src/components/home/Diagnostic.astro:d8ifoz">{isEn ? 'I need a website' : 'Ich brauche eine Website'}</span>
+            <span data-ps="src/components/home/Diagnostic.astro:d8ifoy">→</span>
+          </a>
+          <a href={isEn ? '/en/website-check?start=unhappy' : '/website-check?start=unhappy'} class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-background border border-border text-foreground font-semibold hover:border-primary hover:text-primary transition-colors text-sm shadow-sm" data-ps="src/components/home/Diagnostic.astro:ultdxu">
+            <span data-ps="src/components/home/Diagnostic.astro:d8ifox">{isEn ? "I'm unhappy with my site" : 'Ich bin unzufrieden mit meiner Website'}</span>
+            <span data-ps="src/components/home/Diagnostic.astro:d8ifob">→</span>
+          </a>
+          <a href={isEn ? '/en/website-check?start=eshop' : '/website-check?start=eshop'} class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-background border border-border text-foreground font-semibold hover:border-primary hover:text-primary transition-colors text-sm shadow-sm" data-ps="src/components/home/Diagnostic.astro:ultdxv">
+            <span data-ps="src/components/home/Diagnostic.astro:d8ifoa">{isEn ? 'I need an online shop' : 'Ich brauche einen Online-Shop'}</span>
+            <span data-ps="src/components/home/Diagnostic.astro:d8ifo9">→</span>
+          </a>
+        </div>
+
+        <p class="text-xs text-muted-foreground m-0" data-ps="src/components/home/Diagnostic.astro:nhvh8v">
+          {isEn ? 'No sign-up required · Result delivered instantly by email' : 'Keine Registrierung erforderlich · Ergebnis sofort per E-Mail'}
+        </p>
+      </div>
+    </div>
+  </Container>
+</section>

@@ -1,0 +1,171 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+---
+
+<section id="contact" class="py-16 md:py-24 bg-surface border-t border-border text-foreground relative" data-ps="src/components/home/ContactProcess.astro:section">
+  <Container>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12" data-ps="src/components/home/ContactProcess.astro:ktm1fo">
+      <!-- Direct Contact Coordinates & Process (5/12) -->
+      <div class="lg:col-span-5 flex flex-col justify-between" data-ps="src/components/home/ContactProcess.astro:ktm1fn">
+        <div data-ps="src/components/home/ContactProcess.astro:ktm1fm">
+          <h2 class="text-h2 font-bold tracking-tight text-foreground mb-2" data-ps="src/components/home/ContactProcess.astro:vaxwpf">
+            {isEn ? 'Got a project?' : 'Haben Sie ein Projekt?'}
+          </h2>
+          <h3 class="text-h3 font-medium text-primary mb-6" data-ps="src/components/home/ContactProcess.astro:gmizht">
+            {isEn ? "Let's talk!" : 'Lassen Sie uns sprechen!'}
+          </h3>
+
+          <div class="space-y-6 mb-8 text-sm" data-ps="src/components/home/ContactProcess.astro:ktm1fl">
+            <div data-ps="src/components/home/ContactProcess.astro:ktm1ez">
+              <div class="text-xs font-mono text-muted-foreground uppercase mb-1" data-ps="src/components/home/ContactProcess.astro:ktm1ey">
+                {isEn ? 'Email' : 'E-Mail'}
+              </div>
+              <a href="mailto:hello@lorenzo-it.com" class="text-base font-semibold text-foreground hover:text-primary transition-colors no-underline" data-ps="src/components/home/ContactProcess.astro:4fpe4k">
+                hello@lorenzo-it.com
+              </a>
+            </div>
+
+            <div data-ps="src/components/home/ContactProcess.astro:ktm1ex">
+              <div class="text-xs font-mono text-muted-foreground uppercase mb-1" data-ps="src/components/home/ContactProcess.astro:ktm1ew">
+                {isEn ? 'Phone' : 'Telefon'}
+              </div>
+              <a href="tel:+4367763686221" class="text-base font-semibold text-foreground hover:text-primary transition-colors no-underline" data-ps="src/components/home/ContactProcess.astro:4fpe4j">
+                +43 677 63686221
+              </a>
+            </div>
+
+            <div data-ps="src/components/home/ContactProcess.astro:ktm1ev">
+              <div class="text-xs font-mono text-muted-foreground uppercase mb-1" data-ps="src/components/home/ContactProcess.astro:ktm1eu">
+                {isEn ? 'Headquarters' : 'Standort'}
+              </div>
+              <p class="text-base text-muted-foreground m-0" data-ps="src/components/home/ContactProcess.astro:bjnatn">
+                Osterwitzgasse 2-4, A-9020 Klagenfurt AUSTRIA
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Step Process -->
+        <div class="pt-6 border-t border-border" data-ps="src/components/home/ContactProcess.astro:ktm1et">
+          <div class="text-xs font-mono text-muted-foreground uppercase mb-3" data-ps="src/components/home/ContactProcess.astro:ktm1es">
+            {isEn ? 'Process' : 'Ablauf'}
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" data-ps="src/components/home/ContactProcess.astro:ktm1er">
+            <div class="p-2.5 rounded-lg bg-background border border-border text-center shadow-xs" data-ps="src/components/home/ContactProcess.astro:ktm1eq">
+              <span class="text-xs font-semibold text-foreground" data-ps="src/components/home/ContactProcess.astro:uye06u">
+                {isEn ? 'Discovery' : 'Analyse'}
+              </span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-background border border-border text-center shadow-xs" data-ps="src/components/home/ContactProcess.astro:2yo2fq">
+              <span class="text-xs font-semibold text-foreground" data-ps="src/components/home/ContactProcess.astro:uye06v">
+                {isEn ? 'Design' : 'Design'}
+              </span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-background border border-border text-center shadow-xs" data-ps="src/components/home/ContactProcess.astro:2yo2fp">
+              <span class="text-xs font-semibold text-foreground" data-ps="src/components/home/ContactProcess.astro:uye06w">
+                {isEn ? 'Development' : 'Entwicklung'}
+              </span>
+            </div>
+            <div class="p-2.5 rounded-lg bg-background border border-border text-center shadow-xs" data-ps="src/components/home/ContactProcess.astro:2yo2fo">
+              <span class="text-xs font-semibold text-foreground" data-ps="src/components/home/ContactProcess.astro:uye07i">
+                {isEn ? 'Launch' : 'Launch'}
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Message Form (7/12) -->
+      <div class="lg:col-span-7" data-ps="src/components/home/ContactProcess.astro:2yo2fn">
+        <div class="p-8 rounded-2xl bg-background border border-border shadow-md" data-ps="src/components/home/ContactProcess.astro:2yo2fm">
+          <h3 class="text-xl font-bold text-foreground mb-6" data-ps="src/components/home/ContactProcess.astro:gmizhu">
+            {isEn ? 'Send an inquiry' : 'Projekt anfragen'}
+          </h3>
+
+          <form action={isEn ? '/en/#contact' : '/#contact'} method="POST" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" data-ps="src/components/home/ContactProcess.astro:2yo2fl">
+              <div data-ps="src/components/home/ContactProcess.astro:2yo2fk">
+                <label for="name" class="block text-xs font-medium text-foreground mb-1.5" data-ps="src/components/home/ContactProcess.astro:jhp1wd">
+                  {isEn ? 'Name' : 'Name'}
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder={isEn ? 'Your name' : 'Ihr Name'}
+                  class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground text-sm focus:outline-none focus:border-primary"
+                />
+              </div>
+
+              <div data-ps="src/components/home/ContactProcess.astro:2yo2fj">
+                <label for="email" class="block text-xs font-medium text-foreground mb-1.5" data-ps="src/components/home/ContactProcess.astro:jhp1we">
+                  {isEn ? 'Email' : 'E-Mail'}
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="hello@yourcompany.com"
+                  class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground text-sm focus:outline-none focus:border-primary"
+                />
+              </div>
+            </div>
+
+            <div data-ps="src/components/home/ContactProcess.astro:2yo2fi">
+              <label for="service" class="block text-xs font-medium text-foreground mb-1.5" data-ps="src/components/home/ContactProcess.astro:jhp1wf">
+                {isEn ? 'Interested in' : 'Interessiert an'}
+              </label>
+              <select
+                id="service"
+                name="service"
+                class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground text-sm focus:outline-none focus:border-primary"
+              >
+                <option value="webdesign">
+                  {isEn ? 'Professional Website (€900 Package)' : 'Professionelle Website (900 € Paket)'}
+                </option>
+                <option value="software">
+                  {isEn ? 'Custom Software & E-Commerce' : 'Software & E-Commerce'}
+                </option>
+                <option value="ai">
+                  {isEn ? 'AI Solutions & Automation' : 'KI-Lösungen & Automatisierung'}
+                </option>
+                <option value="consulting">
+                  {isEn ? 'IT Consulting' : 'IT-Beratung'}
+                </option>
+              </select>
+            </div>
+
+            <div data-ps="src/components/home/ContactProcess.astro:2yo2fh">
+              <label for="message" class="block text-xs font-medium text-foreground mb-1.5" data-ps="src/components/home/ContactProcess.astro:jhp1wg">
+                {isEn ? 'Message' : 'Nachricht'}
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder={isEn ? 'Tell me about your project or timeline...' : 'Erzählen Sie mir von Ihrem Projekt oder Zeitplan...'}
+                class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground text-sm focus:outline-none focus:border-primary"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full px-6 py-3.5 rounded-xl bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-colors text-sm shadow-md"
+             data-ps="src/components/home/ContactProcess.astro:szid6b">
+              {isEn ? 'Send Inquiry' : 'Anfrage senden'}
+            </button>
+            <p class="text-xs text-muted-foreground text-center m-0 pt-1" data-ps="src/components/home/ContactProcess.astro:bjnatm">
+              {isEn ? 'Direct response within 24 hours. No middlemen.' : 'Direkte Antwort innerhalb von 24 Stunden. Keine Zwischenhändler.'}
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>

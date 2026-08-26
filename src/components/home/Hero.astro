@@ -1,0 +1,88 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+const getHref = (hash: string) => (isEn ? `/en/${hash}` : `/${hash}`);
+---
+
+<section id="hero" class="relative py-16 md:py-24 bg-background overflow-hidden border-b border-border/60" data-ps="src/components/home/Hero.astro:c630g">
+  <!-- Ambient background glow -->
+  <div class="absolute -top-40 right-10 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl pointer-events-none -z-10" data-ps="src/components/home/Hero.astro:iy4taf"></div>
+  <div class="absolute -bottom-40 left-10 w-[400px] h-[400px] bg-surface rounded-full blur-3xl pointer-events-none -z-10" data-ps="src/components/home/Hero.astro:iy4tag"></div>
+
+  <Container>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center" data-ps="src/components/home/Hero.astro:iy4tah">
+      <!-- Left Column: Typography and Core Proposition (7/12) -->
+      <div class="lg:col-span-7 min-w-0" data-ps="src/components/home/Hero.astro:ecxgf3">
+        <h1 class="text-h1 font-bold tracking-tight text-foreground mb-6" data-ps="src/components/home/Hero.astro:p3vdzl">
+          LF IT Services
+        </h1>
+        
+        <p class="text-lg md:text-xl text-muted-foreground leading-relaxed mb-8 max-w-xl" data-ps="src/components/home/Hero.astro:ijv6zc">
+          {isEn
+            ? 'Web design, software development, AI solutions & IT consulting -- direct, no middlemen, for businesses in Austria, Germany and Italy.'
+            : 'Webdesign, Softwareentwicklung, KI-Lösungen & IT-Beratung – direkt, ohne Zwischenhändler, für Unternehmen in Österreich, Deutschland und Italien.'}
+        </p>
+
+        <!-- Proof & Trust Affirmations -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8" data-ps="src/components/home/Hero.astro:ecxgf4">
+          <div class="p-3.5 rounded-xl bg-surface border border-border flex items-center gap-3" data-ps="src/components/home/Hero.astro:ecxgf5">
+            <span class="w-2 h-2 rounded-full bg-primary shrink-0" data-ps="src/components/home/Hero.astro:z1i1xb"></span>
+            <span class="text-xs md:text-sm font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1xa">
+              {isEn ? 'EU AI Act certified' : 'EU AI Act zertifiziert'}
+            </span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-surface border border-border flex items-center gap-3" data-ps="src/components/home/Hero.astro:ecxgf6">
+            <span class="w-2 h-2 rounded-full bg-primary shrink-0" data-ps="src/components/home/Hero.astro:z1i1wo"></span>
+            <span class="text-xs md:text-sm font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wn">
+              {isEn ? 'Direct point of contact, no middlemen' : 'Direkter Ansprechpartner, keine Umwege'}
+            </span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-surface border border-border flex items-center gap-3" data-ps="src/components/home/Hero.astro:ecxgf7">
+            <span class="w-2 h-2 rounded-full bg-primary shrink-0" data-ps="src/components/home/Hero.astro:z1i1wm"></span>
+            <span class="text-xs md:text-sm font-medium text-foreground" data-ps="src/components/home/Hero.astro:z1i1wl">
+              {isEn ? 'Reply within 24 hours' : 'Antwort innerhalb von 24 Stunden'}
+            </span>
+          </div>
+        </div>
+
+        <!-- Action Links -->
+        <div class="flex flex-wrap items-center gap-4" data-ps="src/components/home/Hero.astro:ecxgf8">
+          <a href={getHref('#contact')} class="px-7 py-3.5 rounded-full bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-colors shadow-md" data-ps="src/components/home/Hero.astro:iblyyk">
+            {isEn ? 'Request a quote' : 'Angebot anfordern'}
+          </a>
+          <a href={getHref('#launch-offer')} class="px-7 py-3.5 rounded-full bg-surface text-foreground font-semibold border border-border hover:border-primary/50 hover:bg-surface/80 transition-colors" data-ps="src/components/home/Hero.astro:8zc20">
+            {isEn ? 'View Launch Offer' : 'Launch-Angebot ansehen'}
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Framed Visual Workspace (5/12) -->
+      <div class="lg:col-span-5" data-ps="src/components/home/Hero.astro:ecxgf9">
+        <div class="relative rounded-2xl bg-surface border border-border p-3 shadow-2xl overflow-hidden group" data-ps="src/components/home/Hero.astro:ecxgfa">
+          <div class="aspect-[16/10] overflow-hidden rounded-xl bg-black/40 relative" data-ps="src/components/home/Hero.astro:ecxgfb">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/herowebdesign2-1536.webp"
+              srcset="
+                https://pagesmith-cdn.com/59512783/images/herowebdesign2-640.webp 640w,
+                https://pagesmith-cdn.com/59512783/images/herowebdesign2-768.webp 768w,
+                https://pagesmith-cdn.com/59512783/images/herowebdesign2-1024.webp 1024w,
+                https://pagesmith-cdn.com/59512783/images/herowebdesign2-1536.webp 1536w
+              "
+              sizes="(max-width: 1024px) 100vw, 500px"
+              alt="LF IT Services Web Design Studio"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="eager"
+              fetchpriority="high" data-ps="src/components/home/Hero.astro:gfvoyy" />
+          </div>
+          
+          <div class="pt-3 px-2 flex justify-between items-center text-xs text-muted-foreground" data-ps="src/components/home/Hero.astro:ecxgfc">
+            <span class="font-mono" data-ps="src/components/home/Hero.astro:z1i1wk">Klagenfurt · Alpe-Adria · {isEn ? 'Europe' : 'Europa'}</span>
+            <span class="text-primary font-medium" data-ps="src/components/home/Hero.astro:z1i1wj">{isEn ? 'Bespoke Code & AI' : 'Maßgeschneiderter Code & KI'}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>

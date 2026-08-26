@@ -1,0 +1,105 @@
+---
+import Container from '@/components/Container.astro';
+import { SITE } from '@/config/site';
+
+export interface Props {
+  companyName?: string;
+  companyDescription?: string;
+  copyright?: string;
+}
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+
+const {
+  companyName = 'LF IT Services',
+  companyDescription = isEn
+    ? 'Web design, software development, AI solutions & IT consulting for businesses in Austria, Germany and Italy.'
+    : 'Webdesign, Softwareentwicklung, KI-Lösungen & IT-Beratung für Unternehmen in Österreich, Deutschland und Italien.',
+  copyright = isEn
+    ? `© ${new Date().getFullYear()} Built by Lorenzo · LF it Services`
+    : `© ${new Date().getFullYear()} Entwickelt von Lorenzo · LF it Services`
+} = Astro.props;
+
+const getHref = (hash: string) => (isEn ? `/en/${hash}` : `/${hash}`);
+---
+
+<footer class="bg-surface text-foreground border-t border-border py-16" data-ps="src/components/Footer.astro:ikmf33">
+  <Container>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12" data-ps="src/components/Footer.astro:p4vf88">
+      <!-- Brand & Direct Statement -->
+      <div class="lg:col-span-2" data-ps="src/components/Footer.astro:p4vf84">
+        <div class="flex items-center gap-3 mb-4" data-ps="src/components/Footer.astro:p4vf85">
+          <div class="h-10 w-10 rounded-lg bg-dark-background border border-dark-border flex items-center justify-center p-1.5 shadow-sm" data-ps="src/components/Footer.astro:p4vf86">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/logolfw-220.webp"
+              alt="LF it Services"
+              width="220"
+              height="189"
+              class="h-7 w-auto object-contain"
+              loading="lazy" data-ps="src/components/Footer.astro:4qdjf5" />
+          </div>
+          <h2 class="text-lg font-bold text-foreground m-0" data-ps="src/components/Footer.astro:w7klos">{companyName}</h2>
+        </div>
+        <p class="text-sm text-muted-foreground mb-4 max-w-sm" data-ps="src/components/Footer.astro:csfap">{companyDescription}</p>
+        <div class="text-xs text-muted-foreground font-mono" data-ps="src/components/Footer.astro:p4vf87">
+          Osterwitzgasse 2-4, A-9020 Klagenfurt AUSTRIA
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div data-ps="src/components/Footer.astro:p4vf88">
+        <h2 class="text-xs font-semibold uppercase font-mono tracking-wider text-foreground mb-4" data-ps="src/components/Footer.astro:w7klot">
+          {isEn ? 'Services' : 'Leistungen'}
+        </h2>
+        <ul class="list-none p-0 m-0 flex flex-col gap-2.5 text-sm">
+          <li data-ps="src/components/Footer.astro:wyji4_check"><a href={isEn ? '/en/website-check' : '/website-check'} class="text-primary font-semibold hover:text-primary-hover transition-colors no-underline" data-ps="src/components/Footer.astro:7gqby_check">{isEn ? '★ Free Website Check' : '★ Kostenloser Schnelltest'}</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4o"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbyu">{isEn ? 'Web Design' : 'Webdesign'}</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4p"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbyv">{isEn ? 'Software & E-Commerce' : 'Software & E-Commerce'}</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4q"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbyw">{isEn ? 'AI Solutions' : 'KI-Lösungen'}</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4r"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzi">{isEn ? 'IT Consulting' : 'IT-Beratung'}</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4s"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzj">Shopify</a></li>
+        </ul>
+      </div>
+
+      <!-- Expertise -->
+      <div data-ps="src/components/Footer.astro:p4vf89">
+        <h2 class="text-xs font-semibold uppercase font-mono tracking-wider text-foreground mb-4" data-ps="src/components/Footer.astro:w7klou">
+          {isEn ? 'Expertise' : 'Expertise'}
+        </h2>
+        <ul class="list-none p-0 m-0 flex flex-col gap-2.5 text-sm">
+          <li data-ps="src/components/Footer.astro:wyji4t"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzk">Webdesign Österreich</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4u"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzl">Shopify Agentur</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4v"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzm">PHP Development</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4w"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzn">SEO Audit</a></li>
+          <li data-ps="src/components/Footer.astro:wyji4x"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzo">SEO Multilingual</a></li>
+          <li data-ps="src/components/Footer.astro:wyji5j"><a href={getHref('#services')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzp">{isEn ? 'AI for Business' : 'KI für Unternehmen'}</a></li>
+        </ul>
+      </div>
+
+      <!-- Locations -->
+      <div data-ps="src/components/Footer.astro:p4vf8a">
+        <h2 class="text-xs font-semibold uppercase font-mono tracking-wider text-foreground mb-4" data-ps="src/components/Footer.astro:f0091i">
+          {isEn ? 'Locations' : 'Standorte'}
+        </h2>
+        <ul class="list-none p-0 m-0 flex flex-col gap-2.5 text-sm">
+          <li data-ps="src/components/Footer.astro:wyji5k"><a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzq">Webdesign Klagenfurt</a></li>
+          <li data-ps="src/components/Footer.astro:wyji5l"><a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqbzr">Webdesign Kärnten</a></li>
+          <li data-ps="src/components/Footer.astro:wyji5m"><a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqc0d">Webdesign Villach</a></li>
+          <li data-ps="src/components/Footer.astro:wyji5n"><a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqc0e">Webdesign Graz</a></li>
+          <li data-ps="src/components/Footer.astro:wyji5o"><a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqc0f">Webdesign Wien</a></li>
+          <li data-ps="src/components/Footer.astro:wyji5p"><a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqc0g">Webdesign Salzburg</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright & Social -->
+    <div class="border-t border-border pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted-foreground" data-ps="src/components/Footer.astro:p4vf8b">
+      <p class="m-0" data-ps="src/components/Footer.astro:euom">{copyright}</p>
+      <div class="flex items-center gap-6" data-ps="src/components/Footer.astro:p4vf8b">
+        <a href="https://www.instagram.com/lf.it.services" target="_blank" rel="noopener noreferrer" class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqc0h">Instagram</a>
+        <a href={getHref('#contact')} class="text-muted-foreground hover:text-foreground transition-colors no-underline" data-ps="src/components/Footer.astro:7gqc0i">{isEn ? 'Contact' : 'Kontakt'}</a>
+      </div>
+    </div>
+  </Container>
+</footer>

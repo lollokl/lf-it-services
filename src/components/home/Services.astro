@@ -1,0 +1,203 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+---
+
+<section id="services" class="py-16 md:py-24 bg-surface border-b border-border/80" data-ps="src/components/home/Services.astro:section">
+  <Container>
+    <div class="max-w-3xl mb-12" data-ps="src/components/home/Services.astro:p9g3e2">
+      <span class="text-xs uppercase font-mono tracking-widest text-primary block mb-3" data-ps="src/components/home/Services.astro:4ny21p">
+        {isEn ? 'What I Do' : 'Leistungen'}
+      </span>
+      <h2 class="text-h2 font-bold tracking-tight text-foreground mb-4" data-ps="src/components/home/Services.astro:qjpkzl">
+        {isEn ? 'Services & Expertise' : 'Services & Expertise'}
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8" data-ps="src/components/home/Services.astro:p9g3e3">
+      <!-- Service 1: Web Design -->
+      <div class="p-8 rounded-2xl bg-background border border-border shadow-sm flex flex-col justify-between group hover:border-primary/50 transition-colors" data-ps="src/components/home/Services.astro:p9g3e4">
+        <div data-ps="src/components/home/Services.astro:p9g3e5">
+          <span class="text-xs uppercase font-mono text-primary block mb-2" data-ps="src/components/home/Services.astro:4ny21o">
+            {isEn ? 'Web Design' : 'Webdesign'}
+          </span>
+          <h3 class="text-h3 font-bold text-foreground mb-4" data-ps="src/components/home/Services.astro:bvanrx">
+            {isEn ? 'Web Design & Development' : 'Webdesign & Entwicklung'}
+          </h3>
+          <p class="text-sm md:text-base text-muted-foreground leading-relaxed mb-6" data-ps="src/components/home/Services.astro:amfv7u">
+            {isEn
+              ? 'I build websites that look great and actually work: fast, secure, SEO-optimised and tailored to your audience. From straightforward business websites to complex multilingual platforms.'
+              : 'Ich erstelle Websites, die hervorragend aussehen und wirklich funktionieren: schnell, sicher, SEO-optimiert und perfekt auf Ihre Zielgruppe abgestimmt. Von klaren Unternehmensauftritten bis zu komplexen mehrsprachigen Plattformen.'}
+          </p>
+
+          <ul class="space-y-2.5 mb-6 text-sm text-foreground list-none p-0">
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohc9">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny21n"></span>
+              <span data-ps="src/components/home/Services.astro:4ny21m">UI/UX Design</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohca">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny21l"></span>
+              <span data-ps="src/components/home/Services.astro:4ny21k">Responsive Layouts</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohcb">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny21j"></span>
+              <span data-ps="src/components/home/Services.astro:4ny21i">PHP & CMS</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohcc">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny20w"></span>
+              <span data-ps="src/components/home/Services.astro:4ny20v">
+                {isEn ? 'SEO Optimisation' : 'SEO-Optimierung'}
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-border/70" data-ps="src/components/home/Services.astro:8cm2h1">
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny20u">Shopify</span>
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny20t">PHP</span>
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny20s">SEO</span>
+        </div>
+      </div>
+
+      <!-- Service 2: Software & E-Commerce -->
+      <div class="p-8 rounded-2xl bg-background border border-border shadow-sm flex flex-col justify-between group hover:border-primary/50 transition-colors" data-ps="src/components/home/Services.astro:8cm2h0">
+        <div data-ps="src/components/home/Services.astro:8cm2gz">
+          <span class="text-xs uppercase font-mono text-primary block mb-2" data-ps="src/components/home/Services.astro:4ny20r">
+            {isEn ? 'Software & E-Commerce' : 'Software & E-Commerce'}
+          </span>
+          <h3 class="text-h3 font-bold text-foreground mb-4" data-ps="src/components/home/Services.astro:bvanry">
+            {isEn ? 'Software & E-Commerce' : 'Software & E-Commerce'}
+          </h3>
+          <p class="text-sm md:text-base text-muted-foreground leading-relaxed mb-6" data-ps="src/components/home/Services.astro:amfv7v">
+            {isEn
+              ? 'Custom web applications, business software, APIs, Shopify stores and B2B platforms. I develop with PHP, SQL, JavaScript and modern frameworks -- scalable, maintainable and built around your processes.'
+              : 'Maßgeschneiderte Webanwendungen, Unternehmenssoftware, Schnittstellen (APIs), Shopify-Stores und B2B-Plattformen. Entwickelt mit PHP, SQL, JavaScript und modernen Frameworks – skalierbar und exakt an Ihre Prozesse angepasst.'}
+          </p>
+
+          <ul class="space-y-2.5 mb-6 text-sm text-foreground list-none p-0">
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohcy">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny20q"></span>
+              <span data-ps="src/components/home/Services.astro:4ny20p">PHP & SQL</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohcz">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny20o"></span>
+              <span data-ps="src/components/home/Services.astro:4ny20n">Shopify</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd0">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny201"></span>
+              <span data-ps="src/components/home/Services.astro:4ny200">
+                {isEn ? 'API Integrations' : 'API-Integrationen'}
+              </span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd1">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1zz"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1zy">
+                {isEn ? 'Business Automation' : 'Business-Automatisierung'}
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-border/70" data-ps="src/components/home/Services.astro:8cm2gy">
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny1zx">Shopify</span>
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny1zw">PHP</span>
+        </div>
+      </div>
+
+      <!-- Service 3: AI Solutions -->
+      <div class="p-8 rounded-2xl bg-background border border-border shadow-sm flex flex-col justify-between group hover:border-primary/50 transition-colors" data-ps="src/components/home/Services.astro:8cm2gx">
+        <div data-ps="src/components/home/Services.astro:8cm2gw">
+          <span class="text-xs uppercase font-mono text-primary block mb-2" data-ps="src/components/home/Services.astro:4ny1zv">
+            {isEn ? 'AI Solutions' : 'KI-Lösungen'}
+          </span>
+          <h3 class="text-h3 font-bold text-foreground mb-4" data-ps="src/components/home/Services.astro:bvanrz">
+            {isEn ? 'AI Solutions' : 'KI-Lösungen'}
+          </h3>
+          <p class="text-sm md:text-base text-muted-foreground leading-relaxed mb-6" data-ps="src/components/home/Services.astro:amfv7w">
+            {isEn
+              ? 'AI-powered assistants, workflow automations, knowledge bases and custom OpenAI integrations -- embedded directly into your existing systems to improve productivity and customer experience.'
+              : 'KI-gestützte Assistenten, Workflow-Automatisierungen, Wissensdatenbanken und individuelle OpenAI-Integrationen – nahtlos in Ihre bestehende Systemlandschaft integriert, um Produktivität und Kundenerlebnis zu steigern.'}
+          </p>
+
+          <ul class="space-y-2.5 mb-6 text-sm text-foreground list-none p-0">
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd2">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1zu"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1zt">OpenAI Integration</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd3">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1zs"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1z6">
+                {isEn ? 'Workflow Automation' : 'Workflow-Automatisierung'}
+              </span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd4">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1z5"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1z4">AI Chatbots</span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd5">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1z3"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1z2">
+                {isEn ? 'Data Processing' : 'Datenverarbeitung'}
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-border/70" data-ps="src/components/home/Services.astro:8cm2gv">
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny1z1">
+            {isEn ? 'AI for Business' : 'KI für Unternehmen'}
+          </span>
+        </div>
+      </div>
+
+      <!-- Service 4: IT Consulting -->
+      <div class="p-8 rounded-2xl bg-background border border-border shadow-sm flex flex-col justify-between group hover:border-primary/50 transition-colors" data-ps="src/components/home/Services.astro:8cm2gu">
+        <div data-ps="src/components/home/Services.astro:8cm2gt">
+          <span class="text-xs uppercase font-mono text-primary block mb-2" data-ps="src/components/home/Services.astro:4ny1z0">
+            {isEn ? 'IT Consulting' : 'IT-Beratung'}
+          </span>
+          <h3 class="text-h3 font-bold text-foreground mb-4" data-ps="src/components/home/Services.astro:bvans0">
+            {isEn ? 'IT Consulting' : 'IT-Beratung'}
+          </h3>
+          <p class="text-sm md:text-base text-muted-foreground leading-relaxed mb-6" data-ps="src/components/home/Services.astro:amfv8i">
+            {isEn
+              ? 'Strategic IT consulting, infrastructure planning, digital transformation and technical problem solving. I help you make the right technical decisions -- directly and without detours.'
+              : 'Strategische IT-Beratung, Infrastrukturplanung, digitale Transformation und technische Problemlösung. Ich unterstütze Sie dabei, fundierte technische Entscheidungen zu treffen – direkt und ohne Umwege.'}
+          </p>
+
+          <ul class="space-y-2.5 mb-6 text-sm text-foreground list-none p-0">
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd6">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1yz"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1yy">
+                {isEn ? 'Infrastructure Planning' : 'Infrastrukturplanung'}
+              </span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohd7">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1yx"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1yb">
+                {isEn ? 'Digital Transformation' : 'Digitale Transformation'}
+              </span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohdt">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1ya"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1y9">
+                {isEn ? 'Technical Advisory' : 'Technische Beratung'}
+              </span>
+            </li>
+            <li class="flex items-center gap-2.5" data-ps="src/components/home/Services.astro:raohdu">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary" data-ps="src/components/home/Services.astro:4ny1y8"></span>
+              <span data-ps="src/components/home/Services.astro:4ny1y7">Server & IIS</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-border/70" data-ps="src/components/home/Services.astro:8cm2gs">
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny1y6">SEO Audit</span>
+          <span class="px-3 py-1 rounded-full bg-surface border border-border text-xs text-muted-foreground" data-ps="src/components/home/Services.astro:4ny1y5">Multilingual SEO</span>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>

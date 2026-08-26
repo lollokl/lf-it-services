@@ -1,0 +1,82 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/Container.astro';
+import WebsiteCheckQuiz from '@/components/WebsiteCheckQuiz.astro';
+import { SITE } from '@/config/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Kostenloser Website-Schnelltest | LF IT Services',
+  description: 'In 2 Minuten und 9 kurzen Fragen zum perfekten Fahrplan für Ihre Website, Ihren Online-Shop oder Ihren Relaunch. Erhalten Sie eine ehrliche Einschätzung mit konkreten Empfehlungen.',
+  url: `${SITE.url}/website-check`,
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Startseite',
+        item: SITE.url
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Website-Schnelltest',
+        item: `${SITE.url}/website-check`
+      }
+    ]
+  }
+};
+---
+
+<BaseLayout
+  title="Kostenloser Website-Schnelltest | LF IT Services"
+  description="In 2 Minuten und 9 kurzen Fragen zum perfekten Fahrplan für Ihre Website, Ihren Online-Shop oder Ihren Relaunch. Kostenlos & unverbindlich."
+  lang="de"
+  jsonLd={jsonLd}
+>
+  <section class="py-12 md:py-20 bg-background min-h-[80vh] flex items-center" data-ps="src/pages/website-check.astro:j4zylz">
+    <Container>
+      <!-- Breadcrumb -->
+      <nav class="flex items-center gap-2 text-xs text-muted-foreground mb-8" aria-label="Breadcrumbs" data-ps="src/pages/website-check.astro:szvp16">
+        <a href="/" class="hover:text-primary transition-colors" data-ps="src/pages/website-check.astro:5tejmh">Startseite</a>
+        <span data-ps="src/pages/website-check.astro:neaork">/</span>
+        <span class="text-foreground font-semibold" data-ps="src/pages/website-check.astro:neaorj">Website-Schnelltest</span>
+      </nav>
+
+      <!-- Interactive Quiz Component -->
+      <WebsiteCheckQuiz />
+
+      <!-- Trust Badges & FAQ -->
+      <div class="mt-16 max-w-3xl mx-auto border-t border-border pt-12" data-ps="src/pages/website-check.astro:3533hc">
+        <h3 class="text-lg font-bold text-foreground mb-6 text-center" data-ps="src/pages/website-check.astro:10kt23">
+          Häufige Fragen zum Schnelltest
+        </h3>
+
+        <div class="space-y-6 text-sm" data-ps="src/pages/website-check.astro:3533hb">
+          <div class="bg-surface border border-border rounded-2xl p-6" data-ps="src/pages/website-check.astro:3533ha">
+            <h4 class="font-bold text-foreground mb-2" data-ps="src/pages/website-check.astro:ous42t">Wie lange dauert die Auswertung?</h4>
+            <p class="text-muted-foreground leading-relaxed m-0" data-ps="src/pages/website-check.astro:cxcgc8">
+              Sie erhalten Ihre erste Einschätzung innerhalb kürzester Zeit direkt per E-Mail. Bei komplexen Projekten analysiert Lorenzo Frizzi Ihre Angaben persönlich und meldet sich mit konkreten Handlungsschritten.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-2xl p-6" data-ps="src/pages/website-check.astro:3533h9">
+            <h4 class="font-bold text-foreground mb-2" data-ps="src/pages/website-check.astro:1hmg71">Ist dieser Schnelltest wirklich kostenlos?</h4>
+            <p class="text-muted-foreground leading-relaxed m-0" data-ps="src/pages/website-check.astro:cxcgc7">
+              Ja, der Schnelltest ist zu 100% kostenlos und unverbindlich. Es entstehen keinerlei versteckte Kosten oder Verpflichtungen.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-2xl p-6" data-ps="src/pages/website-check.astro:3533h8">
+            <h4 class="font-bold text-foreground mb-2" data-ps="src/pages/website-check.astro:1hmg70">Was passiert nach dem Absenden?</h4>
+            <p class="text-muted-foreground leading-relaxed m-0" data-ps="src/pages/website-check.astro:cxcgc6">
+              Sie erhalten Ihre Zusammenfassung per E-Mail. Wenn Sie möchten, können wir im Anschluss einen kurzen 15-minütigen Strategie-Call vereinbaren, um offene Fragen zu besprechen.
+            </p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

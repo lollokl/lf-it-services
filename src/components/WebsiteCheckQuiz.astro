@@ -1,0 +1,822 @@
+---
+// Interactive Website-Check / Schnelltest (9 Questions per track, instant feedback)
+import Container from '@/components/Container.astro';
+
+export interface Props {
+  initialTrack?: 'website' | 'unhappy' | 'eshop';
+}
+
+const { initialTrack } = Astro.props;
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+---
+
+<div id="quiz-container" class="w-full max-w-4xl mx-auto rounded-3xl bg-surface border border-border p-6 sm:p-10 md:p-12 shadow-xl relative overflow-hidden transition-all duration-300" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jon">
+  <!-- Amber glow accent -->
+  <div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jom"></div>
+
+  <!-- Step 0: Track Selection -->
+  <div id="quiz-step-intro" class="relative z-10" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jol">
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/30 text-xs font-mono font-semibold text-primary uppercase tracking-wider mb-4" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jok">
+      {isEn ? 'FREE 2-MIN QUICK TEST' : 'KOSTENLOSER 2-MINUTEN SCHNELLTEST'}
+    </div>
+    <h2 class="text-h2 font-bold tracking-tight text-foreground mb-4" data-ps="src/components/WebsiteCheckQuiz.astro:b9t30w">
+      {isEn ? 'Which project can we help you assess today?' : 'Welches Vorhaben möchten Sie analysieren?'}
+    </h2>
+    <p class="text-base sm:text-lg text-muted-foreground mb-8 leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:k9llsv">
+      {isEn
+        ? 'Select your starting point below to get an honest assessment with concrete next steps tailored to your goals.'
+        : 'Wählen Sie Ihren Ausgangspunkt für eine ehrliche Einschätzung mit konkreten Empfehlungen, Zeitplänen und Kostenrahmen.'}
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8" data-ps="src/components/WebsiteCheckQuiz.astro:mx9joj">
+      <!-- Option 1: New Website -->
+      <button
+        type="button"
+        class="quiz-track-btn text-left p-6 rounded-2xl bg-background border-2 border-border hover:border-primary hover:shadow-lg transition-all group flex flex-col justify-between"
+        data-track="website"
+       data-ps="src/components/WebsiteCheckQuiz.astro:8bcdxl">
+        <div data-ps="src/components/WebsiteCheckQuiz.astro:mx9joi">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-4 group-hover:scale-105 transition-transform" data-ps="src/components/WebsiteCheckQuiz.astro:mx9joh">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-2" data-ps="src/components/WebsiteCheckQuiz.astro:py8097">
+            {isEn ? 'I need a website' : 'Ich brauche eine Website'}
+          </h3>
+          <p class="text-xs text-muted-foreground leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:k9llth">
+            {isEn ? 'Starting fresh with a high-converting, lightning-fast digital presence.' : 'Neu starten mit einem modernen, schnellen und überzeugenden Webauftritt.'}
+          </p>
+        </div>
+        <div class="mt-6 flex items-center text-xs font-semibold text-primary gap-1 group-hover:translate-x-1 transition-transform" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnv">
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b234i">{isEn ? 'Start 9 Questions' : '9 Fragen starten'}</span>
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b234j">→</span>
+        </div>
+      </button>
+
+      <!-- Option 2: Redesign -->
+      <button
+        type="button"
+        class="quiz-track-btn text-left p-6 rounded-2xl bg-background border-2 border-border hover:border-primary hover:shadow-lg transition-all group flex flex-col justify-between"
+        data-track="unhappy"
+       data-ps="src/components/WebsiteCheckQuiz.astro:8bcdxk">
+        <div data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnu">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-4 group-hover:scale-105 transition-transform" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnt">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-2" data-ps="src/components/WebsiteCheckQuiz.astro:py8096">
+            {isEn ? "I'm unhappy with my site" : 'Ich bin unzufrieden mit meiner Website'}
+          </h3>
+          <p class="text-xs text-muted-foreground leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:k9llti">
+            {isEn ? 'Audit existing bottlenecks, slow speeds, poor mobile rendering or low inquiries.' : 'Schwachstellen analysieren: Veraltetes Design, Ladezeit, SEO oder zu wenig Anfragen.'}
+          </p>
+        </div>
+        <div class="mt-6 flex items-center text-xs font-semibold text-primary gap-1 group-hover:translate-x-1 transition-transform" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jns">
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b234k">{isEn ? 'Start 9 Questions' : '9 Fragen starten'}</span>
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b234l">→</span>
+        </div>
+      </button>
+
+      <!-- Option 3: E-Shop -->
+      <button
+        type="button"
+        class="quiz-track-btn text-left p-6 rounded-2xl bg-background border-2 border-border hover:border-primary hover:shadow-lg transition-all group flex flex-col justify-between"
+        data-track="eshop"
+       data-ps="src/components/WebsiteCheckQuiz.astro:8bcdxj">
+        <div data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnr">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-4 group-hover:scale-105 transition-transform" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnq">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-2" data-ps="src/components/WebsiteCheckQuiz.astro:py8095">
+            {isEn ? 'I need an online shop' : 'Ich brauche einen Online-Shop'}
+          </h3>
+          <p class="text-xs text-muted-foreground leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:k9lltj">
+            {isEn ? 'Shopify or custom e-commerce solution with frictionless checkout and automations.' : 'Shopify oder individuelle E-Commerce-Lösung mit maximaler Conversion-Rate.'}
+          </p>
+        </div>
+        <div class="mt-6 flex items-center text-xs font-semibold text-primary gap-1 group-hover:translate-x-1 transition-transform" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnp">
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b234m">{isEn ? 'Start 9 Questions' : '9 Fragen starten'}</span>
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b234n">→</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="flex items-center justify-between text-xs text-muted-foreground border-t border-border pt-4" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jno">
+      <span class="flex items-center gap-1.5" data-ps="src/components/WebsiteCheckQuiz.astro:b234o">
+        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+        </svg>
+        {isEn ? '100% Free & non-binding' : '100% kostenlos & unverbindlich'}
+      </span>
+      <span class="flex items-center gap-1.5" data-ps="src/components/WebsiteCheckQuiz.astro:b234p">
+        <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+        </svg>
+        {isEn ? 'Takes approx. 2 minutes' : 'Dauert ca. 2 Minuten'}
+      </span>
+    </div>
+  </div>
+
+  <!-- Step Questions Container -->
+  <div id="quiz-step-questions" class="hidden relative z-10" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnn">
+    <!-- Progress Header -->
+    <div class="mb-8" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jnm">
+      <div class="flex items-center justify-between text-xs font-mono text-muted-foreground mb-2" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jn0">
+        <span id="quiz-question-counter" class="text-primary font-bold" data-ps="src/components/WebsiteCheckQuiz.astro:b234q">Frage 1 von 9</span>
+        <span id="quiz-track-badge" class="uppercase font-semibold" data-ps="src/components/WebsiteCheckQuiz.astro:b235c">Ich brauche eine Website</span>
+      </div>
+      <div class="w-full bg-border rounded-full h-2 overflow-hidden" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmz">
+        <div id="quiz-progress-bar" class="bg-primary h-2 rounded-full transition-all duration-300 w-1/12" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmy"></div>
+      </div>
+    </div>
+
+    <!-- Question Title -->
+    <h3 id="quiz-question-title" class="text-xl sm:text-2xl md:text-3xl font-bold text-foreground mb-6 min-h-[4rem] flex items-center" data-ps="src/components/WebsiteCheckQuiz.astro:py8094">
+      Fragetext...
+    </h3>
+
+    <!-- Options List -->
+    <div id="quiz-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmx">
+      <!-- Options injected by JS -->
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="flex items-center justify-between border-t border-border pt-6" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmw">
+      <button
+        id="quiz-btn-prev"
+        type="button"
+        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-border bg-background text-sm font-medium text-foreground hover:bg-surface transition-colors"
+       data-ps="src/components/WebsiteCheckQuiz.astro:8bcdxi">
+        <span data-ps="src/components/WebsiteCheckQuiz.astro:b235d">←</span>
+        <span data-ps="src/components/WebsiteCheckQuiz.astro:b235e">{isEn ? 'Back' : 'Zurück'}</span>
+      </button>
+
+      <span class="text-xs text-muted-foreground italic" data-ps="src/components/WebsiteCheckQuiz.astro:b235f">
+        {isEn ? 'Click an option to proceed' : 'Klicken Sie auf eine Option zum Fortfahren'}
+      </span>
+    </div>
+  </div>
+
+  <!-- Step Lead Capture (Fast geschafft!) -->
+  <div id="quiz-step-lead" class="hidden relative z-10" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmv">
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/30 text-xs font-mono font-semibold text-primary uppercase tracking-wider mb-3" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmu">
+      {isEn ? 'ALMOST DONE!' : 'FAST GESCHAFFT!'}
+    </div>
+    <h3 class="text-2xl sm:text-3xl font-bold text-foreground mb-3" data-ps="src/components/WebsiteCheckQuiz.astro:py808i">
+      {isEn ? 'Where should we send your personal assessment?' : 'Wohin dürfen wir Ihr persönliches Ergebnis senden?'}
+    </h3>
+    <p class="text-sm sm:text-base text-muted-foreground mb-6 leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:k9lltk">
+      {isEn
+        ? 'We will review your answers and email you a tailored summary including scope, estimated timeline and concrete recommendations.'
+        : 'Wir werten Ihre Antworten aus und senden Ihnen eine detaillierte Zusammenfassung mit konkreten Handlungsempfehlungen und Zeitschätzungen.'}
+    </p>
+
+    <form id="quiz-lead-form" class="space-y-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmt">
+        <div data-ps="src/components/WebsiteCheckQuiz.astro:mx9jms">
+          <label for="quiz-name" class="block text-xs font-mono uppercase text-foreground mb-1.5 font-semibold" data-ps="src/components/WebsiteCheckQuiz.astro:qiruan">
+            {isEn ? 'Name *' : 'Name *'}
+          </label>
+          <input
+            type="text"
+            id="quiz-name"
+            name="name"
+            required
+            placeholder={isEn ? 'John Doe' : 'Lorenzo Frizzi'}
+            class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary text-sm"
+          />
+        </div>
+
+        <div data-ps="src/components/WebsiteCheckQuiz.astro:mx9jmr">
+          <label for="quiz-email" class="block text-xs font-mono uppercase text-foreground mb-1.5 font-semibold" data-ps="src/components/WebsiteCheckQuiz.astro:qiruam">
+            {isEn ? 'Email Address *' : 'E-Mail-Adresse *'}
+          </label>
+          <input
+            type="email"
+            id="quiz-email"
+            name="email"
+            required
+            placeholder="office@unternehmen.at"
+            class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary text-sm"
+          />
+        </div>
+      </div>
+
+      <div data-ps="src/components/WebsiteCheckQuiz.astro:qr8897">
+        <label for="quiz-company" class="block text-xs font-mono uppercase text-foreground mb-1.5 font-semibold" data-ps="src/components/WebsiteCheckQuiz.astro:qirual">
+          {isEn ? 'Company / Existing Website (Optional)' : 'Unternehmen / Bestehende Website (Optional)'}
+        </label>
+        <input
+          type="text"
+          id="quiz-company"
+          name="company"
+          placeholder={isEn ? 'www.mybusiness.com or Company Ltd' : 'www.mein-unternehmen.at oder Firmenname'}
+          class="w-full px-4 py-3 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary text-sm"
+        />
+      </div>
+
+      <div class="flex items-start gap-3 pt-2" data-ps="src/components/WebsiteCheckQuiz.astro:qr8898">
+        <input
+          type="checkbox"
+          id="quiz-consent"
+          name="consent"
+          required
+          class="mt-1 h-4 w-4 rounded border-border text-primary focus:ring-primary"
+        />
+        <label for="quiz-consent" class="text-xs text-muted-foreground leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:qiruak">
+          {isEn
+            ? 'I agree that my details will be processed to evaluate this quiz and to contact me by LF IT Services.'
+            : 'Ich stimme zu, dass meine Angaben zur Auswertung dieses Schnelltests und zur Kontaktaufnahme durch LF IT Services verarbeitet werden.'}
+        </label>
+      </div>
+
+      <div id="quiz-error-msg" class="hidden text-xs text-red-500 bg-red-50 p-3 rounded-lg border border-red-200" data-ps="src/components/WebsiteCheckQuiz.astro:qr8899">
+        {isEn ? 'Please fill out all required fields.' : 'Bitte füllen Sie alle erforderlichen Felder aus.'}
+      </div>
+
+      <div class="flex items-center justify-between pt-4 border-t border-border" data-ps="src/components/WebsiteCheckQuiz.astro:qr889a">
+        <button
+          id="quiz-lead-btn-prev"
+          type="button"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-border bg-background text-sm font-medium text-foreground hover:bg-surface transition-colors"
+         data-ps="src/components/WebsiteCheckQuiz.astro:8bcdxh">
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b235g">←</span>
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b235h">{isEn ? 'Back' : 'Zurück'}</span>
+        </button>
+
+        <button
+          type="submit"
+          id="quiz-submit-btn"
+          class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-colors text-sm shadow-md"
+         data-ps="src/components/WebsiteCheckQuiz.astro:8bcdwv">
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b235i">{isEn ? 'Request Assessment' : 'Ergebnis anfordern'}</span>
+          <span data-ps="src/components/WebsiteCheckQuiz.astro:b235j">→</span>
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Step Success (Vielen Dank!) -->
+  <div id="quiz-step-success" class="hidden relative z-10 text-center py-6" data-ps="src/components/WebsiteCheckQuiz.astro:qr889b">
+    <div class="w-16 h-16 rounded-full bg-primary/15 border border-primary/30 text-primary flex items-center justify-center mx-auto mb-5" data-ps="src/components/WebsiteCheckQuiz.astro:qr889c">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+      </svg>
+    </div>
+
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/30 text-xs font-mono font-semibold text-primary uppercase tracking-wider mb-3" data-ps="src/components/WebsiteCheckQuiz.astro:qr889d">
+      {isEn ? 'THANK YOU!' : 'VIELEN DANK!'}
+    </div>
+
+    <h3 class="text-2xl sm:text-3xl font-bold text-foreground mb-4" data-ps="src/components/WebsiteCheckQuiz.astro:py808h">
+      {isEn ? 'Your Assessment Request Has Been Received!' : 'Ihr persönliches Ergebnis ist auf dem Weg!'}
+    </h3>
+
+    <p class="text-base text-muted-foreground max-w-xl mx-auto mb-8 leading-relaxed" data-ps="src/components/WebsiteCheckQuiz.astro:k9lltl">
+      {isEn
+        ? 'We have received your answers and are preparing your personalized assessment. Please check your inbox in the next few minutes (and keep an eye on your spam folder just in case).'
+        : 'Wir haben Ihre Angaben erhalten und erstellen Ihre maßgeschneiderte Auswertung. Bitte prüfen Sie in den nächsten Minuten Ihr Postfach – und werfen Sie sicherheitshalber auch einen Blick in Ihren Spam-Ordner.'}
+    </p>
+
+    <!-- Key Takeaway Card -->
+    <div id="quiz-summary-card" class="bg-background border border-border rounded-2xl p-6 text-left max-w-xl mx-auto mb-8 text-sm" data-ps="src/components/WebsiteCheckQuiz.astro:qr889e">
+      <h4 class="font-bold text-foreground mb-3 flex items-center gap-2" data-ps="src/components/WebsiteCheckQuiz.astro:ueh4ic">
+        <span class="w-2 h-2 rounded-full bg-primary" data-ps="src/components/WebsiteCheckQuiz.astro:b235k"></span>
+        {isEn ? 'Summary of your focus areas:' : 'Zusammenfassung Ihrer Schwerpunkte:'}
+      </h4>
+      <div id="quiz-summary-content" class="space-y-2 text-xs text-muted-foreground" data-ps="src/components/WebsiteCheckQuiz.astro:qr889f">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-center gap-4" data-ps="src/components/WebsiteCheckQuiz.astro:qr889g">
+      <a
+        href={isEn ? '/en/' : '/'}
+        class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-colors text-sm shadow-sm"
+      >
+        <span>{isEn ? 'Back to Homepage' : 'Zur Startseite'}</span>
+      </a>
+      <a
+        href={isEn ? '/en/#contact' : '/#contact'}
+        class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-background border border-border text-foreground font-semibold hover:border-primary/50 transition-colors text-sm"
+      >
+        <span>{isEn ? 'Direct Contact' : 'Direkter Kontakt'}</span>
+        <span>→</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script is:inline define:vars={{ isEn, initialTrack }}>
+  // Quiz dataset for all 3 tracks in both DE and EN
+  const QUIZ_DATA = {
+    website: {
+      titleDe: 'Ich brauche eine Website',
+      titleEn: 'I need a website',
+      questions: [
+        {
+          id: 'clarity',
+          textDe: 'Haben Sie bereits eine klare Vorstellung, welche Leistungen im Vordergrund stehen sollen?',
+          textEn: 'Do you already have a clear idea of which services should be highlighted?',
+          options: [
+            { labelDe: 'Ja, das Konzept steht', labelEn: 'Yes, concept is ready' },
+            { labelDe: 'Teilweise / Grobe Richtung', labelEn: 'Partially / General direction' },
+            { labelDe: 'Nein, benötige Beratung', labelEn: 'No, I need strategic advice' }
+          ]
+        },
+        {
+          id: 'target',
+          textDe: 'Welche Zielgruppe möchten Sie primär ansprechen?',
+          textEn: 'Which target audience are you primarily addressing?',
+          options: [
+            { labelDe: 'B2B Geschäftskunden & Unternehmen', labelEn: 'B2B Business & Companies' },
+            { labelDe: 'B2C Endverbraucher & Privatkunden', labelEn: 'B2C End Consumers' },
+            { labelDe: 'Regionale Kunden in Kärnten/Österreich', labelEn: 'Regional clients in Austria' },
+            { labelDe: 'International mehrsprachig (AT/DE/IT/EN)', labelEn: 'International multilingual' }
+          ]
+        },
+        {
+          id: 'design',
+          textDe: 'Haben Sie bereits ein fertiges Corporate Design (Logo, Schriften, Farben)?',
+          textEn: 'Do you already have an existing Corporate Design (logo, fonts, colors)?',
+          options: [
+            { labelDe: 'Ja, vollständiges Branding vorhanden', labelEn: 'Yes, full branding exists' },
+            { labelDe: 'Nur Logo vorhanden, Rest offen', labelEn: 'Only logo, rest is open' },
+            { labelDe: 'Nein, soll komplett neu gestaltet werden', labelEn: 'No, needs to be designed fresh' }
+          ]
+        },
+        {
+          id: 'features',
+          textDe: 'Welche besonderen Funktionen werden auf der Website benötigt?',
+          textEn: 'What special features do you need on your website?',
+          options: [
+            { labelDe: 'Interaktive Anfrage- & Kontaktformulare', labelEn: 'Interactive inquiry & contact forms' },
+            { labelDe: 'Mehrsprachigkeit (z.B. Deutsch, Englisch, Italienisch)', labelEn: 'Multilingual (DE, EN, IT)' },
+            { labelDe: 'Online-Terminbuchung & Kalendersynchronisation', labelEn: 'Online appointment booking' },
+            { labelDe: 'Portfolio, Blog & CMS für eigene Beiträge', labelEn: 'Portfolio, blog & CMS' }
+          ]
+        },
+        {
+          id: 'timeline',
+          textDe: 'Wann soll das Projekt idealerweise online gehen?',
+          textEn: 'When should the project ideally launch?',
+          options: [
+            { labelDe: 'So schnell wie möglich (< 4 Wochen)', labelEn: 'As soon as possible (< 4 weeks)' },
+            { labelDe: 'In den nächsten 1–2 Monaten', labelEn: 'Within 1-2 months' },
+            { labelDe: 'In 3–6 Monaten / Flexibel', labelEn: 'In 3-6 months / Flexible' }
+          ]
+        },
+        {
+          id: 'content',
+          textDe: 'Verfügen Sie bereits über eigene Texte und professionelles Bildmaterial?',
+          textEn: 'Do you already have texts and professional imagery?',
+          options: [
+            { labelDe: 'Ja, Texte und Fotos sind vollständig', labelEn: 'Yes, texts & photos are complete' },
+            { labelDe: 'Texte ja, Fotos/Grafiken fehlen noch', labelEn: 'Texts yes, photos need help' },
+            { labelDe: 'Nein, benötige professionelle Texterstellung & Medien', labelEn: 'No, need copywriting & media support' }
+          ]
+        },
+        {
+          id: 'seo',
+          textDe: 'Welche Bedeutung hat Suchmaschinenoptimierung (SEO) für Ihr Vorhaben?',
+          textEn: 'How important is Search Engine Optimization (SEO) to you?',
+          options: [
+            { labelDe: 'Höchste Priorität: Top-Google-Rankings gewünscht', labelEn: 'Top priority: High Google rankings' },
+            { labelDe: 'Solide technische Basis ist ausreichend', labelEn: 'Solid technical baseline is enough' },
+            { labelDe: 'Möchte ich im Erstgespräch klären', labelEn: 'I want to discuss during consultation' }
+          ]
+        },
+        {
+          id: 'maintenance',
+          textDe: 'Wie möchten Sie die Website nach dem Go-Live verwalten?',
+          textEn: 'How would you like to maintain the website after go-live?',
+          options: [
+            { labelDe: 'Rundum-Sorglos-Betreuung durch LF IT Services', labelEn: 'Full maintenance by LF IT Services' },
+            { labelDe: 'Eigenständig Texte und Bilder ändern können', labelEn: 'Edit texts & images independently' },
+            { labelDe: 'Hybrid (Updates durch LF IT, Blog selbst)', labelEn: 'Hybrid approach' }
+          ]
+        },
+        {
+          id: 'budget',
+          textDe: 'In welchem Budgetrahmen bewegt sich Ihre geplante Investition?',
+          textEn: 'What is your approximate planned investment budget?',
+          options: [
+            { labelDe: 'Kompakt: Bis 1.500 € (Launch-Paket)', labelEn: 'Compact: Up to €1,500 (Launch pack)' },
+            { labelDe: 'Mittel: 1.500 € – 3.500 € (Individuell)', labelEn: 'Standard: €1,500 - €3,500 (Custom)' },
+            { labelDe: 'Enterprise: Über 3.500 € (High-End & KI)', labelEn: 'Enterprise: Over €3,500 (High-End & AI)' }
+          ]
+        }
+      ]
+    },
+    unhappy: {
+      titleDe: 'Ich habe eine Website, bin aber nicht zufrieden',
+      titleEn: "I'm unhappy with my current website",
+      questions: [
+        {
+          id: 'bottleneck',
+          textDe: 'Was stört Sie an Ihrer aktuellen Website am meisten?',
+          textEn: 'What frustrates you most about your current website?',
+          options: [
+            { labelDe: 'Veraltetes Design & fehlende Professionalität', labelEn: 'Outdated design & look' },
+            { labelDe: 'Zu langsame Ladezeiten & schlechte Mobile-Darstellung', labelEn: 'Slow speed & poor mobile layout' },
+            { labelDe: 'Zu wenige Kundenanfragen & schlechte Conversion', labelEn: 'Too few inquiries & poor conversion' },
+            { labelDe: 'Schlechtes Google-Ranking / wird nicht gefunden', labelEn: 'Poor Google ranking / invisible' }
+          ]
+        },
+        {
+          id: 'age',
+          textDe: 'Wie alt ist Ihre bestehende Website ungefähr?',
+          textEn: 'How old is your current website approximately?',
+          options: [
+            { labelDe: '1 bis 2 Jahre alt', labelEn: '1 to 2 years old' },
+            { labelDe: '3 bis 5 Jahre alt', labelEn: '3 to 5 years old' },
+            { labelDe: 'Älter als 5 Jahre', labelEn: 'More than 5 years old' }
+          ]
+        },
+        {
+          id: 'leads',
+          textDe: 'Erhalten Sie aktuell regelmäßige qualifizierte Anfragen über die Website?',
+          textEn: 'Do you currently receive regular qualified inquiries through the site?',
+          options: [
+            { labelDe: 'Ja, aber deutlich zu wenige', labelEn: 'Yes, but far too few' },
+            { labelDe: 'Praktisch keine / sehr unregelmäßig', labelEn: 'Practically none / sporadic' },
+            { labelDe: 'Weiß ich nicht genau mangels Analytics', labelEn: 'Unknown due to lack of analytics' }
+          ]
+        },
+        {
+          id: 'system',
+          textDe: 'Auf welchem System oder CMS läuft Ihre derzeitige Website?',
+          textEn: 'Which system or CMS is your current website running on?',
+          options: [
+            { labelDe: 'WordPress / Elementor / Divi', labelEn: 'WordPress / Elementor / Divi' },
+            { labelDe: 'Wix, Squarespace oder Jimdo', labelEn: 'Wix, Squarespace or Jimdo' },
+            { labelDe: 'Individuell programmiert (HTML/PHP/React)', labelEn: 'Custom built (HTML/PHP/React)' },
+            { labelDe: 'Unbekannt / Weiß ich leider nicht', labelEn: 'Unknown' }
+          ]
+        },
+        {
+          id: 'mobile',
+          textDe: 'Wie bewerten Sie die Benutzerfreundlichkeit auf Smartphones?',
+          textEn: 'How do you rate the user experience on mobile smartphones?',
+          options: [
+            { labelDe: 'Schlecht / Text zu klein & Menü ruckelt', labelEn: 'Poor / small text & clumsy menu' },
+            { labelDe: 'Akzeptabel, aber nicht modern', labelEn: 'Acceptable, but not modern' },
+            { labelDe: 'Habe ich noch nicht genau analysiert', labelEn: 'Have not analyzed in depth' }
+          ]
+        },
+        {
+          id: 'seo_rank',
+          textDe: 'Wie zufrieden sind Sie mit Ihrer aktuellen Google-Sichtbarkeit?',
+          textEn: 'How satisfied are you with your Google search visibility?',
+          options: [
+            { labelDe: 'Sehr unzufrieden, Mitbewerber stehen vor uns', labelEn: 'Very dissatisfied, competitors rank higher' },
+            { labelDe: 'Nur bei Eingabe unseres Firmennamens auffindbar', labelEn: 'Only found when typing exact brand name' },
+            { labelDe: 'SEO wurde bisher noch gar nicht gemacht', labelEn: 'SEO was never actively done' }
+          ]
+        },
+        {
+          id: 'migration',
+          textDe: 'Sollen bestehende Inhalte und die Domain übernommen werden?',
+          textEn: 'Should existing content and domain be migrated?',
+          options: [
+            { labelDe: 'Ja, Domain behalten und Inhalte modernisieren', labelEn: 'Keep domain & modernize content' },
+            { labelDe: 'Domain behalten, Inhalte komplett neu aufsetzen', labelEn: 'Keep domain, write brand-new content' },
+            { labelDe: 'Reines Relaunch-Audit mit neuem Auftritt', labelEn: 'Complete relaunch audit' }
+          ]
+        },
+        {
+          id: 'automation',
+          textDe: 'Besteht Interesse an modernen KI-Automatisierungen (z.B. AI-Chatbot, automatisierte Lead-Qualifizierung)?',
+          textEn: 'Are you interested in modern AI automations (e.g. smart chatbot, automated lead routing)?',
+          options: [
+            { labelDe: 'Ja, hohes Interesse für mehr Effizienz', labelEn: 'Yes, high interest for efficiency' },
+            { labelDe: 'Eventuell als spätere Erweiterung', labelEn: 'Possibly as a later add-on' },
+            { labelDe: 'Nein, Fokus liegt rein auf Website-Optimierung', labelEn: 'No, focus is purely on website optimization' }
+          ]
+        },
+        {
+          id: 'timeframe',
+          textDe: 'Wann soll der Relaunch / die Überarbeitung umgesetzt werden?',
+          textEn: 'When should the relaunch / redesign be completed?',
+          options: [
+            { labelDe: 'Sehr dringend (in den nächsten 2–4 Wochen)', labelEn: 'Urgent (within 2-4 weeks)' },
+            { labelDe: 'In den nächsten 1–3 Monaten', labelEn: 'Within the next 1-3 months' },
+            { labelDe: 'Reine unverbindliche Vorab-Planung', labelEn: 'Non-binding early planning' }
+          ]
+        }
+      ]
+    },
+    eshop: {
+      titleDe: 'Ich brauche einen Online-Shop',
+      titleEn: 'I need an online shop',
+      questions: [
+        {
+          id: 'products',
+          textDe: 'Welche Art von Produkten möchten Sie online verkaufen?',
+          textEn: 'What type of products do you want to sell online?',
+          options: [
+            { labelDe: 'Physische Waren mit Versand & Lagerhaltung', labelEn: 'Physical goods with shipping' },
+            { labelDe: 'Digitale Produkte, Downloads oder Gutscheine', labelEn: 'Digital products, downloads or vouchers' },
+            { labelDe: 'B2B-Produkte mit individuellen Staffelpreisen', labelEn: 'B2B products with tier pricing' }
+          ]
+        },
+        {
+          id: 'skus',
+          textDe: 'Wie viele verschiedene Artikel sollen zum Start angeboten werden?',
+          textEn: 'How many different products will you launch with?',
+          options: [
+            { labelDe: 'Kompakt: 1 bis 20 Produkte', labelEn: 'Compact: 1 to 20 products' },
+            { labelDe: 'Mittel: 20 bis 100 Produkte', labelEn: 'Medium: 20 to 100 products' },
+            { labelDe: 'Groß: Über 100 Produkte mit Kategorien', labelEn: 'Large: 100+ products with variants' }
+          ]
+        },
+        {
+          id: 'payments',
+          textDe: 'Welche Zahlungsmethoden möchten Sie Ihren Kunden anbieten?',
+          textEn: 'Which payment methods do you want to offer your customers?',
+          options: [
+            { labelDe: 'Kreditkarte, Apple Pay & Google Pay (Stripe)', labelEn: 'Credit Card, Apple Pay & Google Pay' },
+            { labelDe: 'Klarna, PayPal & Sofortüberweisung', labelEn: 'Klarna, PayPal & Instant Pay' },
+            { labelDe: 'Kauf auf Rechnung & Vorkasse', labelEn: 'Invoice & Bank Transfer' },
+            { labelDe: 'Alle gängigen Zahlungsarten (Komplettpaket)', labelEn: 'All popular payment gateways' }
+          ]
+        },
+        {
+          id: 'platform',
+          textDe: 'Haben Sie bereits einen Favoriten für das Shop-System?',
+          textEn: 'Do you already have a preferred e-commerce platform?',
+          options: [
+            { labelDe: 'Shopify (Empfohlen: Schnell, sicher & wartungsarm)', labelEn: 'Shopify (Recommended: fast, secure)' },
+            { labelDe: 'WooCommerce / WordPress', labelEn: 'WooCommerce / WordPress' },
+            { labelDe: 'Individuelle E-Commerce-Lösung / Headless', labelEn: 'Custom E-Commerce / Headless' },
+            { labelDe: 'Keine Präferenz / Bitte um Beratung', labelEn: 'No preference / Need advice' }
+          ]
+        },
+        {
+          id: 'erp',
+          textDe: 'Werden Anbindungen an Warenwirtschaft (ERP), Buchhaltung oder CRM benötigt?',
+          textEn: 'Are ERP, inventory or accounting integrations needed?',
+          options: [
+            { labelDe: 'Ja, automatische Synchronisation erforderlich', labelEn: 'Yes, automated sync required' },
+            { labelDe: 'Nein, Shop-internes System reicht vorerst', labelEn: 'No, native shop system is enough' },
+            { labelDe: 'Soll später nachgerüstet werden', labelEn: 'Can be added later' }
+          ]
+        },
+        {
+          id: 'media',
+          textDe: 'Verfügen Sie bereits über professionelle Produktfotos und Beschreibungstexte?',
+          textEn: 'Do you already have professional product photography and descriptions?',
+          options: [
+            { labelDe: 'Ja, alles komplett vorbereitet', labelEn: 'Yes, all ready' },
+            { labelDe: 'Produktfotos da, Texte müssen optimiert werden', labelEn: 'Photos ready, texts need polish' },
+            { labelDe: 'Benötige Unterstützung bei Erstellung & KI-Optimierung', labelEn: 'Need support with creation & AI copy' }
+          ]
+        },
+        {
+          id: 'markets',
+          textDe: 'In welchen Ländern möchten Sie Ihre Produkte vertreiben?',
+          textEn: 'In which countries do you want to sell your products?',
+          options: [
+            { labelDe: 'Österreich & Deutschland (DACH-Raum)', labelEn: 'Austria & Germany (DACH region)' },
+            { labelDe: 'Gesamte Europäische Union (inkl. Italien)', labelEn: 'Entire EU (including Italy)' },
+            { labelDe: 'Weltweit mit Mehrwährungs-Support', labelEn: 'Worldwide multi-currency' }
+          ]
+        },
+        {
+          id: 'shipping',
+          textDe: 'Wie wichtig ist Ihnen die automatisierte Erstellung von Versandetiketten und Lieferscheinen?',
+          textEn: 'How important is automated shipping label & tracking generation?',
+          options: [
+            { labelDe: 'Sehr wichtig: Vollautomatische Anbindung (z.B. Post/DHL)', labelEn: 'Very important: automated carrier sync' },
+            { labelDe: 'Normaler Versandprozess reicht', labelEn: 'Standard shipping process' },
+            { labelDe: 'Abholung vor Ort / Click & Collect im Geschäft', labelEn: 'Local pickup / Click & Collect' }
+          ]
+        },
+        {
+          id: 'shop_budget',
+          textDe: 'Welcher Investitionsrahmen ist für Ihren Shop-Launch vorgesehen?',
+          textEn: 'What is your intended investment budget for the shop launch?',
+          options: [
+            { labelDe: 'Shopify Starter: Ab 1.800 €', labelEn: 'Shopify Starter: From €1,800' },
+            { labelDe: 'Shopify Pro & Custom Design: 2.500 € – 4.500 €', labelEn: 'Shopify Pro & Custom: €2,500 - €4,500' },
+            { labelDe: 'Komplexe E-Commerce Plattform: Ab 4.500 €', labelEn: 'Advanced E-Commerce: From €4,500' }
+          ]
+        }
+      ]
+    }
+  };
+
+  let currentTrackKey = initialTrack || null;
+  let currentQuestionIndex = 0;
+  const answers = {};
+
+  // DOM Elements
+  const stepIntro = document.getElementById('quiz-step-intro');
+  const stepQuestions = document.getElementById('quiz-step-questions');
+  const stepLead = document.getElementById('quiz-step-lead');
+  const stepSuccess = document.getElementById('quiz-step-success');
+
+  const questionCounter = document.getElementById('quiz-question-counter');
+  const trackBadge = document.getElementById('quiz-track-badge');
+  const progressBar = document.getElementById('quiz-progress-bar');
+  const questionTitle = document.getElementById('quiz-question-title');
+  const optionsGrid = document.getElementById('quiz-options-grid');
+  const btnPrev = document.getElementById('quiz-btn-prev');
+  const btnLeadPrev = document.getElementById('quiz-lead-btn-prev');
+
+  const leadForm = document.getElementById('quiz-lead-form');
+  const errorMsg = document.getElementById('quiz-error-msg');
+  const summaryContent = document.getElementById('quiz-summary-content');
+
+  // Check URL params for track (e.g., ?start=website | unhappy | eshop)
+  const urlParams = new URLSearchParams(window.location.search);
+  const startParam = urlParams.get('start');
+  if (startParam && QUIZ_DATA[startParam]) {
+    currentTrackKey = startParam;
+    startQuiz();
+  }
+
+  // Handle Track Selection Buttons
+  document.querySelectorAll('.quiz-track-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentTrackKey = btn.getAttribute('data-track');
+      startQuiz();
+    });
+  });
+
+  function startQuiz() {
+    if (!currentTrackKey || !QUIZ_DATA[currentTrackKey]) return;
+    currentQuestionIndex = 0;
+    stepIntro.classList.add('hidden');
+    stepLead.classList.add('hidden');
+    stepSuccess.classList.add('hidden');
+    stepQuestions.classList.remove('hidden');
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    const track = QUIZ_DATA[currentTrackKey];
+    const total = track.questions.length;
+    const q = track.questions[currentQuestionIndex];
+
+    // Update Counter & Badge
+    if (questionCounter) {
+      questionCounter.textContent = isEn 
+        ? `Question ${currentQuestionIndex + 1} of ${total}` 
+        : `Frage ${currentQuestionIndex + 1} von ${total}`;
+    }
+    if (trackBadge) {
+      trackBadge.textContent = isEn ? track.titleEn : track.titleDe;
+    }
+
+    // Update Progress Bar classes dynamically
+    const percentWidths = [
+      'w-[11%]', 'w-[22%]', 'w-[33%]', 'w-[44%]', 'w-[55%]', 'w-[66%]', 'w-[77%]', 'w-[88%]', 'w-[100%]'
+    ];
+    if (progressBar) {
+      progressBar.className = `bg-primary h-2 rounded-full transition-all duration-300 ${percentWidths[currentQuestionIndex] || 'w-[100%]'}`;
+    }
+
+    // Question Title
+    if (questionTitle) {
+      questionTitle.textContent = isEn ? q.textEn : q.textDe;
+    }
+
+    // Render Options
+    if (optionsGrid) {
+      optionsGrid.innerHTML = '';
+      q.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'w-full text-left p-4 rounded-xl bg-background border border-border hover:border-primary hover:bg-primary/5 transition-all text-sm font-semibold text-foreground flex items-center justify-between group shadow-sm';
+        
+        const label = isEn ? opt.labelEn : opt.labelDe;
+        btn.innerHTML = `
+          <span>${label}</span>
+          <span class="w-6 h-6 rounded-full border border-border group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground flex items-center justify-center text-xs transition-colors">
+            ${String.fromCharCode(65 + idx)}
+          </span>
+        `;
+
+        btn.addEventListener('click', () => {
+          answers[q.id] = {
+            question: isEn ? q.textEn : q.textDe,
+            answer: label
+          };
+          nextQuestion();
+        });
+
+        optionsGrid.appendChild(btn);
+      });
+    }
+  }
+
+  function nextQuestion() {
+    const track = QUIZ_DATA[currentTrackKey];
+    if (currentQuestionIndex < track.questions.length - 1) {
+      currentQuestionIndex++;
+      renderQuestion();
+    } else {
+      // Finished all 9 questions -> Lead capture
+      stepQuestions.classList.add('hidden');
+      stepLead.classList.remove('hidden');
+    }
+  }
+
+  // Previous button in questions
+  btnPrev?.addEventListener('click', () => {
+    if (currentQuestionIndex > 0) {
+      currentQuestionIndex--;
+      renderQuestion();
+    } else {
+      // Go back to track selection
+      stepQuestions.classList.add('hidden');
+      stepIntro.classList.remove('hidden');
+    }
+  });
+
+  // Previous button in lead capture
+  btnLeadPrev?.addEventListener('click', () => {
+    stepLead.classList.add('hidden');
+    stepQuestions.classList.remove('hidden');
+    currentQuestionIndex = QUIZ_DATA[currentTrackKey].questions.length - 1;
+    renderQuestion();
+  });
+
+  // Form submission handling
+  leadForm?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const nameInput = document.getElementById('quiz-name');
+    const emailInput = document.getElementById('quiz-email');
+    const companyInput = document.getElementById('quiz-company');
+    const consentInput = document.getElementById('quiz-consent');
+
+    if (!nameInput?.value || !emailInput?.value || !consentInput?.checked) {
+      errorMsg?.classList.remove('hidden');
+      return;
+    }
+    errorMsg?.classList.add('hidden');
+
+    const submitBtn = document.getElementById('quiz-submit-btn');
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = isEn ? 'Sending...' : 'Wird gesendet...';
+    }
+
+    const track = QUIZ_DATA[currentTrackKey];
+    const trackTitle = isEn ? track.titleEn : track.titleDe;
+
+    const payload = {
+      name: nameInput.value,
+      email: emailInput.value,
+      company: companyInput ? companyInput.value : '',
+      subject: `[Schnelltest-Ergebnis] ${nameInput.value} - ${trackTitle}`,
+      track: trackTitle,
+      quizAnswers: JSON.stringify(answers, null, 2)
+    };
+
+    try {
+      await fetch('/psapi-internal-v1/forms/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+    } catch (err) {
+      console.warn('Submission network fallback handled:', err);
+    }
+
+    // Render summary points in success screen
+    if (summaryContent) {
+      summaryContent.innerHTML = '';
+      const summaryItems = [
+        `<strong>${isEn ? 'Selected track' : 'Gewählter Bereich'}:</strong> ${trackTitle}`,
+        `<strong>${isEn ? 'Contact' : 'Kontakt'}:</strong> ${nameInput.value} (${emailInput.value})`,
+      ];
+      
+      // Add first 3 answers as highlights
+      Object.values(answers).slice(0, 3).forEach(item => {
+        summaryItems.push(`• <em>${item.question}:</em> <strong>${item.answer}</strong>`);
+      });
+
+      summaryItems.forEach(html => {
+        const p = document.createElement('p');
+        p.className = 'm-0';
+        p.innerHTML = html;
+        summaryContent.appendChild(p);
+      });
+    }
+
+    stepLead.classList.add('hidden');
+    stepSuccess.classList.remove('hidden');
+
+    // Scroll to top of quiz smoothly
+    document.getElementById('quiz-container')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>

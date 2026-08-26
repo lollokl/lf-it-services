@@ -1,0 +1,1204 @@
+[
+  {
+    "index": 0,
+    "heading": "Site header / navigation (port into Navigation.astro)",
+    "widgetTypes": [
+      "nav"
+    ],
+    "html": "<header id=\"site_menu_header\" class=\"site-header\" style> <div class=\"main-logo\"> </div> <nav class=\"main-navigation\"> <div class=\"menu-cover-title header-container dsn-container\">Menu</div> <ul id=\"dsn-primary-list\" class=\"primary-nav h2\" style=\"--dsn-li-name: dsn0;\"> <li class=\"nav-item has-sub-menu\" style=\"--dsn-li-index: 0;\"> <a href=\"https://lorenzo-it.com/index.php\"> <span class=\"overflow\">Home</span> </a> </li> <li class=\"nav-item\" style=\"--dsn-li-index: 1;\"> <a href=\"https://lorenzo-it.com/services.php\"> <span class=\"overflow\">Services</span> </a> </li> <li class=\"nav-item\" style=\"--dsn-li-index: 2;\"> <a href=\"https://lorenzo-it.com/project-2.php\"> <span class=\"overflow\">About Me</span> </a> </li> <li class=\"nav-item\" style=\"--dsn-li-index: 3;\"> <a href=\"https://lorenzo-it.com/about.php\"> <span class=\"overflow\">Imprint</span> </a> </li> <li class=\"nav-item\" style=\"--dsn-li-index: 4;\"> <a href=\"https://lorenzo-it.com/contact3.php\"> <span class=\"overflow\">Contact</span> </a> </li> <li class=\"nav-item\" style=\"--dsn-li-index: 5;\"> <a href=\"https://lorenzo-it.com/blog.php?lang=en\"> <span class=\"overflow\">Blog</span> </a> </li> <li class=\"nav-item lang-switcher-item\" style=\"--dsn-li-index: 6;\"> <a href=\"https://lorenzo-it.com/index.php?lang=de\" class=\"lang-inactive\">DE</a> <span class=\"lang-sep\">·</span> <span class=\"lang-active\">EN</span> </li> </ul> <div class=\"container-content d-flex flex-column justify-content-center section-margin\"> <div class=\"nav__info\"> <div class=\"nav-content\"> <h5 class=\"sm-title-block mb-10\">Headquarters</h5> Osterwitzgasse 2-4, A-9020 Klagenfurt AUSTRIA </div> <div class=\"nav-content mt-30\"> <h5 class=\"sm-title-block mb-10\">Contact</h5> <p class=\"links over-hidden mb-1\"> <a class=\"link-hover d-block\" href=\"tel:+43 677 63686221\">+43 677 63686221</a> </p> <p class=\"links over-hidden\"><a class=\"link-hover\" href=\"mailto:hello@lorenzo-it.com\">hello@lorenzo-it.com</a></p> </div> </div> <div class=\"nav-social nav-content mt-30\"> <div class=\"nav-social-inner p-relative\"> <h5 class=\"sm-title-block mb-10\">Process</h5> <ul style=\"--dsn-li-name: dsn1;\"> <li style=\"--dsn-li-index: 0;\">Discovery</li> <li style=\"--dsn-li-index: 1;\">Design</li> <li style=\"--dsn-li-index: 2;\">Development</li> <li style=\"--dsn-li-index: 3;\">Launch</li> </ul> </div> </div> </div> </nav> <div id=\"navbar_toggle\" class=\"navbar-toggle\"> <div class=\"toggle-icon\"> <div class=\"toggle-line\"></div> <div class=\"toggle-line\"></div> <div class=\"toggle-line\"></div> </div> <div class=\"toggle-text\"> <div class=\"text-menu words chars splitting\" style=\"--word-total: 1; --char-total: 4;\"><span class=\"word\" style=\"--word-index: 0;\"><span class=\"char\" style=\"--char-index: 0;\">M</span><span class=\"char\" style=\"--char-index: 1;\">e</span><span class=\"char\" style=\"--char-index: 2;\">n</span><span class=\"char\" style=\"--char-index: 3;\">u</span></span></div> <div class=\"text-open words chars splitting\" style=\"--word-total: 1; --char-total: 4;\"><span class=\"word\" style=\"--word-index: 0;\"><span class=\"char\" style=\"--char-index: 0;\">O</span><span class=\"char\" style=\"--char-index: 1;\">p</span><span class=\"char\" style=\"--char-index: 2;\">e</span><span class=\"char\" style=\"--char-index: 3;\">n</span></span></div> <div class=\"text-close words chars splitting\" style=\"--word-total: 1; --char-total: 5;\"><span class=\"word\" style=\"--word-index: 0;\"><span class=\"char\" style=\"--char-index: 0;\">C</span><span class=\"char\" style=\"--char-index: 1;\">l</span><span class=\"char\" style=\"--char-index: 2;\">o</span><span class=\"char\" style=\"--char-index: 3;\">s</span><span class=\"char\" style=\"--char-index: 4;\">e</span></span></div> </div> </div> <div class=\"bg-load background-main\"></div> <svg width=\"100%\" height=\"100%\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" class=\"bg-load dsn-svg-transition\"> <path vector-effect=\"non-scaling-stroke\" d=\"M 0 100 V 100 Q 50 100 100 100 V 100 z\"></path> </svg> </header>",
+    "elementStyles": [
+      {
+        "tag": "a",
+        "cls": "custom-logo-link",
+        "color": "rgb(92, 92, 92)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "img",
+        "cls": "custom-logo",
+        "color": "rgb(92, 92, 92)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Home",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Services",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "About Me",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Imprint",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Contact",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Blog",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "li",
+        "cls": "nav-item",
+        "text": "DE · EN",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0.2)",
+        "border": "1px solid rgba(255, 255, 255, 0.2)",
+        "borderRadius": "40px",
+        "fontSize": "16.5px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "cls": "lang-inactive",
+        "text": "DE",
+        "color": "rgb(255, 255, 255)",
+        "fontSize": "16.5px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h5",
+        "cls": "sm-title-block",
+        "text": "Headquarters",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "h5",
+        "cls": "sm-title-block",
+        "text": "Contact",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "cls": "link-hover",
+        "text": "+43 677 63686221",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "cls": "link-hover",
+        "text": "hello@lorenzo-it.com",
+        "color": "rgb(0, 0, 0)",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h5",
+        "cls": "sm-title-block",
+        "text": "Process",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "16px",
+        "fontWeight": "600"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "heading": "Professional website from €900",
+    "html": "<section class=\"lf-pricing-hook\"> <div class=\"container\"> <div class=\"lf-pricing-inner\"> <div class=\"lf-pricing-copy\"> <span class=\"lf-pricing-label\">Launch offer</span> <h2 class=\"lf-pricing-title\">Professional website from €900</h2> <p class=\"lf-pricing-subtitle\">No heavy templates, no website builder: custom code, IIS/PHP, one direct point of contact from start to finish.</p> <ul class=\"lf-pricing-features\"> <li> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Custom business website </li> <li> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Basic SEO optimization included </li> <li> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> First year of hosting included </li> <li> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Ready from 1 week </li> </ul> <div class=\"lf-pricing-compare\"> <span class=\"lf-pricing-compare-label\">Why not an agency or website builder</span> <div class=\"lf-pricing-compare-grid\"> <div class=\"lf-pricing-compare-head lf-pricing-compare-them\">Agency / Builder</div> <div class=\"lf-pricing-compare-head lf-pricing-compare-us\">LF IT Services</div> <div class=\"lf-pricing-compare-them\"> <svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M18 6L6 18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Rotating account managers, long communication chains </div> <div class=\"lf-pricing-compare-us\"> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> One direct point of contact, start to finish </div> <div class=\"lf-pricing-compare-them\"> <svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M18 6L6 18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Generic template, reskinned </div> <div class=\"lf-pricing-compare-us\"> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Custom code, no unnecessary bloat </div> <div class=\"lf-pricing-compare-them\"> <svg viewBox=\"0 0 24 24\"><path d=\"M6 6l12 12M18 6L6 18\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> Hidden extra costs and recurring fees </div> <div class=\"lf-pricing-compare-us\"> <svg viewBox=\"0 0 24 24\"><path d=\"M5 13l4 4L19 7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> First year of hosting included, no surprises </div> </div> </div> </div> <div class=\"lf-pricing-card\"> <span class=\"lf-pricing-prefix\">from</span> <span class=\"lf-pricing-value\">€900</span> <span class=\"lf-pricing-note\">Base package</span> <div class=\"dsn-btn dsn-btn-shape d-flex lf-pricing-btn\"> <a class=\"button effect-ajax\" href=\"https://lorenzo-it.com/contact3.php?lang=en\"> <span class=\"title-btn text-upper p-relative z-index-1\"> <span>Request a quote</span> </span> </a> <span class=\"icon\"> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 512\"> <path d=\"M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z\"></path> </svg> </span> </div> <p class=\"lf-pricing-guarantee\"> <svg viewBox=\"0 0 24 24\"><path d=\"M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> The quote you receive is the final price. No hidden extra costs. </p> <p class=\"lf-pricing-urgency\">I take on a limited number of new projects each month (1-2) to keep quality and delivery times high.</p> </div> </div> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "h2",
+        "cls": "lf-pricing-title",
+        "text": "Professional website from €900",
+        "color": "rgb(26, 26, 26)",
+        "fontSize": "36px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "svg",
+        "color": "rgba(0, 0, 0, 0.75)",
+        "border": "1px solid rgba(203, 168, 69, 0.4)",
+        "borderRadius": "50%",
+        "width": 18,
+        "height": 18,
+        "viewBox": "0 0 24 24",
+        "fontSize": "12.75px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-pricing-compare",
+        "text": "Why not an agency or website b",
+        "color": "rgb(26, 26, 26)",
+        "border": "1px solid rgba(0, 0, 0, 0.12)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-pricing-compare-head",
+        "text": "Agency / Builder",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.1)",
+        "fontSize": "11.7px",
+        "fontWeight": "800"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-pricing-compare-head",
+        "text": "LF IT Services",
+        "color": "rgb(26, 26, 26)",
+        "border": "1px solid rgba(0, 0, 0, 0.1)",
+        "fontSize": "11.7px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgba(0, 0, 0, 0.45)",
+        "width": 15,
+        "height": 15,
+        "viewBox": "0 0 24 24",
+        "fontSize": "11.7px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(26, 26, 26)",
+        "width": 15,
+        "height": 15,
+        "viewBox": "0 0 24 24",
+        "fontSize": "11.7px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-pricing-card",
+        "text": "from\n                €900\n    ",
+        "color": "rgb(26, 26, 26)",
+        "backgroundColor": "rgb(26, 26, 26)",
+        "border": "3px solid rgb(203, 168, 69)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "cls": "button",
+        "text": "Request a quote",
+        "color": "rgb(26, 26, 26)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "30px",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "icon",
+        "color": "rgb(26, 26, 26)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "50%",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgba(255, 255, 255, 0.7)",
+        "width": 15,
+        "height": 15,
+        "viewBox": "0 0 24 24",
+        "fontSize": "10.8px",
+        "fontWeight": "500"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "heading": "Starting fresh or improving what you have? Find out in 2 minutes .",
+    "html": "<section class=\"lf-webcheck-teaser\"> <div class=\"wct-glow wct-glow-1\"></div> <div class=\"wct-glow wct-glow-2\"></div> <div class=\"wct-grid-overlay\"></div> <div class=\"container\"> <div class=\"wct-inner\"> <span class=\"wct-label\">FREE QUICK TEST</span> <h2 class=\"wct-title\">Starting fresh or improving what you have? Find out in <span class=\"wct-accent\">2 minutes</span>.</h2> <p class=\"wct-subtitle\">Whether you're starting from scratch or want to improve an existing site — 9 short questions, an honest assessment straight to your inbox, with concrete next steps.</p> <div class=\"wct-stats\" id=\"wctStats\"> <div class=\"wct-stat\"> <span class=\"wct-stat-num\">0</span> <span class=\"wct-stat-lb\">Questions</span> </div> <div class=\"wct-stat-sep\"></div> <div class=\"wct-stat\"> <span class=\"wct-stat-num\">0</span> <span class=\"wct-stat-lb\">Minutes</span> </div> <div class=\"wct-stat-sep\"></div> <div class=\"wct-stat\"> <span class=\"wct-stat-num\">0</span> <span class=\"wct-stat-lb\">% free</span> </div> </div> <div class=\"wct-paths\"> <a class=\"wct-path-card\" href=\"https://lorenzo-it.com/website-check.php?lang=en&amp;start=website\"> <svg viewBox=\"0 0 24 24\"><path d=\"M3 9.5L12 3l9 6.5M5 9v11h14V9M9 20v-6h6v6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> <span>I need a website</span> <i class=\"wct-arrow\">→</i> </a> <a class=\"wct-path-card\" href=\"https://lorenzo-it.com/website-check.php?lang=en&amp;start=unhappy\"> <svg viewBox=\"0 0 24 24\"><path d=\"M12 21c-4.97-3-9-6.5-9-11a5 5 0 019-3 5 5 0 019 3c0 4.5-4.03 8-9 11z\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M9 10.5l1.8 1.8L15 8.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg> <span>I'm unhappy with my site</span> <i class=\"wct-arrow\">→</i> </a> <a class=\"wct-path-card\" href=\"https://lorenzo-it.com/website-check.php?lang=en&amp;start=eshop\"> <svg viewBox=\"0 0 24 24\"><path d=\"M3 4h2l2.6 12.6a2 2 0 002 1.4h8.8a2 2 0 002-1.6L21 8H6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"9.5\" cy=\"20.5\" r=\"1\"></circle><circle cx=\"17.5\" cy=\"20.5\" r=\"1\"></circle></svg> <span>I need an online shop</span> <i class=\"wct-arrow\">→</i> </a> </div> <p class=\"wct-fineprint\">No sign-up required · Result delivered instantly by email</p> </div> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "h2",
+        "cls": "wct-title",
+        "text": "Starting fresh or improving wh",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "45px",
+        "fontWeight": "800"
+      },
+      {
+        "tag": "div",
+        "cls": "wct-stat-sep",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(255, 255, 255, 0.15)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "cls": "wct-path-card",
+        "text": "I need a website\n             ",
+        "color": "rgba(9, 9, 9, 0.62)",
+        "backgroundColor": "rgba(255, 255, 255, 0.03)",
+        "border": "2px solid rgba(4, 4, 4, 0.26)",
+        "borderRadius": "14px",
+        "fontSize": "12.75px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "svg",
+        "color": "rgba(9, 9, 9, 0.62)",
+        "width": 22,
+        "height": 22,
+        "viewBox": "0 0 24 24",
+        "fontSize": "12.75px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "cls": "wct-path-card",
+        "text": "I'm unhappy with my site\n     ",
+        "color": "rgba(9, 9, 9, 0.62)",
+        "backgroundColor": "rgba(255, 255, 255, 0.03)",
+        "border": "2px solid rgba(4, 4, 4, 0.26)",
+        "borderRadius": "14px",
+        "fontSize": "12.75px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "cls": "wct-path-card",
+        "text": "I need an online shop\n        ",
+        "color": "rgba(9, 9, 9, 0.62)",
+        "backgroundColor": "rgba(255, 255, 255, 0.03)",
+        "border": "2px solid rgba(4, 4, 4, 0.26)",
+        "borderRadius": "14px",
+        "fontSize": "12.75px",
+        "fontWeight": "600"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "heading": "I AM LORENZO",
+    "html": "<section class=\"about-personal-2 section-margin lf-about-photo-section\"> <div class=\"container\"> <div class=\"box-title\"> <h2 class=\"title-lg text-upper dsn-not-animate\">I AM <br> LORENZO</h2> <h3 class=\"about-subtitle\">your direct IT partner</h3> </div> <div class=\"lf-about-grid mt-70\"> <div class=\"lf-about-photo-wrap\"> <div class=\"lf-about-photo-blob\"></div> <div class=\"lf-about-photo-mask\"> <img src=\"https://lorenzo-it.com/assets/img/lollogrey2.webp\" alt=\"Lorenzo Frizzi\" class=\"lf-about-photo\"> </div> </div> <div class=\"lf-about-text-col\"> <p class=\"title-block text-upper\"> I help businesses build custom websites, software solutions, AI tools and digital products that are fast, reliable and built to grow. Every project is handled directly by me — from the first conversation to the final launch. No intermediaries, no outsourcing, no unnecessary complexity. </p> <ul class=\"lf-about-facts\"> <li><strong>IT · DE · EN</strong><span>working languages</span></li> <li><strong>AT · DE · IT</strong><span>clients served directly</span></li> </ul> <div class=\"lf-footer-badges lf-about-badges\"> <div class=\"lf-footer-badge\"> <span class=\"lf-footer-badge-ring\">AI</span> <span class=\"lf-footer-badge-text\"> <strong>EU AI Act</strong> AI Literacy Certified </span> </div> <div class=\"lf-footer-badge\"> <svg class=\"lf-footer-badge-google\" viewBox=\"0 0 74 24\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M9.24 8.19v2.46h5.88c-.18 1.38-.64 2.39-1.34 3.1-.86.86-2.2 1.8-4.54 1.8-3.62 0-6.45-2.92-6.45-6.54s2.83-6.54 6.45-6.54c1.95 0 3.38.77 4.43 1.76L15.4 2.1C13.94.74 11.98 0 9.24 0 4.28 0 .11 4.04.11 9s4.17 9 9.13 9c2.68 0 4.7-.88 6.28-2.52 1.62-1.62 2.13-3.91 2.13-5.75 0-.57-.04-1.1-.13-1.54H9.24z\" fill=\"#4285F4\"></path> <path d=\"M25 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52s1.52-3.52 3.28-3.52 3.28 1.44 3.28 3.52-1.52 3.52-3.28 3.52z\" fill=\"#EA4335\"></path> <path d=\"M53.58 7.49h-.09c-.57-.68-1.67-1.3-3.06-1.3-2.91 0-5.57 2.55-5.57 5.83 0 3.26 2.66 5.79 5.57 5.79 1.39 0 2.49-.62 3.06-1.32h.09v.83c0 2.22-1.19 3.41-3.1 3.41-1.56 0-2.53-1.12-2.93-2.07l-2.22.92c.64 1.54 2.33 3.43 5.15 3.43 2.99 0 5.52-1.76 5.52-6.05V6.49h-2.42v1zm-2.93 8.03c-1.76 0-3.1-1.5-3.1-3.52s1.34-3.55 3.1-3.55c1.74 0 3.1 1.55 3.1 3.57s-1.36 3.5-3.1 3.5z\" fill=\"#4285F4\"></path> <path d=\"M38 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52s1.52-3.52 3.28-3.52 3.28 1.44 3.28 3.52-1.52 3.52-3.28 3.52z\" fill=\"#FBBC05\"></path> <path d=\"M58.43.25h2.51v17.5h-2.51z\" fill=\"#34A853\"></path> <path d=\"M68.53 15.52c-1.3 0-2.22-.59-2.82-1.76l7.77-3.21-.26-.66c-.48-1.29-1.96-3.68-4.97-3.68-2.99 0-5.48 2.35-5.48 5.81 0 3.26 2.46 5.81 5.76 5.81 2.66 0 4.2-1.63 4.84-2.57l-1.98-1.32c-.66.96-1.56 1.58-2.86 1.58zm-.18-7.15c1.03 0 1.91.53 2.2 1.28l-5.25 2.17c0-2.44 1.73-3.45 3.05-3.45z\" fill=\"#EA4335\"></path> </svg> <span class=\"lf-footer-badge-text\"> AI Fundamentals </span> </div> </div> <div class=\"dsn-btn dsn-btn-shape d-flex mt-30\"> <a class=\"button background-section v-light effect-ajax\" href=\"https://lorenzo-it.com/project-2.php\"> <span class=\"title-btn p-relative z-index-1 heading-color\"> <span>More About Me</span> </span> </a> <span class=\"icon background-section v-light\"> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 512\"> <path d=\"M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z\"></path> </svg> </span> </div> </div> </div> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "h2",
+        "cls": "title-lg",
+        "text": "I AM  LORENZO",
+        "color": "rgba(0, 0, 0, 0)",
+        "fontSize": "90px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "h3",
+        "cls": "about-subtitle",
+        "text": "your direct IT partner",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "55px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "img",
+        "cls": "lf-about-photo",
+        "color": "rgb(92, 92, 92)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "ul",
+        "cls": "lf-about-facts",
+        "text": "IT · DE · ENworking languages\n",
+        "color": "rgb(92, 92, 92)",
+        "border": "1px solid rgba(0, 0, 0, 0.1)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "lf-footer-badge-ring",
+        "text": "AI",
+        "color": "rgb(203, 168, 69)",
+        "border": "1px solid rgba(203, 168, 69, 0.5)",
+        "borderRadius": "50%",
+        "fontSize": "9.75px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(92, 92, 92)",
+        "fill": "rgb(66, 133, 244)",
+        "width": 52,
+        "height": 17,
+        "viewBox": "0 0 74 24",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "cls": "button",
+        "text": "More About Me",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(233, 233, 233)",
+        "borderRadius": "30px",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "icon",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(233, 233, 233)",
+        "borderRadius": "50%",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "heading": "Selected Projects",
+    "html": "<section class=\"our-work lf-mini-portfolio\"> <div class=\"container\"> <span class=\"lf-services-label\">Showcase</span> <h2 class=\"title text-upper mt-20 dsn-fill dsn-fill-animation words splitting\" style=\"--word-total: 2;\"><span class=\"wave-under\"><span class=\"word\" style=\"--word-index: 0; translate: none; rotate: none; scale: none; background-size: 100% 100%; transform-origin: 0% 0%; transform: translate(0px, 0px); will-change: background-size;\">Selected</span> <span class=\"word\" style=\"--word-index: 1; translate: none; rotate: none; scale: none; background-size: 100% 100%; transform-origin: 0% 0%; transform: translate(0px, 0px); will-change: background-size;\">Projects</span></span></h2> <p class=\"mt-20\"> A selection of recent websites — built directly, no agency layers. </p> <div class=\"lf-mini-portfolio-grid\"> <div class=\"lf-laptop-card\"> <div class=\"lf-laptop-mockup\"> <div class=\"lf-laptop-screen\"> <span class=\"lf-laptop-notch\"></span> <img src=\"https://lorenzo-it.com/assets/img/brand/brand/california.webp\" alt=\"California Robotics\"> </div> <div class=\"lf-laptop-base\"> <span class=\"lf-laptop-notch-base\"></span> </div> </div> <div class=\"lf-laptop-card-info\"> <h3>California Robotics</h3> <p>Development of a multilingual corporate website for a US-based provider of robotics and AI solutions.</p> </div> </div> <div class=\"lf-laptop-card\"> <div class=\"lf-laptop-mockup\"> <div class=\"lf-laptop-screen\"> <span class=\"lf-laptop-notch\"></span> <img src=\"https://lorenzo-it.com/assets/img/brand/brand/meinalpeadria.webp\" alt=\"Mein Alpeadria\"> </div> <div class=\"lf-laptop-base\"> <span class=\"lf-laptop-notch-base\"></span> </div> </div> <div class=\"lf-laptop-card-info\"> <h3>Mein Alpeadria</h3> <p>An advanced cross-border regional platform featuring intelligent AI agent integrations, interactive map scaling, and automated scheduling workflows.</p> </div> </div> <div class=\"lf-laptop-card\"> <div class=\"lf-laptop-mockup\"> <div class=\"lf-laptop-screen\"> <span class=\"lf-laptop-notch\"></span> <img src=\"https://lorenzo-it.com/assets/img/brand/brand/sirferdinand2.webp\" alt=\"Sir Ferdinand\"> </div> <div class=\"lf-laptop-base\"> <span class=\"lf-laptop-notch-base\"></span> </div> </div> <div class=\"lf-laptop-card-info\"> <h3>Sir Ferdinand</h3> <p>Elegant design layout integrated with a rock-solid codebase, highlighting high-end product presentation and scalable web elements.</p> </div> </div> </div> <div class=\"lf-mini-portfolio-cta\"> <div class=\"dsn-btn dsn-btn-shape d-flex\" style=\"display: inline-flex !important;\"> <a class=\"button effect-ajax\" href=\"https://lorenzo-it.com/portfolio.php?lang=en\"> <span class=\"title-btn text-upper p-relative z-index-1 heading-color\"> <span>View more projects</span> </span> </a> <span class=\"icon background-section\"> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 512\"> <path d=\"M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z\"></path> </svg> </span> </div> </div> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "h2",
+        "cls": "title",
+        "text": "Selected Projects",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "65px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-laptop-screen",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(11, 11, 12)",
+        "borderRadius": "14px",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "lf-laptop-notch",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px 0px 4px 4px",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "img",
+        "color": "rgb(92, 92, 92)",
+        "borderRadius": "3px",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "lf-laptop-notch-base",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(154, 154, 154)",
+        "borderRadius": "0px 0px 6px 6px",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h3",
+        "text": "California Robotics",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "15px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "h3",
+        "text": "Mein Alpeadria",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "15px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "h3",
+        "text": "Sir Ferdinand",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "15px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "cls": "button",
+        "text": "View more projects",
+        "color": "rgb(0, 0, 0)",
+        "borderRadius": "30px",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "icon",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(233, 233, 233)",
+        "borderRadius": "50%",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(92, 92, 92)",
+        "fill": "rgb(0, 0, 0)",
+        "width": 12,
+        "height": 12,
+        "viewBox": "0 0 384 512",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "heading": "Services",
+    "html": "<section class=\"lf-services-section\"> <div class=\"container\"> <div class=\"lf-services-header\"> <span class=\"lf-services-label\">What I Do</span> <h2 class=\"title text-upper mt-20 dsn-fill dsn-fill-animation words splitting\" style=\"--word-total: 1;\"><span class=\"wave-under\"><span class=\"word\" style=\"--word-index: 0; translate: none; rotate: none; scale: none; background-size: 100% 100%; transform-origin: 0% 0%; transform: translate(0px, 0px); will-change: background-size;\">Services</span></span></h2> </div> <div class=\"lf-services-grid\"> <div class=\"lf-svc-card\" style=\"cursor:pointer;\"> <div class=\"lf-svc-icon-tile\"> <svg class=\"lf-svc-icon-big\" width=\"36\" height=\"36\" viewBox=\"0 -960 960 960\" fill=\"currentColor\"><path d=\"M140-160q-24 0-42-18t-18-42v-520q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H140Zm0-60h461v-163H140v163Zm521 0h159v-386H661v386ZM140-443h461v-163H140v163Z\"></path></svg> </div> <div class=\"lf-svc-badge\"> Web Design </div> <p class=\"lf-svc-title\"><a href=\"https://lorenzo-it.com/webdesign-klagenfurt.php?lang=en\" style=\"color:inherit;text-decoration:none;\">Web Design<br> &amp; Development</a></p> <p class=\"lf-svc-desc\">I build websites that look great and actually work: fast, secure, SEO-optimised and tailored to your audience. From straightforward business websites to complex multilingual platforms.</p> <ul class=\"lf-svc-tags\"> <li>UI/UX Design</li> <li>Responsive Layouts</li> <li>PHP &amp; CMS</li> <li>SEO Optimisation</li> </ul> <div class=\"lf-svc-cluster-links\"> <a href=\"https://lorenzo-it.com/shopify-agentur-oesterreich.php?lang=en\">Shopify</a> <a href=\"https://lorenzo-it.com/php-entwicklung-kaernten.php?lang=en\">PHP</a> <a href=\"https://lorenzo-it.com/mehrsprachige-seo.php?lang=en\">SEO</a> </div> <span class=\"lf-svc-arrow\"><svg viewBox=\"0 0 24 24\"><path d=\"M7 17L17 7M17 7H7M17 7V17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span> </div> <div class=\"lf-svc-card\" style=\"cursor:pointer;\"> <div class=\"lf-svc-icon-tile\"> <svg class=\"lf-svc-icon-big\" width=\"36\" height=\"36\" viewBox=\"0 -960 960 960\" fill=\"currentColor\"><path d=\"M840-519v339q0 24-18 42t-42 18H179q-24 0-42-18t-18-42v-339q-28-24-37-59t2-70l43-135q8-27 28-42t46-15h553q28 0 49 15.5t29 41.5l44 135q11 35 1.5 70T840-519Zm-270-31q29 0 49-19t16-46l-25-165H510v165q0 26 17 45.5t43 19.5Zm-187 0q28 0 47.5-19t19.5-46v-165H350l-25 165q-4 26 14 45.5t44 19.5Zm-182 0q24 0 41.5-16.5T263-607l26-173H189l-46 146q-10 31 8 57.5t50 26.5Zm557 0q32 0 50.5-26t8.5-58l-46-146H671l26 173q3 24 20.5 40.5T758-550Z\"></path></svg> </div> <div class=\"lf-svc-badge\"> Software &amp; E-Commerce </div> <p class=\"lf-svc-title\"><a href=\"https://lorenzo-it.com/software-ecommerce.php?lang=en\" style=\"color:inherit;text-decoration:none;\">Software<br> &amp; E-Commerce</a></p> <p class=\"lf-svc-desc\">Custom web applications, business software, APIs, Shopify stores and B2B platforms. I develop with PHP, SQL, JavaScript and modern frameworks — scalable, maintainable and built around your processes.</p> <ul class=\"lf-svc-tags\"> <li>PHP &amp; SQL</li> <li>Shopify</li> <li>API Integrations</li> <li>Business Automation</li> </ul> <div class=\"lf-svc-cluster-links\"> <a href=\"https://lorenzo-it.com/shopify-agentur-oesterreich.php?lang=en\">Shopify</a> <a href=\"https://lorenzo-it.com/php-entwicklung-kaernten.php?lang=en\">PHP</a> </div> <span class=\"lf-svc-arrow\"><svg viewBox=\"0 0 24 24\"><path d=\"M7 17L17 7M17 7H7M17 7V17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span> </div> <div class=\"lf-svc-card\" style=\"cursor:pointer;\"> <div class=\"lf-svc-icon-tile\"> <svg class=\"lf-svc-icon-big\" width=\"36\" height=\"36\" viewBox=\"0 -960 960 960\" fill=\"currentColor\"><path d=\"M449-374h60l3-44q12-2 22.5-8.5T553-441l42 14 28-48-30-24q5-14 5-29t-5-29l30-24-28-48-42 14q-8-8-19-14t-22-9l-3-44h-60l-3 44q-11 3-22 9t-19 14l-42-14-28 48 30 24q-5 14-5 29t5 29l-30 24 28 48 42-14q8 8 18.5 14.5T446-418l3 44Zm-19.5-104.5Q409-499 409-528t20.5-49.5Q450-598 479-598t49.5 20.5Q549-557 549-528t-20.5 49.5Q508-458 479-458t-49.5-20.5ZM240-80v-172q-57-52-88.5-121.5T120-520q0-150 105-255t255-105q125 0 221.5 73.5T827-615l55 218q4 14-5 25.5T853-360h-93v140q0 25-17.5 42.5T700-160H600v80H240Z\"></path></svg> </div> <div class=\"lf-svc-badge\"> AI Solutions </div> <p class=\"lf-svc-title\"><a href=\"https://lorenzo-it.com/ai-solutions.php?lang=en\" style=\"color:inherit;text-decoration:none;\">AI<br> Solutions</a></p> <p class=\"lf-svc-desc\">AI-powered assistants, workflow automations, knowledge bases and custom OpenAI integrations — embedded directly into your existing systems to improve productivity and customer experience.</p> <ul class=\"lf-svc-tags\"> <li>OpenAI Integration</li> <li>Workflow Automation</li> <li>AI Chatbots</li> <li>Data Processing</li> </ul> <div class=\"lf-svc-cluster-links\"> <a href=\"https://lorenzo-it.com/ki-fuer-unternehmen.php?lang=en\">AI for Business</a> </div> <span class=\"lf-svc-arrow\"><svg viewBox=\"0 0 24 24\"><path d=\"M7 17L17 7M17 7H7M17 7V17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span> </div> <div class=\"lf-svc-card\" style=\"cursor:pointer;\"> <div class=\"lf-svc-icon-tile\"> <svg class=\"lf-svc-icon-big\" width=\"36\" height=\"36\" viewBox=\"0 -960 960 960\" fill=\"currentColor\"><path d=\"M484-120q-17 0-29-11.79-12-11.78-12-29.21 0-7 3-14.5t9-13.5l185-185-21-21-184.73 185q-6.02 6-13.05 9-7.03 3-15.06 3-17.07 0-28.61-11.5Q366-221 366-238q0-10 3-16.5t8-11.5l185-185-21-21-185 184q-6 6-13 9t-16 3q-16 0-28-12t-12-28q0-8 3-15t9-13l185-185-21-21-184 185q-5 5-12 8t-17 3q-17 0-28.5-11.21T210-393q0-8 3-15t9-13l223-223 127 127q11 11 24.5 18.5T629-491q32 0 54-20.5t22-55.5q0-14-5.5-27.5T681-621L502-800l6-7q17-16 38-24.5t42-8.5q26 0 48 8.5t40 26.5l169 170q18 18 26.5 40t8.5 51q0 20-9 40.5T845-466L512-132q-8 8-14 10t-14 2ZM169-412l-54-54q-17-16-26-38t-9-46q0-26 10-48t25-37l169-170q16-16 38-25.5t43-9.5q27 0 48 7.5t41 27.5l205 205q9 9 12.5 17t3.5 16q0 20-13 33t-33 13q-9 0-18.5-4.5T592-539L444-687 169-412Z\"></path></svg> </div> <div class=\"lf-svc-badge\"> IT Consulting </div> <p class=\"lf-svc-title\"><a href=\"https://lorenzo-it.com/it-consulting.php?lang=en\" style=\"color:inherit;text-decoration:none;\">IT<br> Consulting</a></p> <p class=\"lf-svc-desc\">Strategic IT consulting, infrastructure planning, digital transformation and technical problem solving. I help you make the right technical decisions — directly and without detours.</p> <ul class=\"lf-svc-tags\"> <li>Infrastructure Planning</li> <li>Digital Transformation</li> <li>Technical Advisory</li> <li>Server &amp; IIS</li> </ul> <div class=\"lf-svc-cluster-links\"> <a href=\"https://lorenzo-it.com/seo-audit.php?lang=en\">SEO Audit</a> <a href=\"https://lorenzo-it.com/mehrsprachige-seo.php?lang=en\">Multilingual SEO</a> </div> <span class=\"lf-svc-arrow\"><svg viewBox=\"0 0 24 24\"><path d=\"M7 17L17 7M17 7H7M17 7V17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span> </div> </div> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "div",
+        "cls": "lf-services-header",
+        "text": "What I Do\n        Services",
+        "color": "rgb(26, 26, 26)",
+        "border": "1px solid rgba(0, 0, 0, 0.1)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h2",
+        "cls": "title",
+        "text": "Services",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "65px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-card",
+        "text": "Web Design            \n       ",
+        "color": "rgb(26, 26, 26)",
+        "border": "3px solid rgb(203, 168, 69)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-icon-tile",
+        "color": "rgb(26, 26, 26)",
+        "backgroundColor": "rgba(203, 168, 69, 0.14)",
+        "borderRadius": "18px",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(184, 145, 47)",
+        "fill": "rgb(184, 145, 47)",
+        "width": 36,
+        "height": 36,
+        "viewBox": "0 -960 960 960",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-badge",
+        "text": "Web Design",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0.08)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9px",
+        "fontWeight": "800"
+      },
+      {
+        "tag": "a",
+        "text": "Web Design\n& Development",
+        "color": "rgb(26, 26, 26)",
+        "fontSize": "17.25px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "UI/UX Design",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Responsive Layouts",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "PHP & CMS",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "SEO Optimisation",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "Shopify",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9.3px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "text": "PHP",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9.3px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "text": "SEO",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9.3px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "span",
+        "cls": "lf-svc-arrow",
+        "color": "rgb(26, 26, 26)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "borderRadius": "50%",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(26, 26, 26)",
+        "width": 14,
+        "height": 14,
+        "viewBox": "0 0 24 24",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-card",
+        "text": "Software & E-Commerce         ",
+        "color": "rgb(26, 26, 26)",
+        "border": "3px solid rgb(203, 168, 69)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-badge",
+        "text": "Software & E-Commerce",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0.08)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9px",
+        "fontWeight": "800"
+      },
+      {
+        "tag": "a",
+        "text": "Software\n& E-Commerce",
+        "color": "rgb(26, 26, 26)",
+        "fontSize": "17.25px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "PHP & SQL",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Shopify",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "API Integrations",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Business Automation",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-card",
+        "text": "AI Solutions            \n     ",
+        "color": "rgb(26, 26, 26)",
+        "border": "3px solid rgb(203, 168, 69)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-badge",
+        "text": "AI Solutions",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0.08)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9px",
+        "fontWeight": "800"
+      },
+      {
+        "tag": "a",
+        "text": "AI\nSolutions",
+        "color": "rgb(26, 26, 26)",
+        "fontSize": "17.25px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "OpenAI Integration",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Workflow Automation",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "AI Chatbots",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Data Processing",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "AI for Business",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9.3px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-card",
+        "text": "IT Consulting            \n    ",
+        "color": "rgb(26, 26, 26)",
+        "border": "3px solid rgb(203, 168, 69)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "lf-svc-badge",
+        "text": "IT Consulting",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0.08)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9px",
+        "fontWeight": "800"
+      },
+      {
+        "tag": "a",
+        "text": "IT\nConsulting",
+        "color": "rgb(26, 26, 26)",
+        "fontSize": "17.25px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Infrastructure Planning",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Digital Transformation",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Technical Advisory",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "li",
+        "text": "Server & IIS",
+        "color": "rgba(0, 0, 0, 0.55)",
+        "backgroundColor": "rgba(0, 0, 0, 0.06)",
+        "fontSize": "9px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "SEO Audit",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9.3px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "text": "Multilingual SEO",
+        "color": "rgba(0, 0, 0, 0.4)",
+        "border": "1px solid rgba(0, 0, 0, 0.15)",
+        "fontSize": "9.3px",
+        "fontWeight": "600"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "heading": "From the Blog",
+    "html": "<section class=\"lf-blog-teaser\"> <div class=\"container\"> <div class=\"lf-blog-teaser__inner\"> <div class=\"lf-blog-teaser__text\"> <span class=\"lf-blog-teaser__label\">News &amp; Insights</span> <h2 class=\"title text-upper dsn-fill dsn-fill-animation words splitting\" style=\"--word-total: 3;\"><span class=\"word\" style=\"--word-index: 0; translate: none; rotate: none; scale: none; background-size: 100% 100%; transform-origin: 0% 0%; transform: translate(0px, 0px); will-change: background-size;\">From</span> <span class=\"word\" style=\"--word-index: 1; translate: none; rotate: none; scale: none; background-size: 100% 100%; transform-origin: 0% 0%; transform: translate(0px, 0px); will-change: background-size;\">the</span> <span class=\"word\" style=\"--word-index: 2; translate: none; rotate: none; scale: none; background-size: 100% 100%; transform-origin: 0% 0%; transform: translate(0px, 0px); will-change: background-size;\">Blog</span></h2> <p class=\"lf-blog-teaser__desc\">Thoughts on web development, AI solutions and digital business — straight from the field.</p> </div> <div class=\"lf-blog-teaser__cta\"> <div class=\"dsn-btn dsn-btn-shape d-flex\"> <a class=\"button background-main v-light effect-ajax\" href=\"https://lorenzo-it.com/blog.php?lang=en\"> <span class=\"title-btn p-relative z-index-1 heading-color\"> <span>Read the blog</span> </span> </a> <span class=\"icon background-main v-light\"> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 512\"> <path d=\"M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z\"></path> </svg> </span> </div> </div> </div> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "h2",
+        "cls": "title",
+        "text": "From the Blog",
+        "color": "rgb(17, 17, 17)",
+        "fontSize": "48px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "cls": "button",
+        "text": "Read the blog",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(243, 243, 243)",
+        "borderRadius": "30px",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "icon",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(243, 243, 243)",
+        "borderRadius": "50%",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(92, 92, 92)",
+        "fill": "rgb(0, 0, 0)",
+        "width": 12,
+        "height": 12,
+        "viewBox": "0 0 384 512",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "heading": "Got a project?",
+    "html": "<section class=\"next-page v-dark pt-section pb-50\"> <div class=\"container\"> <div class=\"tob-box d-flex justify-content-between align-items-end border-bottom pb-50 mb-50\"> <h2 class=\"title text-upper\">Got a<br> project?</h2> <div class=\"dsn-btn dsn-btn-shape d-flex\"> <a class=\"button background-main v-light effect-ajax\" href=\"https://lorenzo-it.com/contact3.php\"> <span class=\"title-btn p-relative z-index-1 heading-color\"> <span>Let's talk!</span> </span> </a> <span class=\"icon background-main v-light\"> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 384 512\"> <path d=\"M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z\"></path> </svg> </span> </div> </div> </div> <div class=\"container over-hidden\"> <div class=\"bottom-box\"> <div class=\"d-flex gap-10 justify-content-between flex-wrap\"> <div class=\"info-item\"> <h6 class=\"mb-10 dsn-up-section opacity-70\" style=\"font-size: 13px; letter-spacing: 2px;\">Email</h6> <a class=\"text-upper heading-color\" style=\"font-weight: 700;\" href=\"https://lorenzo-it.com/contact3.php\">hello@lorenzo-it.com</a> </div> <div class=\"info-item\"> <h6 class=\"mb-10 dsn-up-section opacity-70\" style=\"font-size: 13px; letter-spacing: 2px;\">Phone</h6> <a class=\"text-upper heading-color\" style=\"font-weight: 700;\" href=\"tel:+4367763686221\">+43 677 63686221</a> </div> <div class=\"info-item\"> <h6 class=\"mb-10 dsn-up-section opacity-70\" style=\"font-size: 13px; letter-spacing: 2px;\">Headquarters</h6> <p class=\"text-upper heading-color\" style=\"font-weight: 700; margin-bottom: 0;\">Osterwitzgasse 2-4, A-9020 Klagenfurt AUSTRIA</p> </div> </div> </div> </div> <div class=\"footer-seo-wrapper-lorit\"> <div class=\"container\"> <div class=\"footer-seo-grid-lorit\"> <div class=\"footer-seo-col-lorit\"> <h4>Services</h4> <ul> <li><a href=\"https://lorenzo-it.com/webdesign-klagenfurt.php?lang=en\">Web Design</a></li> <li><a href=\"https://lorenzo-it.com/software-ecommerce.php?lang=en\">Software &amp; E-Commerce</a></li> <li><a href=\"https://lorenzo-it.com/ai-solutions.php?lang=en\">AI Solutions</a></li> <li><a href=\"https://lorenzo-it.com/it-consulting.php?lang=en\">IT Consulting</a></li> <li><a href=\"https://lorenzo-it.com/shopify-oesterreich.php?lang=en\">Shopify</a></li> </ul> </div> <div class=\"footer-seo-col-lorit\"> <h4>EXPERTISE</h4> <ul> <li><a href=\"https://lorenzo-it.com/webdesign-oesterreich.php?lang=en\">Webdesign Oesterreich</a></li> <li><a href=\"https://lorenzo-it.com/shopify-oesterreich.php?lang=en\">Shopify Agentur</a></li> <li><a href=\"https://lorenzo-it.com/php-entwicklung-kaernten.php?lang=en\">PHP Development</a></li> <li><a href=\"https://lorenzo-it.com/seo-audit.php?lang=en\">SEO Audit</a></li> <li><a href=\"https://lorenzo-it.com/mehrsprachige-seo.php?lang=en\">SEO Multilingual</a></li> <li><a href=\"https://lorenzo-it.com/ai-solutions.php?lang=en\">AI for Business</a></li> </ul> </div> <div class=\"footer-seo-col-lorit\"> <h4>Locations</h4> <ul> <li><a href=\"https://lorenzo-it.com/webdesign-klagenfurt.php?lang=en\">Webdesign Klagenfurt</a></li> <li><a href=\"https://lorenzo-it.com/webdesign-kaernten.php?lang=en\">Webdesign Kärnten</a></li> <li><a href=\"https://lorenzo-it.com/webdesign-villach.php?lang=en\">Webdesign Villach</a></li> <li><a href=\"https://lorenzo-it.com/webdesign-sankt-veit.php?lang=en\">Webdesign St. Veit a. d. Glan</a></li> <li><a href=\"https://lorenzo-it.com/webdesign-graz.php?lang=en\">Webdesign Graz</a></li> <li><a href=\"https://lorenzo-it.com/webdesign-wien.php?lang=en\">Webdesign Wien / Vienna</a></li> <li><a href=\"https://lorenzo-it.com/webdesign-salzburg.php?lang=en\">Webdesign Salzburg</a></li> </ul> </div> <div class=\"footer-seo-col-lorit\"> <h4>Industries</h4> <ul> <li><a href=\"https://lorenzo-it.com/contact3.php?lang=en\">Hospitality &amp; Tourism</a></li> <li><a href=\"https://lorenzo-it.com/contact3.php?lang=en\">Retail &amp; E-Commerce</a></li> <li><a href=\"https://lorenzo-it.com/contact3.php?lang=en\">Professional Services</a></li> <li><a href=\"https://lorenzo-it.com/contact3.php?lang=en\">Manufacturing &amp; B2B</a></li> <li><a href=\"https://lorenzo-it.com/contact3.php?lang=en\">Medical &amp; Healthcare</a></li> </ul> </div> <div class=\"footer-seo-col-lorit\"> <h4>Blog</h4> <ul> <li><a href=\"https://lorenzo-it.com/blog.php?lang=en\">Blog</a></li> <li><a href=\"https://lorenzo-it.com/blog.php?lang=en\">All articles</a></li> </ul> </div> </div> </div> </div> <div class=\"container\"> <footer class=\"footer-personal v-light mt-50\"> <div class=\"d-grid grid-md-3 align-items-center\"> <div class=\"links\"> <ul class=\"d-flex\"> <li><a href=\"https://lorenzo-it.com/about.php\">Imprint</a></li> <li><a href=\"https://lorenzo-it.com/blog.php?lang=en\">Blog</a></li> <li><a href=\"https://lorenzo-it.com/contact3.php\">Contact</a></li> </ul> </div> <div class=\"lf-footer-badges\"> <div class=\"lf-footer-badge\"> <span class=\"lf-footer-badge-ring\">AI</span> <span class=\"lf-footer-badge-text\"> <strong>EU AI Act</strong> AI Literacy Certified </span> </div> <div class=\"lf-footer-badge\"> <svg class=\"lf-footer-badge-google\" viewBox=\"0 0 74 24\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M9.24 8.19v2.46h5.88c-.18 1.38-.64 2.39-1.34 3.1-.86.86-2.2 1.8-4.54 1.8-3.62 0-6.45-2.92-6.45-6.54s2.83-6.54 6.45-6.54c1.95 0 3.38.77 4.43 1.76L15.4 2.1C13.94.74 11.98 0 9.24 0 4.28 0 .11 4.04.11 9s4.17 9 9.13 9c2.68 0 4.7-.88 6.28-2.52 1.62-1.62 2.13-3.91 2.13-5.75 0-.57-.04-1.1-.13-1.54H9.24z\" fill=\"#4285F4\"></path> <path d=\"M25 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52s1.52-3.52 3.28-3.52 3.28 1.44 3.28 3.52-1.52 3.52-3.28 3.52z\" fill=\"#EA4335\"></path> <path d=\"M53.58 7.49h-.09c-.57-.68-1.67-1.3-3.06-1.3-2.91 0-5.57 2.55-5.57 5.83 0 3.26 2.66 5.79 5.57 5.79 1.39 0 2.49-.62 3.06-1.32h.09v.83c0 2.22-1.19 3.41-3.1 3.41-1.56 0-2.53-1.12-2.93-2.07l-2.22.92c.64 1.54 2.33 3.43 5.15 3.43 2.99 0 5.52-1.76 5.52-6.05V6.49h-2.42v1zm-2.93 8.03c-1.76 0-3.1-1.5-3.1-3.52s1.34-3.55 3.1-3.55c1.74 0 3.1 1.55 3.1 3.57s-1.36 3.5-3.1 3.5z\" fill=\"#4285F4\"></path> <path d=\"M38 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52s1.52-3.52 3.28-3.52 3.28 1.44 3.28 3.52-1.52 3.52-3.28 3.52z\" fill=\"#FBBC05\"></path> <path d=\"M58.43.25h2.51v17.5h-2.51z\" fill=\"#34A853\"></path> <path d=\"M68.53 15.52c-1.3 0-2.22-.59-2.82-1.76l7.77-3.21-.26-.66c-.48-1.29-1.96-3.68-4.97-3.68-2.99 0-5.48 2.35-5.48 5.81 0 3.26 2.46 5.81 5.76 5.81 2.66 0 4.2-1.63 4.84-2.57l-1.98-1.32c-.66.96-1.56 1.58-2.86 1.58zm-.18-7.15c1.03 0 1.91.53 2.2 1.28l-5.25 2.17c0-2.44 1.73-3.45 3.05-3.45z\" fill=\"#EA4335\"></path> </svg> <span class=\"lf-footer-badge-text\"> AI Fundamentals </span> </div> </div> <div class=\"dsn-logo main-logo d-flex align-items-center justify-content-center\"> <div class=\"main-logo\"> </div> </div> <div class=\"copyright\"> <p class=\"over-hidden\">© 2025 Built by Lorenzo · LF it Services</p> </div> </div> </footer> </div> </section>",
+    "elementStyles": [
+      {
+        "tag": "div",
+        "cls": "tob-box",
+        "text": "Got a\nproject?\n\n              ",
+        "color": "rgb(217, 217, 217)",
+        "border": "1px solid rgb(55, 55, 55)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h2",
+        "cls": "title",
+        "text": "Got a\nproject?",
+        "color": "rgb(255, 255, 255)",
+        "fontSize": "65px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "cls": "button",
+        "text": "Let's talk!",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(243, 243, 243)",
+        "borderRadius": "30px",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "icon",
+        "color": "rgb(92, 92, 92)",
+        "backgroundColor": "rgb(243, 243, 243)",
+        "borderRadius": "50%",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(92, 92, 92)",
+        "fill": "rgb(0, 0, 0)",
+        "width": 12,
+        "height": 12,
+        "viewBox": "0 0 384 512",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h6",
+        "cls": "mb-10",
+        "text": "Email",
+        "color": "rgb(255, 255, 255)",
+        "fontSize": "13px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "cls": "text-upper",
+        "text": "hello@lorenzo-it.com",
+        "color": "rgb(255, 255, 255)",
+        "border": "1px solid rgba(156, 123, 26, 0.35)",
+        "fontSize": "15px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "h6",
+        "cls": "mb-10",
+        "text": "Phone",
+        "color": "rgb(255, 255, 255)",
+        "fontSize": "13px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "a",
+        "cls": "text-upper",
+        "text": "+43 677 63686221",
+        "color": "rgb(255, 255, 255)",
+        "border": "1px solid rgba(156, 123, 26, 0.35)",
+        "fontSize": "15px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "h6",
+        "cls": "mb-10",
+        "text": "Headquarters",
+        "color": "rgb(255, 255, 255)",
+        "fontSize": "13px",
+        "fontWeight": "600"
+      },
+      {
+        "tag": "div",
+        "cls": "footer-seo-wrapper-lorit",
+        "text": "Services\n                     ",
+        "color": "rgb(217, 217, 217)",
+        "backgroundColor": "rgb(17, 17, 17)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "div",
+        "cls": "footer-seo-grid-lorit",
+        "text": "Services\n                     ",
+        "color": "rgb(217, 217, 217)",
+        "border": "1px solid rgba(255, 255, 255, 0.08)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "h4",
+        "text": "Services",
+        "color": "rgb(85, 85, 85)",
+        "fontSize": "9.3px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "Web Design",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Software & E-Commerce",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "AI Solutions",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "IT Consulting",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Shopify",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "h4",
+        "text": "EXPERTISE",
+        "color": "rgb(85, 85, 85)",
+        "fontSize": "9.3px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Oesterreich",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Shopify Agentur",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "PHP Development",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "SEO Audit",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "SEO Multilingual",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "AI for Business",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "h4",
+        "text": "Locations",
+        "color": "rgb(85, 85, 85)",
+        "fontSize": "9.3px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Klagenfurt",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Kärnten",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Villach",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign St. Veit a. d. Glan",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Graz",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Wien / Vienna",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Webdesign Salzburg",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "h4",
+        "text": "Industries",
+        "color": "rgb(85, 85, 85)",
+        "fontSize": "9.3px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "a",
+        "text": "Hospitality & Tourism",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Retail & E-Commerce",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Professional Services",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Manufacturing & B2B",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "a",
+        "text": "Medical & Healthcare",
+        "color": "rgb(170, 170, 170)",
+        "fontSize": "11.25px"
+      },
+      {
+        "tag": "h4",
+        "text": "Blog",
+        "color": "rgb(85, 85, 85)",
+        "fontSize": "9.3px",
+        "fontWeight": "700"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "heading": "Site footer (port into Footer.astro)",
+    "widgetTypes": [
+      "footer"
+    ],
+    "html": "<footer class=\"footer-personal v-light mt-50\"> <div class=\"d-grid grid-md-3 align-items-center\"> <div class=\"links\"> <ul class=\"d-flex\"> <li><a href=\"https://lorenzo-it.com/about.php\">Imprint</a></li> <li><a href=\"https://lorenzo-it.com/blog.php?lang=en\">Blog</a></li> <li><a href=\"https://lorenzo-it.com/contact3.php\">Contact</a></li> </ul> </div> <div class=\"lf-footer-badges\"> <div class=\"lf-footer-badge\"> <span class=\"lf-footer-badge-ring\">AI</span> <span class=\"lf-footer-badge-text\"> <strong>EU AI Act</strong> AI Literacy Certified </span> </div> <div class=\"lf-footer-badge\"> <svg class=\"lf-footer-badge-google\" viewBox=\"0 0 74 24\" xmlns=\"http://www.w3.org/2000/svg\"> <path d=\"M9.24 8.19v2.46h5.88c-.18 1.38-.64 2.39-1.34 3.1-.86.86-2.2 1.8-4.54 1.8-3.62 0-6.45-2.92-6.45-6.54s2.83-6.54 6.45-6.54c1.95 0 3.38.77 4.43 1.76L15.4 2.1C13.94.74 11.98 0 9.24 0 4.28 0 .11 4.04.11 9s4.17 9 9.13 9c2.68 0 4.7-.88 6.28-2.52 1.62-1.62 2.13-3.91 2.13-5.75 0-.57-.04-1.1-.13-1.54H9.24z\" fill=\"#4285F4\"></path> <path d=\"M25 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52s1.52-3.52 3.28-3.52 3.28 1.44 3.28 3.52-1.52 3.52-3.28 3.52z\" fill=\"#EA4335\"></path> <path d=\"M53.58 7.49h-.09c-.57-.68-1.67-1.3-3.06-1.3-2.91 0-5.57 2.55-5.57 5.83 0 3.26 2.66 5.79 5.57 5.79 1.39 0 2.49-.62 3.06-1.32h.09v.83c0 2.22-1.19 3.41-3.1 3.41-1.56 0-2.53-1.12-2.93-2.07l-2.22.92c.64 1.54 2.33 3.43 5.15 3.43 2.99 0 5.52-1.76 5.52-6.05V6.49h-2.42v1zm-2.93 8.03c-1.76 0-3.1-1.5-3.1-3.52s1.34-3.55 3.1-3.55c1.74 0 3.1 1.55 3.1 3.57s-1.36 3.5-3.1 3.5z\" fill=\"#4285F4\"></path> <path d=\"M38 6.19c-3.21 0-5.83 2.44-5.83 5.81 0 3.34 2.62 5.81 5.83 5.81s5.83-2.46 5.83-5.81c0-3.37-2.62-5.81-5.83-5.81zm0 9.33c-1.76 0-3.28-1.45-3.28-3.52s1.52-3.52 3.28-3.52 3.28 1.44 3.28 3.52-1.52 3.52-3.28 3.52z\" fill=\"#FBBC05\"></path> <path d=\"M58.43.25h2.51v17.5h-2.51z\" fill=\"#34A853\"></path> <path d=\"M68.53 15.52c-1.3 0-2.22-.59-2.82-1.76l7.77-3.21-.26-.66c-.48-1.29-1.96-3.68-4.97-3.68-2.99 0-5.48 2.35-5.48 5.81 0 3.26 2.46 5.81 5.76 5.81 2.66 0 4.2-1.63 4.84-2.57l-1.98-1.32c-.66.96-1.56 1.58-2.86 1.58zm-.18-7.15c1.03 0 1.91.53 2.2 1.28l-5.25 2.17c0-2.44 1.73-3.45 3.05-3.45z\" fill=\"#EA4335\"></path> </svg> <span class=\"lf-footer-badge-text\"> AI Fundamentals </span> </div> </div> <div class=\"dsn-logo main-logo d-flex align-items-center justify-content-center\"> <div class=\"main-logo\"> </div> </div> <div class=\"copyright\"> <p class=\"over-hidden\">© 2025 Built by Lorenzo · LF it Services</p> </div> </div> </footer>",
+    "elementStyles": [
+      {
+        "tag": "a",
+        "text": "Imprint",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Blog",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "text": "Contact",
+        "color": "rgb(0, 0, 0)",
+        "fontSize": "14px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "span",
+        "cls": "lf-footer-badge-ring",
+        "text": "AI",
+        "color": "rgb(203, 168, 69)",
+        "border": "1px solid rgba(203, 168, 69, 0.5)",
+        "borderRadius": "50%",
+        "fontSize": "9.75px",
+        "fontWeight": "700"
+      },
+      {
+        "tag": "svg",
+        "color": "rgb(92, 92, 92)",
+        "fill": "rgb(66, 133, 244)",
+        "width": 52,
+        "height": 17,
+        "viewBox": "0 0 74 24",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "a",
+        "cls": "custom-logo-link",
+        "color": "rgb(92, 92, 92)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      },
+      {
+        "tag": "img",
+        "cls": "custom-logo",
+        "color": "rgb(92, 92, 92)",
+        "fontSize": "15px",
+        "fontWeight": "500"
+      }
+    ]
+  }
+]

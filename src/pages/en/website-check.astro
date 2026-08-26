@@ -1,0 +1,82 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/Container.astro';
+import WebsiteCheckQuiz from '@/components/WebsiteCheckQuiz.astro';
+import { SITE } from '@/config/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Free Website Quick Assessment | LF IT Services',
+  description: '9 short questions in 2 minutes to get the perfect roadmap for your website, online shop, or redesign. Receive an honest assessment with concrete next steps.',
+  url: `${SITE.url}/en/website-check`,
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: `${SITE.url}/en/`
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Website Quick Assessment',
+        item: `${SITE.url}/en/website-check`
+      }
+    ]
+  }
+};
+---
+
+<BaseLayout
+  title="Free Website Quick Assessment | LF IT Services"
+  description="9 short questions in 2 minutes to find the right digital roadmap for your project. 100% free & non-binding."
+  lang="en"
+  jsonLd={jsonLd}
+>
+  <section class="py-12 md:py-20 bg-background min-h-[80vh] flex items-center" data-ps="src/pages/en/website-check.astro:dnf2a7">
+    <Container>
+      <!-- Breadcrumb -->
+      <nav class="flex items-center gap-2 text-xs text-muted-foreground mb-8" aria-label="Breadcrumbs" data-ps="src/pages/en/website-check.astro:kpr9ak">
+        <a href="/en/" class="hover:text-primary transition-colors" data-ps="src/pages/en/website-check.astro:w6jj2r">Home</a>
+        <span data-ps="src/pages/en/website-check.astro:3ti21m">/</span>
+        <span class="text-foreground font-semibold" data-ps="src/pages/en/website-check.astro:3ti21l">Website Assessment</span>
+      </nav>
+
+      <!-- Interactive Quiz Component -->
+      <WebsiteCheckQuiz />
+
+      <!-- Trust Badges & FAQ -->
+      <div class="mt-16 max-w-3xl mx-auto border-t border-border pt-12" data-ps="src/pages/en/website-check.astro:i6e062">
+        <h3 class="text-lg font-bold text-foreground mb-6 text-center" data-ps="src/pages/en/website-check.astro:y1hbmn">
+          Frequently Asked Questions
+        </h3>
+
+        <div class="space-y-6 text-sm" data-ps="src/pages/en/website-check.astro:i6e063">
+          <div class="bg-surface border border-border rounded-2xl p-6" data-ps="src/pages/en/website-check.astro:i6e064">
+            <h4 class="font-bold text-foreground mb-2" data-ps="src/pages/en/website-check.astro:ov6q8l">How fast will I get my results?</h4>
+            <p class="text-muted-foreground leading-relaxed m-0" data-ps="src/pages/en/website-check.astro:vqmm6m">
+              You will receive your personalized assessment summary directly in your inbox within minutes. For custom scopes, Lorenzo personally reviews the answers with tailored recommendations.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-2xl p-6" data-ps="src/pages/en/website-check.astro:i6e065">
+            <h4 class="font-bold text-foreground mb-2" data-ps="src/pages/en/website-check.astro:xkfohp">Is this assessment genuinely free?</h4>
+            <p class="text-muted-foreground leading-relaxed m-0" data-ps="src/pages/en/website-check.astro:vqmm6n">
+              Yes, this test is 100% free and non-binding. There are zero hidden costs or obligations.
+            </p>
+          </div>
+
+          <div class="bg-surface border border-border rounded-2xl p-6" data-ps="src/pages/en/website-check.astro:i6e066">
+            <h4 class="font-bold text-foreground mb-2" data-ps="src/pages/en/website-check.astro:xkfohq">What happens after submitting?</h4>
+            <p class="text-muted-foreground leading-relaxed m-0" data-ps="src/pages/en/website-check.astro:vqmm6o">
+              You will receive your structured assessment by email. If you wish, you can also book a free 15-minute consultation to clarify any technical questions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

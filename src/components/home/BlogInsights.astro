@@ -1,0 +1,109 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+---
+
+<section id="blog" class="py-16 md:py-24 bg-surface border-b border-border/80" data-ps="src/components/home/BlogInsights.astro:section">
+  <Container>
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4" data-ps="src/components/home/BlogInsights.astro:318n7v">
+      <div data-ps="src/components/home/BlogInsights.astro:318n7w">
+        <span class="text-xs uppercase font-mono tracking-widest text-primary block mb-3" data-ps="src/components/home/BlogInsights.astro:ek3prx">
+          {isEn ? 'News & Insights' : 'News & Einblicke'}
+        </span>
+        <h2 class="text-h2 font-bold tracking-tight text-foreground" data-ps="src/components/home/BlogInsights.astro:kgoo0s">
+          {isEn ? 'From the Blog' : 'Aus dem Blog'}
+        </h2>
+        <p class="text-lg text-muted-foreground mt-2" data-ps="src/components/home/BlogInsights.astro:drvoey">
+          {isEn
+            ? 'Thoughts on web development, AI solutions and digital business -- straight from the field.'
+            : 'Gedanken zu Webentwicklung, KI-Lösungen und digitalem Business – direkt aus der Praxis.'}
+        </p>
+      </div>
+
+      <a href="https://www.instagram.com/lf.it.services" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline" data-ps="src/components/home/BlogInsights.astro:6nxrpw">
+        <span data-ps="src/components/home/BlogInsights.astro:ek3pry">Follow @lf.it.services</span>
+        <span data-ps="src/components/home/BlogInsights.astro:ek3prz">→</span>
+      </a>
+    </div>
+
+    <!-- Instagram & Blog Feed Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8" data-ps="src/components/home/BlogInsights.astro:g4xpks">
+      <!-- Article / Instagram Post 1 -->
+      <article class="p-6 rounded-2xl bg-background border border-border flex flex-col justify-between shadow-sm" data-ps="src/components/home/BlogInsights.astro:be0902">
+        <div data-ps="src/components/home/BlogInsights.astro:g4xpkt">
+          <div class="aspect-square overflow-hidden rounded-xl bg-black/40 mb-4 relative" data-ps="src/components/home/BlogInsights.astro:g4xpku">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/image-1024.webp"
+              alt="Webdesign aus dem Herzen des Alpe-Adria-Raums"
+              class="w-full h-full object-cover"
+              loading="lazy" data-ps="src/components/home/BlogInsights.astro:iziw9" />
+          </div>
+          <div class="text-xs font-mono text-muted-foreground mb-2" data-ps="src/components/home/BlogInsights.astro:g4xpkv">@lf.it.services</div>
+          <h3 class="text-base font-semibold text-foreground mb-3 line-clamp-2" data-ps="src/components/home/BlogInsights.astro:5s9qsk">
+            🌍 Webdesign aus dem Herzen des Alpe-Adria-Raums
+          </h3>
+          <p class="text-xs text-muted-foreground line-clamp-4 leading-relaxed mb-4" data-ps="src/components/home/BlogInsights.astro:drvoex">
+            {isEn
+              ? 'Great digital projects are born from ideas, inspiration and deep understanding of the region and its people. MeinAlpeAdria.at is one of these flagships.'
+              : 'Gute digitale Projekte entstehen nicht nur am Schreibtisch – sondern aus Ideen, Inspiration und dem Verständnis für die Region und die Menschen dahinter. MeinAlpeAdria.at ist eines dieser Projekte.'}
+          </p>
+        </div>
+        <a href="https://www.instagram.com/lf.it.services" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-primary hover:underline" data-ps="src/components/home/BlogInsights.astro:6nxrpv">
+          {isEn ? 'View on Instagram →' : 'Auf Instagram ansehen →'}
+        </a>
+      </article>
+
+      <!-- Article / Instagram Post 2 -->
+      <article class="p-6 rounded-2xl bg-background border border-border flex flex-col justify-between shadow-sm" data-ps="src/components/home/BlogInsights.astro:be0903">
+        <div data-ps="src/components/home/BlogInsights.astro:g4xpkw">
+          <div class="aspect-square overflow-hidden rounded-xl bg-black/40 mb-4 relative" data-ps="src/components/home/BlogInsights.astro:g4xpkx">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/image-1024.webp"
+              alt="Digitale Sichtbarkeit und Shopify E-Commerce"
+              class="w-full h-full object-cover"
+              loading="lazy" data-ps="src/components/home/BlogInsights.astro:iziwa" />
+          </div>
+          <div class="text-xs font-mono text-muted-foreground mb-2" data-ps="src/components/home/BlogInsights.astro:g4xpky">@lf.it.services</div>
+          <h3 class="text-base font-semibold text-foreground mb-3 line-clamp-2" data-ps="src/components/home/BlogInsights.astro:5s9qsl">
+            {isEn ? 'Modern web presence as a sales driver' : 'Ein moderner Webauftritt als Vertriebskanal'}
+          </h3>
+          <p class="text-xs text-muted-foreground line-clamp-4 leading-relaxed mb-4" data-ps="src/components/home/BlogInsights.astro:drvoew">
+            {isEn
+              ? 'Customers expect performance, responsive UI and frictionless shopping experiences. Lorenzo IT combines aesthetic web design with scalable Shopify integrations.'
+              : 'Kunden erwarten Geschwindigkeit, ein responsives Design und ein reibungsloses Einkaufserlebnis. Lorenzo IT kombiniert ästhetisches Webdesign mit hochperformanten Shopify-Lösungen.'}
+          </p>
+        </div>
+        <a href="https://www.instagram.com/lf.it.services" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-primary hover:underline" data-ps="src/components/home/BlogInsights.astro:6nxrpu">
+          {isEn ? 'View on Instagram →' : 'Auf Instagram ansehen →'}
+        </a>
+      </article>
+
+      <!-- Article / Instagram Post 3 -->
+      <article class="p-6 rounded-2xl bg-background border border-border flex flex-col justify-between shadow-sm" data-ps="src/components/home/BlogInsights.astro:be0904">
+        <div data-ps="src/components/home/BlogInsights.astro:g4xpkz">
+          <div class="aspect-square overflow-hidden rounded-xl bg-black/40 mb-4 relative" data-ps="src/components/home/BlogInsights.astro:g4xpl0">
+            <img
+              src="https://pagesmith-cdn.com/59512783/images/image-1024.webp"
+              alt="EU AI Act und KI für Unternehmen"
+              class="w-full h-full object-cover"
+              loading="lazy" data-ps="src/components/home/BlogInsights.astro:iziwb" />
+          </div>
+          <div class="text-xs font-mono text-muted-foreground mb-2" data-ps="src/components/home/BlogInsights.astro:g4xpl1">@lf.it.services</div>
+          <h3 class="text-base font-semibold text-foreground mb-3 line-clamp-2" data-ps="src/components/home/BlogInsights.astro:5s9qt7">
+            {isEn ? 'Digital visibility & AI for enterprises' : 'Digitale Sichtbarkeit & KI für Unternehmen'}
+          </h3>
+          <p class="text-xs text-muted-foreground line-clamp-4 leading-relaxed mb-4" data-ps="src/components/home/BlogInsights.astro:drvoev">
+            {isEn
+              ? 'Technical expertise combined with EU AI Act-compliant standards to digitize your brand efficiently. Direct collaboration without agency overhead.'
+              : 'Technische Expertise verbunden mit EU AI Act-konformem Know-how, um Ihre Marke effizient zu digitalisieren. Vertrauen Sie auf direkte Zusammenarbeit ohne Outsourcing.'}
+          </p>
+        </div>
+        <a href="https://www.instagram.com/lf.it.services" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-primary hover:underline" data-ps="src/components/home/BlogInsights.astro:6nxrp8">
+          {isEn ? 'View on Instagram →' : 'Auf Instagram ansehen →'}
+        </a>
+      </article>
+    </div>
+  </Container>
+</section>

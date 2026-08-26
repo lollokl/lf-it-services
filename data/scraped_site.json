@@ -1,0 +1,229 @@
+{
+  "success": true,
+  "url": "https://lorenzo-it.com",
+  "structured": {
+    "title": "Web Design, Online Shops & AI Solutions in Klagenfurt | LF IT Services",
+    "description": "Lorenzo Frizzi builds fast websites, online shops, custom software and AI automations for businesses in Klagenfurt, Austria and Italy.",
+    "url": "https://lorenzo-it.com",
+    "imageCount": 76,
+    "branding": {
+      "colors": {
+        "primary": "#0095F6",
+        "secondary": "#3897F0",
+        "accent": "#0095F6",
+        "background": "#F9F9F9",
+        "textPrimary": "#1A1A1A",
+        "link": "#CBA845"
+      },
+      "typography": {
+        "fontFamilies": {
+          "primary": "Inter",
+          "heading": "Poppins"
+        },
+        "fontStacks": {
+          "heading": [
+            "Antonio",
+            "sans-serif"
+          ],
+          "body": [
+            "Poppins",
+            "sans-serif"
+          ],
+          "paragraph": [
+            "Poppins",
+            "sans-serif"
+          ]
+        },
+        "fontSizes": {
+          "h1": "48px",
+          "h2": "36px",
+          "body": "15px"
+        }
+      },
+      "spacing": {
+        "baseUnit": 4,
+        "borderRadius": "10px"
+      },
+      "logo": "https://lorenzo-it.com/assets/img/logolfw.png",
+      "favicon": "https://lorenzo-it.com/icon.png",
+      "faviconCdn": "https://pagesmith-cdn.com/59512783/images/icon-16.webp"
+    },
+    "pages": [
+      {
+        "slug": "index",
+        "path": "/",
+        "title": "Web Design, Online Shops & AI Solutions in Klagenfurt | LF IT Services",
+        "file": "data/pages/index.md"
+      }
+    ],
+    "availablePages": [
+      {
+        "path": "/index.php",
+        "label": "Web Design, Online Shops & AI Solutions in Klagenfurt",
+        "slug": "index.php",
+        "scraped": false
+      },
+      {
+        "path": "/blog.php",
+        "label": "Buchungssystem für Ihre Hotel-Website | lorenzo-it.com",
+        "slug": "blog.php",
+        "scraped": false
+      },
+      {
+        "path": "/project-2.php",
+        "label": "About Lorenzo Frizzi | Web Designer & IT Consultant in ...",
+        "slug": "project-2.php",
+        "scraped": false
+      },
+      {
+        "path": "/contact3.php",
+        "label": "Kontakt | Webdesign & IT Consulting in Klagenfurt",
+        "slug": "contact3.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-klagenfurt.php",
+        "label": "Webdesign Klagenfurt.Php",
+        "slug": "webdesign-klagenfurt.php",
+        "scraped": false
+      },
+      {
+        "path": "/software-ecommerce.php",
+        "label": "Individuelle Software & E-Commerce | LF IT Services",
+        "slug": "software-ecommerce.php",
+        "scraped": false
+      },
+      {
+        "path": "/ai-solutions.php",
+        "label": "Ai Solutions.Php",
+        "slug": "ai-solutions.php",
+        "scraped": false
+      },
+      {
+        "path": "/it-consulting.php",
+        "label": "It Consulting.Php",
+        "slug": "it-consulting.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-villach.php",
+        "label": "Webdesign Villach.Php",
+        "slug": "webdesign-villach.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-kaernten.php",
+        "label": "Webdesign Kaernten.Php",
+        "slug": "webdesign-kaernten.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-sankt-veit.php",
+        "label": "Webdesign Sankt Veit.Php",
+        "slug": "webdesign-sankt-veit.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-graz.php",
+        "label": "Webdesign Graz.Php",
+        "slug": "webdesign-graz.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-wien.php",
+        "label": "Webdesign Wien.Php",
+        "slug": "webdesign-wien.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-salzburg.php",
+        "label": "Webdesign Salzburg.Php",
+        "slug": "webdesign-salzburg.php",
+        "scraped": false
+      },
+      {
+        "path": "/shopify-oesterreich.php",
+        "label": "Shopify Oesterreich.Php",
+        "slug": "shopify-oesterreich.php",
+        "scraped": false
+      },
+      {
+        "path": "/shopify-agentur-oesterreich.php",
+        "label": "Shopify Agentur Oesterreich.Php",
+        "slug": "shopify-agentur-oesterreich.php",
+        "scraped": false
+      },
+      {
+        "path": "/php-entwicklung-kaernten.php",
+        "label": "Php Entwicklung Kaernten.Php",
+        "slug": "php-entwicklung-kaernten.php",
+        "scraped": false
+      },
+      {
+        "path": "/seo-audit.php",
+        "label": "Seo Audit.Php",
+        "slug": "seo-audit.php",
+        "scraped": false
+      },
+      {
+        "path": "/mehrsprachige-seo.php",
+        "label": "Mehrsprachige Seo.Php",
+        "slug": "mehrsprachige-seo.php",
+        "scraped": false
+      },
+      {
+        "path": "/ki-fuer-unternehmen.php",
+        "label": "Ki Fuer Unternehmen.Php",
+        "slug": "ki-fuer-unternehmen.php",
+        "scraped": false
+      },
+      {
+        "path": "/webdesign-oesterreich.php",
+        "label": "Web Design Austria / Österreich - LF IT Services",
+        "slug": "webdesign-oesterreich.php",
+        "scraped": false
+      },
+      {
+        "path": "/thank-you.php",
+        "label": "Thank You.Php",
+        "slug": "thank-you.php",
+        "scraped": false
+      },
+      {
+        "path": "/services.php",
+        "label": "Services.Php",
+        "slug": "services.php",
+        "scraped": false
+      },
+      {
+        "path": "/about.php",
+        "label": "About.Php",
+        "slug": "about.php",
+        "scraped": false
+      },
+      {
+        "path": "/website-check.php",
+        "label": "Website Check.Php",
+        "slug": "website-check.php",
+        "scraped": false
+      },
+      {
+        "path": "/portfolio.php",
+        "label": "Portfolio.Php",
+        "slug": "portfolio.php",
+        "scraped": false
+      }
+    ]
+  },
+  "metadata": {
+    "scraper": "firecrawl-crawl-endpoint",
+    "timestamp": "2026-08-26T19:31:26.461Z",
+    "homepageContentLength": 73714,
+    "imageCount": 76,
+    "hasBranding": true,
+    "hasElementorEnrichment": false,
+    "hasVisibleIr": false,
+    "pagesDiscovered": 26,
+    "pagesScraped": 1
+  }
+}

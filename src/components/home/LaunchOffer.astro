@@ -1,0 +1,134 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+const getHref = (hash: string) => (isEn ? `/en/${hash}` : `/${hash}`);
+---
+
+<section id="launch-offer" class="py-16 md:py-24 bg-surface border-b border-border/80 relative" data-ps="src/components/home/LaunchOffer.astro:section">
+  <Container>
+    <div class="max-w-3xl mb-12" data-ps="src/components/home/LaunchOffer.astro:ly8v58">
+      <span class="text-xs uppercase font-mono tracking-widest text-primary block mb-3" data-ps="src/components/home/LaunchOffer.astro:bpr1fq">
+        {isEn ? 'Launch offer' : 'Launch-Angebot'}
+      </span>
+      <h2 class="text-h2 font-bold tracking-tight text-foreground mb-4" data-ps="src/components/home/LaunchOffer.astro:l6cw2z">
+        {isEn ? 'Professional website from €900' : 'Professionelle Website ab 900 €'}
+      </h2>
+      <p class="text-lg text-muted-foreground leading-relaxed" data-ps="src/components/home/LaunchOffer.astro:32tuh8">
+        {isEn
+          ? 'No heavy templates, no website builder: custom code, IIS/PHP, one direct point of contact from start to finish.'
+          : 'Keine schweren Templates, kein Website-Baukasten: maßgeschneiderter Code, IIS/PHP, ein direkter Ansprechpartner von Anfang bis Ende.'}
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-10" data-ps="src/components/home/LaunchOffer.astro:wsbeoc">
+      <!-- Included Features List (5/12) -->
+      <div class="lg:col-span-5 bg-background border border-border rounded-2xl p-6 md:p-8 flex flex-col justify-between shadow-sm" data-ps="src/components/home/LaunchOffer.astro:wsbeob">
+        <div data-ps="src/components/home/LaunchOffer.astro:wsbeoa">
+          <h3 class="text-h3 font-semibold text-foreground mb-6" data-ps="src/components/home/LaunchOffer.astro:6hxyvd">
+            {isEn ? 'Included in package' : 'Im Paket enthalten'}
+          </h3>
+          <ul class="space-y-4 list-none p-0 m-0">
+            <li class="flex items-start gap-3.5 text-foreground text-base" data-ps="src/components/home/LaunchOffer.astro:lxbsjw">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary text-sm font-bold" data-ps="src/components/home/LaunchOffer.astro:bpr1fr">✓</span>
+              <span data-ps="src/components/home/LaunchOffer.astro:bpr1fs">
+                {isEn ? 'Custom business website' : 'Individuelle Unternehmens-Website'}
+              </span>
+            </li>
+            <li class="flex items-start gap-3.5 text-foreground text-base" data-ps="src/components/home/LaunchOffer.astro:lxbsjx">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary text-sm font-bold" data-ps="src/components/home/LaunchOffer.astro:bpr1ft">✓</span>
+              <span data-ps="src/components/home/LaunchOffer.astro:bpr1fu">
+                {isEn ? 'Basic SEO optimization included' : 'Basis-SEO-Optimierung inklusive'}
+              </span>
+            </li>
+            <li class="flex items-start gap-3.5 text-foreground text-base" data-ps="src/components/home/LaunchOffer.astro:lxbsjy">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary text-sm font-bold" data-ps="src/components/home/LaunchOffer.astro:bpr1fv">✓</span>
+              <span data-ps="src/components/home/LaunchOffer.astro:bpr1fw">
+                {isEn ? 'First year of hosting included' : 'Erstes Jahr Hosting inklusive'}
+              </span>
+            </li>
+            <li class="flex items-start gap-3.5 text-foreground text-base" data-ps="src/components/home/LaunchOffer.astro:lxbskk">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary text-sm font-bold" data-ps="src/components/home/LaunchOffer.astro:bpr1fx">✓</span>
+              <span data-ps="src/components/home/LaunchOffer.astro:bpr1gj">
+                {isEn ? 'Ready from 1 week' : 'Fertig ab 1 Woche'}
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pt-8 mt-8 border-t border-border/70" data-ps="src/components/home/LaunchOffer.astro:wsbeo9">
+          <div class="text-2xl font-bold text-foreground" data-ps="src/components/home/LaunchOffer.astro:wsbeo8">
+            {isEn ? 'from ' : 'ab '}
+            <span class="text-primary text-3xl font-extrabold" data-ps="src/components/home/LaunchOffer.astro:bpr1gk">900 €</span>
+            <span class="text-sm font-normal text-muted-foreground ml-2" data-ps="src/components/home/LaunchOffer.astro:bpr1gl">
+              {isEn ? 'Base package' : 'Basispaket'}
+            </span>
+          </div>
+          <div class="mt-4" data-ps="src/components/home/LaunchOffer.astro:wsbeo7">
+            <a href={getHref('#contact')} class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-primary text-primary-foreground font-semibold hover:bg-primary-hover transition-colors text-center" data-ps="src/components/home/LaunchOffer.astro:a6rr65">
+              {isEn ? 'Request a quote' : 'Angebot anfordern'}
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison Matrix (7/12) -->
+      <div class="lg:col-span-7 bg-background border border-border rounded-2xl p-6 md:p-8 shadow-sm flex flex-col justify-between" data-ps="src/components/home/LaunchOffer.astro:wsbeo6">
+        <div data-ps="src/components/home/LaunchOffer.astro:wsbeo5">
+          <h3 class="text-h3 font-semibold text-foreground mb-6" data-ps="src/components/home/LaunchOffer.astro:6hxyve">
+            {isEn ? 'Why not an agency or website builder' : 'Warum keine Agentur oder Website-Baukasten'}
+          </h3>
+
+          <div class="overflow-x-auto" data-ps="src/components/home/LaunchOffer.astro:wsbeo4">
+            <table class="w-full text-left text-sm">
+              <thead>
+                <tr class="border-b border-border">
+                  <th class="py-3 px-3 text-muted-foreground font-medium uppercase text-xs">
+                    {isEn ? 'Agency / Builder' : 'Agentur / Baukasten'}
+                  </th>
+                  <th class="py-3 px-3 text-primary font-semibold uppercase text-xs">LF IT Services</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border/60">
+                <tr>
+                  <td class="py-4 px-3 text-muted-foreground align-top">
+                    {isEn ? 'Rotating account managers, long communication chains' : 'Wechselnde Account-Manager, lange Kommunikationswege'}
+                  </td>
+                  <td class="py-4 px-3 text-foreground font-medium align-top">
+                    {isEn ? 'One direct point of contact, start to finish' : 'Ein direkter Ansprechpartner von Anfang bis Ende'}
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-4 px-3 text-muted-foreground align-top">
+                    {isEn ? 'Generic template, reskinned' : 'Generisches Template mit neuem Anstrich'}
+                  </td>
+                  <td class="py-4 px-3 text-foreground font-medium align-top">
+                    {isEn ? 'Custom code, no unnecessary bloat' : 'Maßgeschneiderter Code ohne unnötigen Ballast'}
+                  </td>
+                </tr>
+                <tr>
+                  <td class="py-4 px-3 text-muted-foreground align-top">
+                    {isEn ? 'Hidden extra costs and recurring fees' : 'Versteckte Zusatzkosten und wiederkehrende Gebühren'}
+                  </td>
+                  <td class="py-4 px-3 text-foreground font-medium align-top">
+                    {isEn ? 'First year of hosting included, no surprises' : 'Erstes Jahr Hosting inklusive, keine Überraschungen'}
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-6 border-t border-border/70 space-y-2 text-xs md:text-sm text-muted-foreground" data-ps="src/components/home/LaunchOffer.astro:wsbeo3">
+          <p class="m-0" data-ps="src/components/home/LaunchOffer.astro:32tuh9">
+            {isEn ? 'The quote you receive is the final price. No hidden extra costs.' : 'Das Angebot, das Sie erhalten, ist der Endpreis. Keine versteckten Zusatzkosten.'}
+          </p>
+          <p class="m-0 font-medium text-foreground" data-ps="src/components/home/LaunchOffer.astro:32tuha">
+            {isEn ? 'I take on a limited number of new projects each month (1-2) to keep quality and delivery times high.' : 'Ich übernehme jeden Monat eine begrenzte Anzahl neuer Projekte (1–2), um höchste Qualität und Termintreue zu garantieren.'}
+          </p>
+        </div>
+      </div>
+    </div>
+  </Container>
+</section>

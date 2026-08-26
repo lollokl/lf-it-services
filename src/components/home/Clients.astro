@@ -1,0 +1,120 @@
+---
+import Container from '@/components/Container.astro';
+
+const currentLocale = Astro.currentLocale ?? 'de';
+const isEn = currentLocale === 'en';
+---
+
+<section id="clients" class="py-16 md:py-24 bg-background border-b border-border/80" data-ps="src/components/home/Clients.astro:section">
+  <Container>
+    <div class="max-w-3xl mb-12" data-ps="src/components/home/Clients.astro:hcbxm7">
+      <h2 class="text-h2 font-bold tracking-tight text-foreground mb-4" data-ps="src/components/home/Clients.astro:yih8r5">
+        {isEn ? 'Companies I have worked with' : 'Unternehmen, mit denen ich gearbeitet habe'}
+      </h2>
+      <p class="text-lg text-muted-foreground leading-relaxed" data-ps="src/components/home/Clients.astro:9wwujw">
+        {isEn
+          ? 'Projects from Austria, Italy and beyond -- from start-ups to established businesses.'
+          : 'Projekte aus Österreich, Italien und darüber hinaus – vom Start-up bis zum etablierten Unternehmen.'}
+      </p>
+    </div>
+
+    <!-- Client Logo Grid with Contrast Backing Containers -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4" data-ps="src/components/home/Clients.astro:hcbxm8">
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxm9">
+        <img src="https://pagesmith-cdn.com/59512783/images/sartoria-268.webp" alt="sartoria client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t8x" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxma">
+        <img src="https://pagesmith-cdn.com/59512783/images/oneforall-268.webp" alt="oneforall client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t8y" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxmb">
+        <img src="https://pagesmith-cdn.com/59512783/images/klagenfurt-268.webp" alt="klagenfurt client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t8z" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxmc">
+        <img src="https://pagesmith-cdn.com/59512783/images/ischia-268.webp" alt="ischia client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t90" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxmy">
+        <img src="https://pagesmith-cdn.com/59512783/images/mandressi2-268.webp" alt="mandressi client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t91" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxmz">
+        <img src="https://pagesmith-cdn.com/59512783/images/gioconda-268.webp" alt="gioconda client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t92" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn0">
+        <img src="https://pagesmith-cdn.com/59512783/images/logo_alpeadria_high_res_dark-768.webp" alt="logo alpeadria high res dark client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t93" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn1">
+        <img src="https://pagesmith-cdn.com/59512783/images/california-268.webp" alt="california client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t94" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn2">
+        <img src="https://pagesmith-cdn.com/59512783/images/bcs-268.webp" alt="bcs client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t95" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn3">
+        <img src="https://pagesmith-cdn.com/59512783/images/designit-268.webp" alt="designit client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t96" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn4">
+        <img src="https://pagesmith-cdn.com/59512783/images/tuttifrutti-268.webp" alt="tuttifrutti client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9s" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn5">
+        <img src="https://pagesmith-cdn.com/59512783/images/arcobaleno3-268.webp" alt="arcobaleno client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9t" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn6">
+        <img src="https://pagesmith-cdn.com/59512783/images/insolutions-268.webp" alt="insolutions client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9u" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:hcbxn7">
+        <img src="https://pagesmith-cdn.com/59512783/images/designc2-268.webp" alt="designc client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9v" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvpx">
+        <img src="https://pagesmith-cdn.com/59512783/images/logotwintown-1024.webp" alt="logotwintown client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9w" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvpy">
+        <img src="https://pagesmith-cdn.com/59512783/images/helferline2-268.webp" alt="helferline client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9x" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvpz">
+        <img src="https://pagesmith-cdn.com/59512783/images/gorizia3-268.webp" alt="gorizia client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9y" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq0">
+        <img src="https://pagesmith-cdn.com/59512783/images/ferdinand-268.webp" alt="ferdinand client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2t9z" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq1">
+        <img src="https://pagesmith-cdn.com/59512783/images/mgcanna2-268.webp" alt="mgcanna client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2ta0" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq2">
+        <img src="https://pagesmith-cdn.com/59512783/images/babylon-640.webp" alt="babylon client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2ta1" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq3">
+        <img src="https://pagesmith-cdn.com/59512783/images/innomatic-268.webp" alt="innomatic client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2tan" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq4">
+        <img src="https://pagesmith-cdn.com/59512783/images/alpinglaz-268.webp" alt="alpinglaz client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2tao" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq5">
+        <img src="https://pagesmith-cdn.com/59512783/images/lignano3-268.webp" alt="lignano client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2tap" />
+      </div>
+
+      <div class="h-20 rounded-xl bg-background border border-border flex items-center justify-center p-3 shadow-xs hover:border-primary/50 transition-colors" data-ps="src/components/home/Clients.astro:gljvq6">
+        <img src="https://pagesmith-cdn.com/59512783/images/thalheim-268.webp" alt="thalheim client logo" class="max-h-10 w-auto object-contain" loading="lazy" data-ps="src/components/home/Clients.astro:eu2taq" />
+      </div>
+    </div>
+  </Container>
+</section>

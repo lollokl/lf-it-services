@@ -1,0 +1,40 @@
+---
+import { getRelativeLocaleUrl } from 'astro:i18n';
+
+export interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+const currentLocale = Astro.currentLocale ?? 'de';
+
+const locales = [
+  { code: 'de', label: 'DE' },
+  { code: 'en', label: 'EN' },
+];
+
+const localePrefixes = locales.map((l) => l.code);
+const localeRegex = new RegExp(`^/(${localePrefixes.join('|')})/`);
+const basePath = Astro.url.pathname.replace(localeRegex, '/').replace(/\/+$/, '') || '/';
+---
+
+<nav aria-label="Language selector" class:list={['inline-flex items-center gap-1 p-1 rounded-full bg-surface border border-border shadow-inner', className]} data-ps="src/components/LanguageSwitcher.astro:5wltaf">
+  {locales.map((lang, __psIdx) => {
+    const isActive = currentLocale === lang.code;
+    return (
+      <a
+        href={getRelativeLocaleUrl(lang.code, basePath)}
+        class:list={[
+          'px-2.5 py-1 rounded-full text-xs font-semibold font-mono no-underline transition-all duration-200',
+          isActive
+            ? 'bg-primary text-primary-foreground font-bold shadow-sm'
+            : 'text-muted-foreground hover:text-foreground hover:bg-background/60'
+        ]}
+        aria-current={isActive ? 'page' : undefined}
+        hreflang={lang.code}
+       data-ps={`src/components/LanguageSwitcher.astro:3rr9to-${__psIdx}`}>
+        {lang.label}
+      </a>
+    );
+  })}
+</nav>

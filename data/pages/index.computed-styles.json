@@ -1,0 +1,2760 @@
+{
+  "viewportWidth": 1920,
+  "pageBackground": {
+    "type": "color",
+    "value": "rgb(243, 243, 243)"
+  },
+  "isElementor": false,
+  "sectionThemes": [
+    {
+      "background": "rgb(243, 243, 243)",
+      "textColor": "rgb(0, 0, 0)",
+      "headings": [
+        {
+          "tag": "h5",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "Headquarters",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h5",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "Contact",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h5",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "Process",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h1",
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "color": "rgb(255, 255, 255)",
+          "text": "LF IT Services",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h2",
+          "fontSize": "36px",
+          "fontWeight": "700",
+          "color": "rgb(26, 26, 26)",
+          "text": "Professional website from €900",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "15px",
+        "color": "rgb(92, 92, 92)",
+        "lineHeight": "27px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(26, 26, 26)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "Request a quote"
+        },
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.03)",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "borderRadius": "14px",
+          "border": "2px solid rgba(4, 4, 4, 0.26)",
+          "padding": "16px 18px 16px 18px",
+          "fontSize": "12.75px",
+          "fontWeight": "600",
+          "text": "I need a website\n                    →"
+        },
+        {
+          "backgroundColor": "rgb(233, 233, 233)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "More About Me"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 533,
+          "displayHeight": 208,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 340,
+          "displayHeight": 718,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 188,
+          "displayHeight": 70,
+          "objectFit": "contain"
+        },
+        {
+          "displayWidth": 188,
+          "displayHeight": 70,
+          "objectFit": "contain"
+        },
+        {
+          "displayWidth": 188,
+          "displayHeight": 70,
+          "objectFit": "contain"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "display": "grid",
+        "gridTemplateColumns": "586.656px 533.344px",
+        "gap": "30px",
+        "childCount": 2
+      },
+      "interactionType": "carousel"
+    },
+    {
+      "background": "rgb(249, 249, 249)",
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [
+        {
+          "tag": "h1",
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "color": "rgb(255, 255, 255)",
+          "text": "LF IT Services",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h2",
+          "fontSize": "36px",
+          "fontWeight": "700",
+          "color": "rgb(26, 26, 26)",
+          "text": "Professional website from €900",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h2",
+          "fontSize": "45px",
+          "fontWeight": "800",
+          "color": "rgb(0, 0, 0)",
+          "text": "Starting fresh or improving what you have? Find out in 2 minutes.",
+          "letterSpacing": "-0.45px",
+          "textAlign": "center"
+        },
+        {
+          "tag": "h2",
+          "fontSize": "90px",
+          "fontWeight": "600",
+          "color": "rgba(0, 0, 0, 0)",
+          "text": "I AM  LORENZO",
+          "textTransform": "uppercase",
+          "letterSpacing": "12px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "55px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "your direct IT partner",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "15px",
+        "color": "rgba(255, 255, 255, 0.65)",
+        "lineHeight": "26.25px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(26, 26, 26)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "Request a quote"
+        },
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.03)",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "borderRadius": "14px",
+          "border": "2px solid rgba(4, 4, 4, 0.26)",
+          "padding": "16px 18px 16px 18px",
+          "fontSize": "12.75px",
+          "fontWeight": "600",
+          "text": "I need a website\n                    →"
+        },
+        {
+          "backgroundColor": "rgb(233, 233, 233)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "More About Me"
+        }
+      ],
+      "links": [
+        {
+          "text": "Web Design\n& Development",
+          "color": "rgb(26, 26, 26)",
+          "fontWeight": "700"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 533,
+          "displayHeight": 208,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 340,
+          "displayHeight": 718,
+          "objectFit": "cover"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 188,
+          "displayHeight": 70,
+          "objectFit": "contain"
+        },
+        {
+          "displayWidth": 188,
+          "displayHeight": 70,
+          "objectFit": "contain"
+        },
+        {
+          "displayWidth": 188,
+          "displayHeight": 70,
+          "objectFit": "contain"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "display": "grid",
+        "gridTemplateColumns": "586.656px 533.344px",
+        "gap": "30px",
+        "childCount": 2
+      },
+      "interactionType": "carousel",
+      "pseudoElements": [
+        {
+          "host": "header-page pt-150 pb-100 svc-header-styled svc-header-has-media",
+          "type": "::after",
+          "width": "1920px",
+          "height": "488.328px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "zIndex": "1",
+          "gradient": "radial-gradient(rgba(0, 0, 0, 0) 30%, rgba(26, 26, 26, 0.85) 100%)"
+        }
+      ]
+    },
+    {
+      "background": "rgb(26, 26, 26)",
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [
+        {
+          "tag": "h1",
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "color": "rgb(255, 255, 255)",
+          "text": "LF IT Services",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "15px",
+        "color": "rgba(255, 255, 255, 0.65)",
+        "lineHeight": "26.25px",
+        "textAlign": "start"
+      },
+      "buttons": [],
+      "images": [
+        {
+          "displayWidth": 533,
+          "displayHeight": 208,
+          "objectFit": "cover"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "paddingBlock": "180px 100px",
+        "display": "grid",
+        "gridTemplateColumns": "586.656px 533.344px",
+        "gap": "30px",
+        "childCount": 2
+      },
+      "pseudoElements": [
+        {
+          "host": "header-page pt-150 pb-100 svc-header-styled svc-header-has-media",
+          "type": "::after",
+          "width": "1920px",
+          "height": "488.328px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "zIndex": "1",
+          "gradient": "radial-gradient(rgba(0, 0, 0, 0) 30%, rgba(26, 26, 26, 0.85) 100%)"
+        }
+      ]
+    },
+    {
+      "background": "rgba(0, 0, 0, 0)",
+      "gradient": "radial-gradient(circle, rgba(255, 255, 255, 0.12) 2px, rgba(0, 0, 0, 0) 1px)",
+      "textColor": null,
+      "headings": [],
+      "bodyStyle": null,
+      "buttons": [],
+      "layout": {}
+    },
+    {
+      "background": "rgba(255, 255, 255, 0.4)",
+      "textColor": "rgb(0, 0, 0)",
+      "headings": [
+        {
+          "tag": "h5",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "Headquarters",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h5",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "Contact",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h5",
+          "fontSize": "16px",
+          "fontWeight": "600",
+          "color": "rgb(0, 0, 0)",
+          "text": "Process",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "15px",
+        "color": "rgb(92, 92, 92)",
+        "lineHeight": "27px",
+        "textAlign": "start"
+      },
+      "buttons": [],
+      "layout": {
+        "paddingBlock": "22px 22px",
+        "display": "flex",
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+        "childCount": 7
+      }
+    },
+    {
+      "background": "rgba(218, 218, 218, 0.32)",
+      "textColor": "rgb(0, 0, 0)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "45px",
+          "fontWeight": "800",
+          "color": "rgb(0, 0, 0)",
+          "text": "Starting fresh or improving what you have? Find out in 2 minutes.",
+          "letterSpacing": "-0.45px",
+          "textAlign": "center"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "15px",
+        "color": "rgb(151, 120, 31)",
+        "lineHeight": "25.5px",
+        "textAlign": "center"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgba(255, 255, 255, 0.03)",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "borderRadius": "14px",
+          "border": "2px solid rgba(4, 4, 4, 0.26)",
+          "padding": "16px 18px 16px 18px",
+          "fontSize": "12.75px",
+          "fontWeight": "600",
+          "text": "I need a website\n                    →"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "paddingBlock": "90px 90px",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "gap": "28px",
+        "childCount": 5
+      },
+      "interactionType": "carousel"
+    },
+    {
+      "background": "rgb(242, 242, 242)",
+      "textColor": "rgb(0, 0, 0)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "65px",
+          "fontWeight": "700",
+          "color": "rgb(0, 0, 0)",
+          "text": "Selected Projects",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "color": "rgb(0, 0, 0)",
+          "text": "California Robotics",
+          "letterSpacing": "2px",
+          "textAlign": "center"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "color": "rgb(0, 0, 0)",
+          "text": "Mein Alpeadria",
+          "letterSpacing": "2px",
+          "textAlign": "center"
+        },
+        {
+          "tag": "h3",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "color": "rgb(0, 0, 0)",
+          "text": "Sir Ferdinand",
+          "letterSpacing": "2px",
+          "textAlign": "center"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "15px",
+        "color": "rgb(92, 92, 92)",
+        "lineHeight": "27px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "View more projects"
+        }
+      ],
+      "images": [
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        },
+        {
+          "displayWidth": 316,
+          "displayHeight": 193,
+          "objectFit": "cover",
+          "borderRadius": "3px"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "paddingBlock": "80px 80px",
+        "display": "grid",
+        "gridTemplateColumns": "362px 362px 362px",
+        "gap": "56px 32px",
+        "childCount": 3
+      },
+      "pseudoElements": [
+        {
+          "host": "lf-laptop-base",
+          "type": "::before",
+          "width": "380.797px",
+          "height": "3px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "11px",
+          "left": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.12)"
+        },
+        {
+          "host": "lf-laptop-base",
+          "type": "::before",
+          "width": "380.797px",
+          "height": "3px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "11px",
+          "left": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.12)"
+        },
+        {
+          "host": "lf-laptop-base",
+          "type": "::before",
+          "width": "380.797px",
+          "height": "3px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "11px",
+          "left": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0.12)"
+        }
+      ]
+    },
+    {
+      "background": "rgb(255, 255, 255)",
+      "textColor": "rgb(17, 17, 17)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "48px",
+          "fontWeight": "700",
+          "color": "rgb(17, 17, 17)",
+          "text": "From the Blog",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "13.5px",
+        "color": "rgba(0, 0, 0, 0.5)",
+        "lineHeight": "22.95px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(243, 243, 243)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "Read the blog"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "paddingBlock": "80px 80px",
+        "display": "flex",
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+        "alignItems": "center",
+        "justifyContent": "space-between",
+        "gap": "40px",
+        "childCount": 2
+      },
+      "pseudoElements": [
+        {
+          "host": "title-btn p-relative z-index-1 heading-color",
+          "type": "::before",
+          "width": "117.281px",
+          "height": "15.5938px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "transform": "matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)",
+          "opacity": 0,
+          "hiddenAtRest": true,
+          "hoverReveal": true,
+          "content": "Read the blog"
+        }
+      ]
+    },
+    {
+      "background": "rgb(17, 17, 17)",
+      "textColor": "rgb(255, 255, 255)",
+      "headings": [
+        {
+          "tag": "h2",
+          "fontSize": "65px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "text": "Got a\nproject?",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h6",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "color": "rgb(255, 255, 255)",
+          "text": "Email",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h6",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "color": "rgb(255, 255, 255)",
+          "text": "Phone",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h6",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "color": "rgb(255, 255, 255)",
+          "text": "Headquarters",
+          "letterSpacing": "2px",
+          "textAlign": "start"
+        },
+        {
+          "tag": "h4",
+          "fontSize": "9.3px",
+          "fontWeight": "700",
+          "color": "rgb(85, 85, 85)",
+          "text": "Services",
+          "textTransform": "uppercase",
+          "letterSpacing": "1.674px",
+          "textAlign": "start"
+        }
+      ],
+      "bodyStyle": {
+        "fontSize": "17px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "27.2px",
+        "textAlign": "start"
+      },
+      "buttons": [
+        {
+          "backgroundColor": "rgb(243, 243, 243)",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "30px",
+          "padding": "0px 40px 0px 40px",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "text": "Let's talk!"
+        }
+      ],
+      "links": [
+        {
+          "text": "Web Design",
+          "color": "rgb(170, 170, 170)",
+          "fontWeight": "400"
+        },
+        {
+          "text": "Imprint",
+          "color": "rgb(0, 0, 0)",
+          "fontWeight": "500"
+        }
+      ],
+      "layout": {
+        "containerMaxWidth": "1250px",
+        "paddingBlock": "120px 50px",
+        "display": "flex",
+        "flexDirection": "row",
+        "alignItems": "flex-end",
+        "justifyContent": "space-between",
+        "childCount": 2
+      },
+      "pseudoElements": [
+        {
+          "host": "title-btn p-relative z-index-1 heading-color",
+          "type": "::before",
+          "width": "81.6562px",
+          "height": "15.5938px",
+          "position": "absolute",
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px",
+          "transform": "matrix(0.992546, 0.121869, -0.121869, 0.992546, 0, 0)",
+          "opacity": 0,
+          "hiddenAtRest": true,
+          "hoverReveal": true,
+          "content": "Let's talk!"
+        },
+        {
+          "host": "info-item",
+          "type": "::before",
+          "width": "1px",
+          "height": "71.875px",
+          "position": "absolute",
+          "top": "6px",
+          "right": "375.672px",
+          "bottom": "6px",
+          "left": "0px",
+          "backgroundColor": "rgb(236, 236, 236)"
+        },
+        {
+          "host": "info-item",
+          "type": "::before",
+          "width": "1px",
+          "height": "71.875px",
+          "position": "absolute",
+          "top": "6px",
+          "right": "375.672px",
+          "bottom": "6px",
+          "left": "0px",
+          "backgroundColor": "rgb(236, 236, 236)"
+        }
+      ]
+    }
+  ],
+  "globalTypography": {
+    "headingFont": "Antonio",
+    "bodyFont": "Inter",
+    "scale": {
+      "h5": {
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "24px"
+      },
+      "h1": {
+        "fontSize": "48px",
+        "fontWeight": "800",
+        "lineHeight": "55.2px"
+      },
+      "h2": {
+        "fontSize": "90px",
+        "fontWeight": "600",
+        "lineHeight": "99px"
+      },
+      "h3": {
+        "fontSize": "55px",
+        "fontWeight": "600",
+        "lineHeight": "82.5px"
+      },
+      "h6": {
+        "fontSize": "13px",
+        "fontWeight": "600",
+        "lineHeight": "19.5px"
+      },
+      "h4": {
+        "fontSize": "9.3px",
+        "fontWeight": "700",
+        "lineHeight": "13.95px"
+      },
+      "body": {
+        "fontSize": "15px",
+        "fontWeight": "500",
+        "lineHeight": "27px"
+      }
+    }
+  },
+  "navigation": {
+    "isFullWidth": true,
+    "width": "1860px",
+    "backgroundColor": "rgba(255, 255, 255, 0.4)",
+    "borderRadius": "50px",
+    "position": "fixed",
+    "padding": "22px 50px 22px 50px",
+    "logo": {
+      "width": "80px",
+      "height": "69px",
+      "position": "inside-nav",
+      "hasBadge": true,
+      "badgeBackground": "rgba(255, 255, 255, 0.4)",
+      "badgeBorderRadius": "50px",
+      "src": "https://lorenzo-it.com/assets/img/logolfw.png"
+    },
+    "hasLogo": true,
+    "icons": [
+      {
+        "type": "language",
+        "width": 97,
+        "height": 41
+      },
+      {
+        "type": "language",
+        "width": 27,
+        "height": 25
+      },
+      {
+        "type": "language",
+        "width": 6,
+        "height": 25
+      },
+      {
+        "type": "language",
+        "width": 27,
+        "height": 25
+      }
+    ],
+    "links": [
+      {
+        "text": "Home",
+        "fontSize": "14px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "2px",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Services",
+        "fontSize": "14px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "2px",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "About Me",
+        "fontSize": "14px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "2px",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Imprint",
+        "fontSize": "14px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "2px",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Contact",
+        "fontSize": "14px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "2px",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "Blog",
+        "fontSize": "14px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "2px",
+        "color": "rgb(0, 0, 0)"
+      },
+      {
+        "text": "DE",
+        "fontSize": "16.5px",
+        "fontFamily": "Poppins",
+        "fontWeight": "500",
+        "letterSpacing": "3.3px",
+        "color": "rgb(255, 255, 255)"
+      }
+    ],
+    "linkLayout": {
+      "paddingX": "0px 0px",
+      "pitchPx": 98,
+      "distribution": "right",
+      "verticalAlign": "middle"
+    }
+  },
+  "sliders": [
+    {
+      "sectionHeading": "",
+      "totalSlides": 4,
+      "visibleAtOnce": 1,
+      "slideType": "mixed",
+      "topPosition": 5821,
+      "autoScroll": true,
+      "arrows": {
+        "width": 60,
+        "height": 60,
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0.9)",
+        "borderRadius": "50%",
+        "hasBorder": false,
+        "kind": "svg",
+        "position": "outside-sides"
+      },
+      "items": [
+        {
+          "texts": [
+            "Share"
+          ],
+          "href": "https://www.instagram.com/lf.it.services",
+          "images": [
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-cph2-1.cdninstagram.com%2Fv%2Ft51.82787-19%2F731037387_18031464179646025_4266863105891514573_n.jpg%3Fstp%3Ddst-jpg_e0_s150x150_tt6%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MjkuYzIifQ%26_nc_ht%3Dscontent-cph2-1.cdninstagram.com%26_nc_cat%3D101%26_nc_oc%3DQ6cZ2gF3e8NabnRXP66pyEDtxjI1TCmyg_Y6SfePeEJpzX3HQj5p5EYI4GsYKDK2D6s6ijk%26_nc_ohc%3DQXgM1-q2ThYQ7kNvwF_Y20N%26_nc_gid%3D-GZ9KsvpYcJNWoxiWmEgNg%26edm%3DACWDqb8BAAAA%26ccb%3D7-5%26ig_cache_key%3DGMu_kitJPjVphQ9AAM044lNj8TY7bmNDAQAB1501500j-ccb7-5%26oh%3D00_AQHvu5VSNsR_8cEvWoq-IwsiTmrfaKjOIDCXDUXRofsQSQ%26oe%3D6A94ED08%26_nc_sid%3Dee9879",
+              "alt": "lf.it.services",
+              "displayWidth": 28,
+              "displayHeight": 28
+            },
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F787716401_18048257306646025_2827708398761058528_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26ig_cache_key%3DMzk3MjI3NTU2NzczMTk1MzE1NA%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3D_qZGRTfFg7UQ7kNvwH2ts_V%26_nc_oc%3DAdqUrnZNNUXjHmFe6Zh2l7hoGCnedswrwCVIkZrqHk4Kl2h85zcIcCugI_vbBc0p8U4%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DhVuv2CXtFWdswAG9mdL2HQ%26_nc_tpa%3DQ5bMBQIhR-Ghtw9zLBn4s2wHAMk9PD6EpMU7CLGdZSb8y7CVFDnOoRe35nvdAWODKxmYILDN5jLJoJVJ%26oh%3D00_AQEciOaY-EsK-lyrQXw8SEF-v_a-YCX9uNREy0toXOSzXQ%26oe%3D6A94F87E",
+              "alt": "🌍 Webdesign aus dem Herzen des Alpe-Adria-Raums. ",
+              "displayWidth": 280,
+              "displayHeight": 278
+            }
+          ]
+        },
+        {
+          "texts": [
+            "Share"
+          ],
+          "href": "https://www.instagram.com/lf.it.services",
+          "images": [
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-cph2-1.cdninstagram.com%2Fv%2Ft51.82787-19%2F731037387_18031464179646025_4266863105891514573_n.jpg%3Fstp%3Ddst-jpg_e0_s150x150_tt6%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MjkuYzIifQ%26_nc_ht%3Dscontent-cph2-1.cdninstagram.com%26_nc_cat%3D101%26_nc_oc%3DQ6cZ2gF3e8NabnRXP66pyEDtxjI1TCmyg_Y6SfePeEJpzX3HQj5p5EYI4GsYKDK2D6s6ijk%26_nc_ohc%3DQXgM1-q2ThYQ7kNvwF_Y20N%26_nc_gid%3D-GZ9KsvpYcJNWoxiWmEgNg%26edm%3DACWDqb8BAAAA%26ccb%3D7-5%26ig_cache_key%3DGMu_kitJPjVphQ9AAM044lNj8TY7bmNDAQAB1501500j-ccb7-5%26oh%3D00_AQHvu5VSNsR_8cEvWoq-IwsiTmrfaKjOIDCXDUXRofsQSQ%26oe%3D6A94ED08%26_nc_sid%3Dee9879",
+              "alt": "lf.it.services",
+              "displayWidth": 28,
+              "displayHeight": 28
+            },
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F775106623_18046071587646025_234206181959645811_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D104%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DJ4TIOH__4-IQ7kNvwHgM791%26_nc_oc%3DAdqpSBxXeSE06DE3MkOBC9NGRKfT9zfXV5ZtjnXQXAP1LkZrn65llU1-siZ_0ZQEhps%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3D0nTUtFjsr273ZsJtb6mDyw%26_nc_tpa%3DQ5bMBQI5lQ-2MOvZu7kuNEGjFHSIF8bRHw6pnr282PtRH0VVLqw63kuXz-5oaBXq1YdkpLR0Lp1Ut3RV%26oh%3D00_AQFaztuiwktua18uq52B4DCbQ-XyqzOeLYI-etqSJ0nhXA%26oe%3D6A8950A0",
+              "alt": "Exzellentes Webdesign ist mehr als nur Optik – es ",
+              "displayWidth": 280,
+              "displayHeight": 278
+            }
+          ]
+        },
+        {
+          "texts": [
+            "Share"
+          ],
+          "href": "https://www.instagram.com/lf.it.services",
+          "images": [
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-cph2-1.cdninstagram.com%2Fv%2Ft51.82787-19%2F731037387_18031464179646025_4266863105891514573_n.jpg%3Fstp%3Ddst-jpg_e0_s150x150_tt6%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MjkuYzIifQ%26_nc_ht%3Dscontent-cph2-1.cdninstagram.com%26_nc_cat%3D101%26_nc_oc%3DQ6cZ2gF3e8NabnRXP66pyEDtxjI1TCmyg_Y6SfePeEJpzX3HQj5p5EYI4GsYKDK2D6s6ijk%26_nc_ohc%3DQXgM1-q2ThYQ7kNvwF_Y20N%26_nc_gid%3D-GZ9KsvpYcJNWoxiWmEgNg%26edm%3DACWDqb8BAAAA%26ccb%3D7-5%26ig_cache_key%3DGMu_kitJPjVphQ9AAM044lNj8TY7bmNDAQAB1501500j-ccb7-5%26oh%3D00_AQHvu5VSNsR_8cEvWoq-IwsiTmrfaKjOIDCXDUXRofsQSQ%26oe%3D6A94ED08%26_nc_sid%3Dee9879",
+              "alt": "lf.it.services",
+              "displayWidth": 28,
+              "displayHeight": 28
+            },
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F766052166_18043210850646025_457358879855772765_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DB7Fqhdd138UQ7kNvwG8tSW3%26_nc_oc%3DAdoctA88L2vqekK_BZzSIi7Wvf6elJZ_qw-HCXDcAQdXf8Urp4jgULaYL1PLNsgnJ60%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3D7GvfdnMVbJtXDf1uRCbv_A%26_nc_tpa%3DQ5bMBQF0CQnd5HGuPwBbxdbc3tavJAFIHx4pKFM20gfyFSDWUij3GsPvpEQKnLUnnj-xw7X0Kabao6eG%26oh%3D00_AQEtjIC-ceZdaLFJ4XYAYhtABtczmRLFdECaCuKv-Hb2EQ%26oe%3D6A7D880F",
+              "alt": "🌍 Digitale Lösungen, die Menschen und Städte verb",
+              "displayWidth": 280,
+              "displayHeight": 278
+            }
+          ]
+        },
+        {
+          "texts": [
+            "Share"
+          ],
+          "href": "https://www.instagram.com/lf.it.services",
+          "images": [
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-cph2-1.cdninstagram.com%2Fv%2Ft51.82787-19%2F731037387_18031464179646025_4266863105891514573_n.jpg%3Fstp%3Ddst-jpg_e0_s150x150_tt6%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MjkuYzIifQ%26_nc_ht%3Dscontent-cph2-1.cdninstagram.com%26_nc_cat%3D101%26_nc_oc%3DQ6cZ2gE0LDHhBcFz5F3qGYvNXg9nR8bHCy5PSYi9MmohdZAwyYZY7Fm1lvhGxURNz__RjAk%26_nc_ohc%3DQXgM1-q2ThYQ7kNvwF_Y20N%26_nc_gid%3D5sej9if0eS5m2bK9TDMazw%26edm%3DACWDqb8BAAAA%26ccb%3D7-5%26ig_cache_key%3DGMu_kitJPjVphQ9AAM044lNj8TY7bmNDAQAB1501500j-ccb7-5%26oh%3D00_AQF1T5sLUSN9XTFDvu4Rh4WdOtAFTowhlOVSkx761psygQ%26oe%3D6A94ED08%26_nc_sid%3Dee9879",
+              "alt": "lf.it.services",
+              "displayWidth": 28,
+              "displayHeight": 28
+            },
+            {
+              "src": "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax7-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F761545659_18042129404646025_6555163384756332262_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D101%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DGhF_6eH4TkIQ7kNvwHwWSiT%26_nc_oc%3DAdr0uub1Ao6ojraWod78KhTOLg8s5olYek_W7CO3MhW7hvLwnePOfQm7ndSoGDFGpiI%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax7-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DygeTkH2ON_oJCKX4rmrJbw%26_nc_tpa%3DQ5bMBQGgtSZ1XNY2QaxI5LkHYBiVdVfQYeW4hLDctn02HISBvBwmUbAJVBANH01cVIqjLzUdWrmDZ8A5%26oh%3D00_AQEzy9AGTAYPJlkXNAn-NEWHYs6rnZgyS2Jj0ImdBNoVTA%26oe%3D6A77FE35",
+              "alt": "🤖 Webdesign made in Austria. Für innovative Unter",
+              "displayWidth": 280,
+              "displayHeight": 278
+            }
+          ]
+        }
+      ],
+      "initialIndex": 3,
+      "activeIndexSource": "class"
+    }
+  ],
+  "buttons": [
+    {
+      "backgroundColor": "rgb(255, 255, 255)",
+      "color": "rgb(26, 26, 26)",
+      "borderRadius": "30px",
+      "padding": "0px 40px 0px 40px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "text": "Request a quote"
+    },
+    {
+      "backgroundColor": "rgba(255, 255, 255, 0.03)",
+      "color": "rgba(9, 9, 9, 0.62)",
+      "borderRadius": "14px",
+      "border": "2px solid rgba(4, 4, 4, 0.26)",
+      "padding": "16px 18px 16px 18px",
+      "fontSize": "12.75px",
+      "fontWeight": "600",
+      "text": "I need a website\n                    →"
+    },
+    {
+      "backgroundColor": "rgb(233, 233, 233)",
+      "color": "rgb(0, 0, 0)",
+      "borderRadius": "30px",
+      "padding": "0px 40px 0px 40px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "text": "More About Me"
+    },
+    {
+      "color": "rgb(0, 0, 0)",
+      "borderRadius": "30px",
+      "padding": "0px 40px 0px 40px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "text": "View more projects"
+    },
+    {
+      "backgroundColor": "rgb(243, 243, 243)",
+      "color": "rgb(0, 0, 0)",
+      "borderRadius": "30px",
+      "padding": "0px 40px 0px 40px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "text": "Read the blog"
+    }
+  ],
+  "videos": [],
+  "footer": {
+    "background": "rgb(243, 243, 243)",
+    "textColor": "rgb(92, 92, 92)",
+    "columns": 3,
+    "textAlign": "start",
+    "linkGroups": [
+      {
+        "links": [
+          {
+            "text": "Imprint",
+            "href": "about.php"
+          },
+          {
+            "text": "Blog",
+            "href": "blog.php?lang=en"
+          },
+          {
+            "text": "Contact",
+            "href": "contact3.php"
+          }
+        ]
+      }
+    ]
+  },
+  "socialLinks": [
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/lf.it.services",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DcgW5U0oE4C",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DcbUKHLIJb8",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DcSMhI2IIs0",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DcOXuSkoHkL",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DcJLwf2IErm",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DcBjaQLIGBr",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/Db-4k_dIHtO",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/Db1-oQ6oO5h",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DbvbyaBILG2",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/Dbs92lAILve",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DbqTgl_II4X",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DbntgqxCeub",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DblInzcoFOw",
+      "location": "section"
+    },
+    {
+      "platform": "instagram",
+      "href": "https://www.instagram.com/p/DbhKh6iIEGy",
+      "location": "section"
+    }
+  ],
+  "hoverStyles": {
+    ".dsn-def-btn.dsn-hover-icon .dsn-btn .dsn-icon": {
+      "borderColor": "currentcolor"
+    },
+    ".dsn-def-btn.dsn-hover-icon .dsn-btn .dsn-icon, .dsn-def-btn.dsn-hover-icon .dsn-btn .dsn-icon i, .dsn-def-btn.dsn-hover-icon .dsn-btn .dsn-icon svg": {
+      "transform": "none",
+      "opacity": "1"
+    },
+    ".dsn-def-btn.dsn-hover-icon .dsn-btn .title-btn": {
+      "transform": "scale(0)"
+    },
+    ".dsn-btn .title-btn[data-animate-text] > span": {
+      "transform": "rotateZ(-7deg)",
+      "opacity": "0"
+    },
+    ".dsn-btn .title-btn[data-animate-text]": {
+      "transform": "none",
+      "opacity": "1"
+    },
+    ".dsn-btn-shape .icon": {
+      "transform": "translateX(0.75rem) rotate(45deg)"
+    },
+    ".site-header.dsn-hamburger ul.primary-nav a, .site-header.dsn-hamburger ul.primary-nav ul a": {
+      "transform": "skewX(2deg)"
+    },
+    ".site-header.dsn-hamburger #navbar_toggle .toggle-line:nth-of-type(1), .site-header.dsn-hamburger #navbar_toggle .toggle-line:nth-of-type(2), .site-header.dsn-hamburger #navbar_toggle .toggle-line:nth-of-type(3)": {
+      "transform": "var(--trans-icon)"
+    },
+    ".site-header.dsn-hamburger #navbar_toggle .toggle-line:nth-of-type(1)": {
+      "transform": "var(--trans-icon) translateY(4px)"
+    },
+    ".site-header.dsn-hamburger #navbar_toggle .toggle-line:nth-of-type(3)": {
+      "transform": "var(--trans-icon) translateY(-4px)"
+    },
+    ".site-header.dsn-hamburger #navbar_toggle .text-menu .char": {
+      "transform": "var(--animate-trans)",
+      "opacity": "0"
+    },
+    ".site-header.dsn-hamburger #navbar_toggle:not(.open) .text-open .char, .site-header.dsn-hamburger #navbar_toggle.open .text-close .char": {
+      "transform": "none",
+      "opacity": "1"
+    },
+    ".site-header.dsn-hamburger .dsn-back .text-toggle-back .text-back .char, .site-header.dsn-hamburger .dsn-back .text-toggle-back .text-name .char": {
+      "transform": "none",
+      "opacity": "1"
+    },
+    ".site-header.dsn-hamburger .dsn-back .text-toggle-back .text-name .char, .site-header.dsn-hamburger .dsn-back .text-toggle-back .text-back .char": {
+      "transform": "translateY(10px) rotateX(75deg)",
+      "opacity": "0"
+    },
+    ".socials li a i": {
+      "transform": "scale(0)"
+    },
+    ".socials li a label": {
+      "transform": "matrix(1, 0, 0, 1, 12, -8)",
+      "opacity": "1"
+    },
+    ".socials li a": {
+      "transform": "translate(-50%, -50%) scale(1)",
+      "opacity": "1"
+    },
+    ".socials li a span": {
+      "transform": "translateX(10px) translateY(-50%)",
+      "opacity": "1"
+    },
+    ".dsn-socials li a i": {
+      "transform": "scale(0)"
+    },
+    ".dsn-socials li a span:not(.dsn-icon)": {
+      "transform": "matrix(1, 0, 0, 1, 0, -20)",
+      "opacity": "1"
+    },
+    ".dsn-socials li a": {
+      "transform": "translate(-50%, -50%) scale(1)",
+      "opacity": "1"
+    },
+    ".type-p-nav .dsn-pagination .page-numbers:not(.next):not(.prev).current, .type-p-nav .dsn-pagination .page-numbers:not(.next):not(.prev)": {
+      "backgroundColor": "var(--assistant-color)",
+      "color": "var(--theme-color-font, var(--heading-color))"
+    },
+    ".type-p-nav .dsn-pagination .next, .type-p-nav .dsn-pagination .prev": {
+      "transform": "scale(0.7)"
+    },
+    ".type-p-nav .dsn-pagination .next svg, .type-p-nav .dsn-pagination .prev svg": {
+      "opacity": "0"
+    },
+    ".type-p-nav .dsn-pagination .next span, .type-p-nav .dsn-pagination .prev span": {
+      "transform": "translateX(0px) translateY(2px)"
+    },
+    ".header-architecture .socials li a i": {
+      "transform": "scale(0)"
+    },
+    ".header-architecture .socials li a span": {
+      "transform": "matrix(1, 0, 0, 1, 0, -25)",
+      "opacity": "1"
+    },
+    ".header-architecture .socials li a": {
+      "transform": "translate(-50%, -50%) scale(1)",
+      "opacity": "1"
+    },
+    ".back-to-top": {
+      "backgroundColor": "rgb(34, 34, 34)",
+      "transform": "translateY(-5px)"
+    },
+    ".info-item a": {
+      "borderColor": "rgb(156, 123, 26)"
+    },
+    ".quote-form .btn-submit": {
+      "backgroundColor": "rgb(156, 123, 26)"
+    },
+    ".thankyou-card a.btn-back": {
+      "backgroundColor": "rgb(156, 123, 26)"
+    },
+    ".me-bio-cta": {
+      "opacity": "0.45"
+    },
+    ".me-hq-section .me-hq-img img": {
+      "transform": "scale(1.03)",
+      "opacity": "0.8"
+    },
+    ".me-cta-btn": {
+      "backgroundColor": "transparent",
+      "color": "rgb(26, 26, 26)"
+    },
+    ".back-to-top svg": {
+      "transform": "rotate(-90deg) translateX(3px)"
+    },
+    ".lang-switcher-item .lang-inactive": {
+      "color": "currentcolor"
+    },
+    ".dd-tab": {
+      "backgroundColor": "rgb(26, 26, 26)",
+      "color": "rgb(255, 255, 255)",
+      "borderColor": "rgb(26, 26, 26)"
+    },
+    ".brand__item-2": {
+      "boxShadow": "rgba(203, 168, 69, 0.35) 0px 4px 16px"
+    },
+    ".accordion-toggle-brand": {
+      "backgroundColor": "rgb(203, 168, 69)",
+      "transform": "scale(1.1)"
+    },
+    ".img-wrap": {
+      "transform": "translateY(-6px)",
+      "boxShadow": "rgb(203, 168, 69) 0px 0px 0px 3px, rgba(0, 0, 0, 0.22) 0px 25px 50px"
+    },
+    ".img-wrap .img-wrap-shot img": {
+      "transform": "scale(1.06)"
+    },
+    ".accordion-toggle": {
+      "backgroundColor": "rgb(203, 168, 69)",
+      "transform": "scale(1.1)"
+    },
+    ".lf-svc-card .lf-svc-badge": {
+      "backgroundColor": "rgba(255, 255, 255, 0.12)",
+      "color": "rgb(255, 255, 255)",
+      "borderColor": "rgba(203, 168, 69, 0.5)"
+    },
+    ".lf-svc-card .lf-svc-title, .lf-svc-card .lf-svc-desc, .lf-svc-card .lf-svc-arrow": {
+      "color": "rgba(255, 255, 255, 0.9)"
+    },
+    ".lf-svc-card .lf-svc-tags li": {
+      "backgroundColor": "rgba(255, 255, 255, 0.12)",
+      "color": "rgba(255, 255, 255, 0.7)"
+    },
+    ".lf-svc-card .lf-svc-icon-tile": {
+      "backgroundColor": "rgba(203, 168, 69, 0.22)"
+    },
+    ".lf-svc-card .lf-svc-icon-big": {
+      "color": "rgb(203, 168, 69)"
+    },
+    ".lf-svc-card .lf-svc-arrow": {
+      "backgroundColor": "rgba(255, 255, 255, 0.1)",
+      "transform": "translate(4px, -4px)",
+      "borderColor": "rgb(203, 168, 69)"
+    },
+    ".footer-seo-col-lorit ul li a": {
+      "color": "rgb(203, 168, 69)"
+    },
+    ".eapps-widget .eapps-widget-toolbar": {
+      "opacity": "1"
+    },
+    ".eapps-widget .eapps-widget-toolbar-panel": {
+      "opacity": "1"
+    },
+    ".eapps-widget-toolbar-panel-share .eapps-widget-toolbar-panel-share-block": {
+      "opacity": "1"
+    },
+    ".eapps-widget-toolbar-panel-share-block": {
+      "opacity": "1"
+    },
+    ".eapps-widget-toolbar-panel-share-block-actions-item": {
+      "backgroundColor": "rgb(250, 250, 250)"
+    },
+    ".eui-popover-content-item": {
+      "backgroundColor": "rgb(250, 250, 250)"
+    },
+    ".eui-slider-dots-numbers .eui-slider-dots-item": {
+      "transform": "scale(1)",
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-header-user-picture": {
+      "opacity": "0.95"
+    },
+    ".eapps-instagram-feed-header-follow-button": {
+      "opacity": "0.1"
+    },
+    ".eapps-instagram-feed-posts-slider-nav": {
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-posts-grid-load-more, .eapps-instagram-feed-posts-grid-load-more:focus": {
+      "backgroundColor": "rgb(69, 161, 248)"
+    },
+    ".eapps-instagram-feed-posts-item a, .eapps-instagram-feed-posts-item a": {
+      "color": "rgb(0, 53, 105)"
+    },
+    ".eapps-instagram-feed-posts-item-user-image": {
+      "opacity": "0.95"
+    },
+    ".eapps-instagram-feed-posts-item-content .eui-item-text-see-more": {
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-posts-item-template-tile .eapps-instagram-feed-posts-item-overlay-hover, .eapps-instagram-feed-posts-item-with-data.eapps-instagram-feed-posts-item-template-tile .eapps-instagram-feed-posts-item-overlay": {
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-posts-item-with-data.eapps-instagram-feed-posts-item-template-tile .eapps-instagram-feed-posts-item-content": {
+      "transform": "translateY(0px)"
+    },
+    ".eapps-instagram-feed-posts-item-with-data.eapps-instagram-feed-posts-item-template-tile .eapps-instagram-feed-posts-item-image": {
+      "transform": "scale(1.1) translate(-50%, -50%)"
+    },
+    ".eapps-instagram-feed-posts-item-with-data.eapps-instagram-feed-posts-item-template-tile .eapps-instagram-feed-posts-item-image-icon": {
+      "opacity": "0"
+    },
+    ".eapps-instagram-feed-popup-close, .eapps-instagram-feed-popup-close:focus": {
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-popup-item .eapps-instagram-feed-posts-item-user-follow-link a, .eapps-instagram-feed-popup-item .eapps-instagram-feed-posts-item-user-follow-link a": {
+      "color": "rgb(56, 151, 240)"
+    },
+    "a.eapps-instagram-feed-popup-item-cta-button": {
+      "color": "rgb(56, 151, 240)",
+      "opacity": "0.9"
+    },
+    ".eapps-instagram-feed-popup-item-cta-highlighted .eapps-instagram-feed-popup-item-cta-button": {
+      "backgroundColor": "rgb(69, 161, 248)",
+      "color": "rgb(255, 255, 255)"
+    },
+    ".eapps-instagram-feed-popup-item-text a, .eapps-instagram-feed-popup-item-text a": {
+      "color": "rgb(0, 53, 105)"
+    },
+    "a.eapps-instagram-feed-popup-item-text-author, a.eapps-instagram-feed-popup-item-text-author": {
+      "color": "rgb(0, 0, 0)"
+    },
+    ".eapps-instagram-feed-popup-item-comments-item-text a, .eapps-instagram-feed-popup-item-comments-item-text a": {
+      "color": "rgb(0, 53, 105)"
+    },
+    ".eapps-instagram-feed-popup-item-media-carousel .eapps-instagram-feed-popup-item-media-carousel-arrow:not(.eapps-instagram-feed-popup-item-media-carousel-arrow-disabled), .eapps-instagram-feed-popup-item-media-carousel:focus .eapps-instagram-feed-popup-item-media-carousel-arrow:not(.eapps-instagram-feed-popup-item-media-carousel-arrow-disabled)": {
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-popup-item-media-carousel-arrow, .eapps-instagram-feed-popup-item-media-carousel-arrow:focus": {
+      "transform": "scaleY(0.9)"
+    },
+    ".eapps-instagram-feed-popup-item-media-carousel .eapps-instagram-feed-popup-item-media-carousel-pagination": {
+      "opacity": "1"
+    },
+    ".eapps-instagram-feed-popup-item-media-carousel-pagination-item": {
+      "backgroundColor": "rgba(255, 255, 255, 0.8)"
+    },
+    ".wct-path-card": {
+      "backgroundColor": "rgba(203, 168, 69, 0.08)",
+      "color": "rgba(106, 93, 93, 0.62)",
+      "transform": "translateY(-3px)",
+      "borderColor": "rgb(203, 168, 69)"
+    },
+    ".wct-path-card .wct-arrow": {
+      "color": "rgb(203, 168, 69)",
+      "transform": "translateX(4px)"
+    },
+    ".lf-svc-cluster-links a": {
+      "backgroundColor": "rgba(203, 168, 69, 0.1)",
+      "color": "rgb(156, 123, 26)",
+      "borderColor": "rgb(203, 168, 69)"
+    },
+    ".lf-svc-card .lf-svc-cluster-links a": {
+      "color": "rgba(255, 255, 255, 0.5)",
+      "borderColor": "rgba(255, 255, 255, 0.2)"
+    },
+    "#eapps-instagram-feed-1 a.eapps-instagram-feed-header-follow-button, #eapps-instagram-feed-1 a.eapps-instagram-feed-header-follow-button": {
+      "backgroundColor": "rgb(0, 149, 246)"
+    },
+    "#eapps-instagram-feed-1 .eapps-instagram-feed-posts-item, #eapps-instagram-feed-1 .eapps-instagram-feed-posts-item-content, #eapps-instagram-feed-1 .eapps-instagram-feed-posts-item-text, #eapps-instagram-feed-1 .eapps-instagram-feed-posts-item a, #eapps-instagram-feed-1 .eapps-instagram-feed-posts-item a": {
+      "color": "rgb(0, 0, 0)"
+    },
+    "#eapps-instagram-feed-1 .eapps-instagram-feed-posts-item-content a, #eapps-instagram-feed-1 .eapps-instagram-feed-posts-item-content a": {
+      "color": "rgb(0, 53, 107)"
+    },
+    "#eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item, #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item a, #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item a": {
+      "color": "rgb(0, 0, 0)"
+    },
+    "#eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item-text a:not(.eapps-instagram-feed-popup-item-text-author), #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item-text a:not(.eapps-instagram-feed-popup-item-text-author), #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item-comments-item-text a, #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item-comments-item-text a": {
+      "color": "rgb(0, 53, 105)"
+    },
+    "#eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item .eapps-instagram-feed-posts-item-user-follow-link a, #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item .eapps-instagram-feed-posts-item-user-follow-link a": {
+      "color": "rgb(56, 151, 240)"
+    },
+    "#eapps-instagram-feed-popup-1 a.eapps-instagram-feed-popup-item-cta-button, #eapps-instagram-feed-popup-1 a.eapps-instagram-feed-popup-item-cta-button": {
+      "color": "rgb(56, 151, 240)"
+    },
+    "#eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item-cta-highlighted a.eapps-instagram-feed-popup-item-cta-button, #eapps-instagram-feed-popup-1 .eapps-instagram-feed-popup-item-cta-highlighted a.eapps-instagram-feed-popup-item-cta-button": {
+      "backgroundColor": "rgb(56, 151, 240)",
+      "color": "rgb(255, 255, 255)"
+    }
+  },
+  "cssVariables": {
+    "--font-code": "Menlo, monaco, Consolas, Lucida Console, monospace",
+    "--font-pre": "\"Satisfy\", cursive",
+    "--font-size-base": "15px",
+    "--font-size-h1": "40px",
+    "--font-size-h2": "35px",
+    "--font-size-h3": "30px",
+    "--font-size-h4": "25px",
+    "--font-size-h5": "22px",
+    "--font-size-h6": "16px",
+    "--font-weight-heading": "600",
+    "--font-weight-body": "500"
+  },
+  "externalFonts": [
+    "https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;400;500&display=swap",
+    "https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Satisfy&display=swap"
+  ],
+  "portSectionStyles": [
+    {
+      "index": 0,
+      "heading": "Site header / navigation (port into Navigation.astro)",
+      "elements": [
+        {
+          "tag": "a",
+          "cls": "custom-logo-link",
+          "color": "rgb(92, 92, 92)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "img",
+          "cls": "custom-logo",
+          "color": "rgb(92, 92, 92)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Home",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Services",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "About Me",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Imprint",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Contact",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Blog",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "li",
+          "cls": "nav-item",
+          "text": "DE · EN",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.2)",
+          "border": "1px solid rgba(255, 255, 255, 0.2)",
+          "borderRadius": "40px",
+          "fontSize": "16.5px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "cls": "lang-inactive",
+          "text": "DE",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "16.5px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h5",
+          "cls": "sm-title-block",
+          "text": "Headquarters",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "h5",
+          "cls": "sm-title-block",
+          "text": "Contact",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "cls": "link-hover",
+          "text": "+43 677 63686221",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "cls": "link-hover",
+          "text": "hello@lorenzo-it.com",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h5",
+          "cls": "sm-title-block",
+          "text": "Process",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "heading": "Professional website from €900",
+      "elements": [
+        {
+          "tag": "h2",
+          "cls": "lf-pricing-title",
+          "text": "Professional website from €900",
+          "color": "rgb(26, 26, 26)",
+          "fontSize": "36px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "svg",
+          "color": "rgba(0, 0, 0, 0.75)",
+          "border": "1px solid rgba(203, 168, 69, 0.4)",
+          "borderRadius": "50%",
+          "width": 18,
+          "height": 18,
+          "viewBox": "0 0 24 24",
+          "fontSize": "12.75px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-pricing-compare",
+          "text": "Why not an agency or website b",
+          "color": "rgb(26, 26, 26)",
+          "border": "1px solid rgba(0, 0, 0, 0.12)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-pricing-compare-head",
+          "text": "Agency / Builder",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.1)",
+          "fontSize": "11.7px",
+          "fontWeight": "800"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-pricing-compare-head",
+          "text": "LF IT Services",
+          "color": "rgb(26, 26, 26)",
+          "border": "1px solid rgba(0, 0, 0, 0.1)",
+          "fontSize": "11.7px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgba(0, 0, 0, 0.45)",
+          "width": 15,
+          "height": 15,
+          "viewBox": "0 0 24 24",
+          "fontSize": "11.7px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(26, 26, 26)",
+          "width": 15,
+          "height": 15,
+          "viewBox": "0 0 24 24",
+          "fontSize": "11.7px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-pricing-card",
+          "text": "from\n                €900\n    ",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgb(26, 26, 26)",
+          "border": "3px solid rgb(203, 168, 69)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "cls": "button",
+          "text": "Request a quote",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "30px",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "icon",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgb(255, 255, 255)",
+          "borderRadius": "50%",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgba(255, 255, 255, 0.7)",
+          "width": 15,
+          "height": 15,
+          "viewBox": "0 0 24 24",
+          "fontSize": "10.8px",
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "heading": "Starting fresh or improving what you have? Find out in 2 minutes.",
+      "elements": [
+        {
+          "tag": "h2",
+          "cls": "wct-title",
+          "text": "Starting fresh or improving wh",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "45px",
+          "fontWeight": "800"
+        },
+        {
+          "tag": "div",
+          "cls": "wct-stat-sep",
+          "color": "rgb(255, 255, 255)",
+          "backgroundColor": "rgba(255, 255, 255, 0.15)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "cls": "wct-path-card",
+          "text": "I need a website\n             ",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "backgroundColor": "rgba(255, 255, 255, 0.03)",
+          "border": "2px solid rgba(4, 4, 4, 0.26)",
+          "borderRadius": "14px",
+          "fontSize": "12.75px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "svg",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "width": 22,
+          "height": 22,
+          "viewBox": "0 0 24 24",
+          "fontSize": "12.75px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "cls": "wct-path-card",
+          "text": "I'm unhappy with my site\n     ",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "backgroundColor": "rgba(255, 255, 255, 0.03)",
+          "border": "2px solid rgba(4, 4, 4, 0.26)",
+          "borderRadius": "14px",
+          "fontSize": "12.75px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "cls": "wct-path-card",
+          "text": "I need an online shop\n        ",
+          "color": "rgba(9, 9, 9, 0.62)",
+          "backgroundColor": "rgba(255, 255, 255, 0.03)",
+          "border": "2px solid rgba(4, 4, 4, 0.26)",
+          "borderRadius": "14px",
+          "fontSize": "12.75px",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "heading": "I AM  LORENZO",
+      "elements": [
+        {
+          "tag": "h2",
+          "cls": "title-lg",
+          "text": "I AM  LORENZO",
+          "color": "rgba(0, 0, 0, 0)",
+          "fontSize": "90px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "h3",
+          "cls": "about-subtitle",
+          "text": "your direct IT partner",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "55px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "img",
+          "cls": "lf-about-photo",
+          "color": "rgb(92, 92, 92)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "ul",
+          "cls": "lf-about-facts",
+          "text": "IT · DE · ENworking languages\n",
+          "color": "rgb(92, 92, 92)",
+          "border": "1px solid rgba(0, 0, 0, 0.1)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "lf-footer-badge-ring",
+          "text": "AI",
+          "color": "rgb(203, 168, 69)",
+          "border": "1px solid rgba(203, 168, 69, 0.5)",
+          "borderRadius": "50%",
+          "fontSize": "9.75px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(92, 92, 92)",
+          "fill": "rgb(66, 133, 244)",
+          "width": 52,
+          "height": 17,
+          "viewBox": "0 0 74 24",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "cls": "button",
+          "text": "More About Me",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(233, 233, 233)",
+          "borderRadius": "30px",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "icon",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(233, 233, 233)",
+          "borderRadius": "50%",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "heading": "Selected Projects",
+      "elements": [
+        {
+          "tag": "h2",
+          "cls": "title",
+          "text": "Selected Projects",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "65px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-laptop-screen",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(11, 11, 12)",
+          "borderRadius": "14px",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "lf-laptop-notch",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(0, 0, 0)",
+          "borderRadius": "0px 0px 4px 4px",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "img",
+          "color": "rgb(92, 92, 92)",
+          "borderRadius": "3px",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "lf-laptop-notch-base",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(154, 154, 154)",
+          "borderRadius": "0px 0px 6px 6px",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h3",
+          "text": "California Robotics",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "h3",
+          "text": "Mein Alpeadria",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "h3",
+          "text": "Sir Ferdinand",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "15px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "cls": "button",
+          "text": "View more projects",
+          "color": "rgb(0, 0, 0)",
+          "borderRadius": "30px",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "icon",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(233, 233, 233)",
+          "borderRadius": "50%",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(92, 92, 92)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 12,
+          "height": 12,
+          "viewBox": "0 0 384 512",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "heading": "Services",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "lf-services-header",
+          "text": "What I Do\n        Services",
+          "color": "rgb(26, 26, 26)",
+          "border": "1px solid rgba(0, 0, 0, 0.1)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h2",
+          "cls": "title",
+          "text": "Services",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "65px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-card",
+          "text": "Web Design            \n       ",
+          "color": "rgb(26, 26, 26)",
+          "border": "3px solid rgb(203, 168, 69)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-icon-tile",
+          "color": "rgb(26, 26, 26)",
+          "backgroundColor": "rgba(203, 168, 69, 0.14)",
+          "borderRadius": "18px",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(184, 145, 47)",
+          "fill": "rgb(184, 145, 47)",
+          "width": 36,
+          "height": 36,
+          "viewBox": "0 -960 960 960",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-badge",
+          "text": "Web Design",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.08)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9px",
+          "fontWeight": "800"
+        },
+        {
+          "tag": "a",
+          "text": "Web Design\n& Development",
+          "color": "rgb(26, 26, 26)",
+          "fontSize": "17.25px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "UI/UX Design",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Responsive Layouts",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "PHP & CMS",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "SEO Optimisation",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "Shopify",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9.3px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "text": "PHP",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9.3px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "text": "SEO",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9.3px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "span",
+          "cls": "lf-svc-arrow",
+          "color": "rgb(26, 26, 26)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "borderRadius": "50%",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(26, 26, 26)",
+          "width": 14,
+          "height": 14,
+          "viewBox": "0 0 24 24",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-card",
+          "text": "Software & E-Commerce         ",
+          "color": "rgb(26, 26, 26)",
+          "border": "3px solid rgb(203, 168, 69)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-badge",
+          "text": "Software & E-Commerce",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.08)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9px",
+          "fontWeight": "800"
+        },
+        {
+          "tag": "a",
+          "text": "Software\n& E-Commerce",
+          "color": "rgb(26, 26, 26)",
+          "fontSize": "17.25px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "PHP & SQL",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Shopify",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "API Integrations",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Business Automation",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-card",
+          "text": "AI Solutions            \n     ",
+          "color": "rgb(26, 26, 26)",
+          "border": "3px solid rgb(203, 168, 69)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-badge",
+          "text": "AI Solutions",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.08)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9px",
+          "fontWeight": "800"
+        },
+        {
+          "tag": "a",
+          "text": "AI\nSolutions",
+          "color": "rgb(26, 26, 26)",
+          "fontSize": "17.25px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "OpenAI Integration",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Workflow Automation",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "AI Chatbots",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Data Processing",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "AI for Business",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9.3px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-card",
+          "text": "IT Consulting            \n    ",
+          "color": "rgb(26, 26, 26)",
+          "border": "3px solid rgb(203, 168, 69)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "lf-svc-badge",
+          "text": "IT Consulting",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0.08)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9px",
+          "fontWeight": "800"
+        },
+        {
+          "tag": "a",
+          "text": "IT\nConsulting",
+          "color": "rgb(26, 26, 26)",
+          "fontSize": "17.25px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Infrastructure Planning",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Digital Transformation",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Technical Advisory",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "li",
+          "text": "Server & IIS",
+          "color": "rgba(0, 0, 0, 0.55)",
+          "backgroundColor": "rgba(0, 0, 0, 0.06)",
+          "fontSize": "9px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "SEO Audit",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9.3px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "text": "Multilingual SEO",
+          "color": "rgba(0, 0, 0, 0.4)",
+          "border": "1px solid rgba(0, 0, 0, 0.15)",
+          "fontSize": "9.3px",
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "heading": "From the Blog",
+      "elements": [
+        {
+          "tag": "h2",
+          "cls": "title",
+          "text": "From the Blog",
+          "color": "rgb(17, 17, 17)",
+          "fontSize": "48px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "cls": "button",
+          "text": "Read the blog",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderRadius": "30px",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "icon",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderRadius": "50%",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(92, 92, 92)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 12,
+          "height": 12,
+          "viewBox": "0 0 384 512",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "heading": "Got a\nproject?",
+      "elements": [
+        {
+          "tag": "div",
+          "cls": "tob-box",
+          "text": "Got a\nproject?\n\n              ",
+          "color": "rgb(217, 217, 217)",
+          "border": "1px solid rgb(55, 55, 55)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h2",
+          "cls": "title",
+          "text": "Got a\nproject?",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "65px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "cls": "button",
+          "text": "Let's talk!",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderRadius": "30px",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "icon",
+          "color": "rgb(92, 92, 92)",
+          "backgroundColor": "rgb(243, 243, 243)",
+          "borderRadius": "50%",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(92, 92, 92)",
+          "fill": "rgb(0, 0, 0)",
+          "width": 12,
+          "height": 12,
+          "viewBox": "0 0 384 512",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h6",
+          "cls": "mb-10",
+          "text": "Email",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "13px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "cls": "text-upper",
+          "text": "hello@lorenzo-it.com",
+          "color": "rgb(255, 255, 255)",
+          "border": "1px solid rgba(156, 123, 26, 0.35)",
+          "fontSize": "15px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "h6",
+          "cls": "mb-10",
+          "text": "Phone",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "13px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "a",
+          "cls": "text-upper",
+          "text": "+43 677 63686221",
+          "color": "rgb(255, 255, 255)",
+          "border": "1px solid rgba(156, 123, 26, 0.35)",
+          "fontSize": "15px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "h6",
+          "cls": "mb-10",
+          "text": "Headquarters",
+          "color": "rgb(255, 255, 255)",
+          "fontSize": "13px",
+          "fontWeight": "600"
+        },
+        {
+          "tag": "div",
+          "cls": "footer-seo-wrapper-lorit",
+          "text": "Services\n                     ",
+          "color": "rgb(217, 217, 217)",
+          "backgroundColor": "rgb(17, 17, 17)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "div",
+          "cls": "footer-seo-grid-lorit",
+          "text": "Services\n                     ",
+          "color": "rgb(217, 217, 217)",
+          "border": "1px solid rgba(255, 255, 255, 0.08)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "h4",
+          "text": "Services",
+          "color": "rgb(85, 85, 85)",
+          "fontSize": "9.3px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "Web Design",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Software & E-Commerce",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "AI Solutions",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "IT Consulting",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Shopify",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "h4",
+          "text": "EXPERTISE",
+          "color": "rgb(85, 85, 85)",
+          "fontSize": "9.3px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Oesterreich",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Shopify Agentur",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "PHP Development",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "SEO Audit",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "SEO Multilingual",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "AI for Business",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "h4",
+          "text": "Locations",
+          "color": "rgb(85, 85, 85)",
+          "fontSize": "9.3px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Klagenfurt",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Kärnten",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Villach",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign St. Veit a. d. Glan",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Graz",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Wien / Vienna",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Webdesign Salzburg",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "h4",
+          "text": "Industries",
+          "color": "rgb(85, 85, 85)",
+          "fontSize": "9.3px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "a",
+          "text": "Hospitality & Tourism",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Retail & E-Commerce",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Professional Services",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Manufacturing & B2B",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "a",
+          "text": "Medical & Healthcare",
+          "color": "rgb(170, 170, 170)",
+          "fontSize": "11.25px"
+        },
+        {
+          "tag": "h4",
+          "text": "Blog",
+          "color": "rgb(85, 85, 85)",
+          "fontSize": "9.3px",
+          "fontWeight": "700"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "heading": "Site footer (port into Footer.astro)",
+      "elements": [
+        {
+          "tag": "a",
+          "text": "Imprint",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Blog",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "text": "Contact",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "span",
+          "cls": "lf-footer-badge-ring",
+          "text": "AI",
+          "color": "rgb(203, 168, 69)",
+          "border": "1px solid rgba(203, 168, 69, 0.5)",
+          "borderRadius": "50%",
+          "fontSize": "9.75px",
+          "fontWeight": "700"
+        },
+        {
+          "tag": "svg",
+          "color": "rgb(92, 92, 92)",
+          "fill": "rgb(66, 133, 244)",
+          "width": 52,
+          "height": 17,
+          "viewBox": "0 0 74 24",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "a",
+          "cls": "custom-logo-link",
+          "color": "rgb(92, 92, 92)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        },
+        {
+          "tag": "img",
+          "cls": "custom-logo",
+          "color": "rgb(92, 92, 92)",
+          "fontSize": "15px",
+          "fontWeight": "500"
+        }
+      ]
+    }
+  ],
+  "imageTreatments": [],
+  "floatingOverlays": [],
+  "positionedOverlays": [],
+  "captureViewport": 1920,
+  "hiddenImages": [
+    "https://lorenzo-it.com/assets/img/logolfw.png",
+    "https://lorenzo-it.com/assets/img/new/tuttifrutti.png",
+    "https://lorenzo-it.com/assets/img/new/ferdinand.png",
+    "https://lorenzo-it.com/assets/img/new/lignano3.png",
+    "https://lorenzo-it.com/assets/img/new/mgcanna2.png",
+    "https://lorenzo-it.com/assets/img/new/thalheim.png",
+    "https://lorenzo-it.com/assets/img/new/designc2.png",
+    "https://lorenzo-it.com/assets/img/new/logotwintown.png",
+    "https://lorenzo-it.com/assets/img/new/sartoria.png",
+    "https://lorenzo-it.com/assets/img/new/alpinglaz.png",
+    "https://lorenzo-it.com/assets/img/new/klagenfurt.png",
+    "https://lorenzo-it.com/assets/img/new/logo_alpeadria_high_res_dark.png",
+    "https://lorenzo-it.com/assets/img/new/innomatic.png",
+    "https://lorenzo-it.com/assets/img/new/oneforall.png",
+    "https://lorenzo-it.com/assets/img/new/gorizia3.png",
+    "https://lorenzo-it.com/assets/img/new/ischia.png",
+    "https://lorenzo-it.com/assets/img/new/gioconda.png",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-cph2-1.cdninstagram.com%2Fv%2Ft51.82787-19%2F731037387_18031464179646025_4266863105891514573_n.jpg%3Fstp%3Ddst-jpg_e0_s150x150_tt6%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MjkuYzIifQ%26_nc_ht%3Dscontent-cph2-1.cdninstagram.com%26_nc_cat%3D101%26_nc_oc%3DQ6cZ2gF3e8NabnRXP66pyEDtxjI1TCmyg_Y6SfePeEJpzX3HQj5p5EYI4GsYKDK2D6s6ijk%26_nc_ohc%3DQXgM1-q2ThYQ7kNvwF_Y20N%26_nc_gid%3D-GZ9KsvpYcJNWoxiWmEgNg%26edm%3DACWDqb8BAAAA%26ccb%3D7-5%26ig_cache_key%3DGMu_kitJPjVphQ9AAM044lNj8TY7bmNDAQAB1501500j-ccb7-5%26oh%3D00_AQHvu5VSNsR_8cEvWoq-IwsiTmrfaKjOIDCXDUXRofsQSQ%26oe%3D6A94ED08%26_nc_sid%3Dee9879",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F787716401_18048257306646025_2827708398761058528_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26ig_cache_key%3DMzk3MjI3NTU2NzczMTk1MzE1NA%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3D_qZGRTfFg7UQ7kNvwH2ts_V%26_nc_oc%3DAdqUrnZNNUXjHmFe6Zh2l7hoGCnedswrwCVIkZrqHk4Kl2h85zcIcCugI_vbBc0p8U4%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DhVuv2CXtFWdswAG9mdL2HQ%26_nc_tpa%3DQ5bMBQIhR-Ghtw9zLBn4s2wHAMk9PD6EpMU7CLGdZSb8y7CVFDnOoRe35nvdAWODKxmYILDN5jLJoJVJ%26oh%3D00_AQEciOaY-EsK-lyrQXw8SEF-v_a-YCX9uNREy0toXOSzXQ%26oe%3D6A94F87E",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax7-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F785926481_18047871203646025_1266059908776153024_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D105%26ig_cache_key%3DMzk3MDg1NjE1MjI4NTA5MTU4MA%253D%253D.3-ccb7-5%26ccb%3D7-5%26_nc_sid%3Da54f6b%26efg%3DeyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uRkVFRC5DMyJ9%26_nc_ohc%3DxHG6E6jtyeUQ7kNvwGpftgn%26_nc_oc%3DAdodEap4OB6CCDQIo_tWVXgGBOmFkI8E_gjJbdwj9ELD-YReeiXYtbkiT2nbPDePC34%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax7-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DhVuv2CXtFWdswAG9mdL2HQ%26_nc_tpa%3DQ5bMBQIsrrVhsTO8wpWrz4GsJBS67DwllsT4vSOyi3qpLTk9gg1qcqPDCWw4A281YxgoVovmG2gRHhJs%26oh%3D00_AQEF4lGyuZfmbg_Nw2j0Fz_9OmKyzUiirVvc_avIzjFbxg%26oe%3D6A94E11E",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax7-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F779167840_18047101622646025_4599672880827938933_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D101%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DdVQqzNY_qx8Q7kNvwF5ZIOj%26_nc_oc%3DAdqBjD55BTo1fsTTDpnvoT-2sG24H1pgBts9ph4J3xiVKezcS-xcf1m2GPT-9Sqzh48%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax7-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3Dc4miTfo5tTOweYJTNSIz3A%26_nc_tpa%3DQ5bMBQL-kdt-hqR88RvqAeaXxDo2LGvyGamUwqQq9LyWzR-58FPwwH4oaX7sOU7N1UsXcqN1_Vy8fzUb%26oh%3D00_AQEHilTFuky6YxgIVyuE7Uxi-kQ2DGMEBQk3_ww80qtnWw%26oe%3D6A8F1E82",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F775183775_18046737521646025_4502283118998188875_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D100%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3Dz5LGhR52N3kQ7kNvwH8PCi9%26_nc_oc%3DAdr1Nz_wCy59FnVmKnz18hPCmrMqABMdW_IT1tiZ5hcj-QZDdxMkfZX9PEA5x7qcTZQ%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DZiWQfPFgv1UyC3f6WGHUzg%26_nc_tpa%3DQ5bMBQJULEejPsS-JasQ8_bgX7S0hhdBD5tSfINORhDObuH7Mve0wrjwRoHx4Pheyu6aPzXAmY4T7bBp%26oh%3D00_AQGah_pOcR-tepjsegcM740ntBNyTJRRWzRHwm9X8qpgKQ%26oe%3D6A8C5700",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F775106623_18046071587646025_234206181959645811_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D104%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DJ4TIOH__4-IQ7kNvwHgM791%26_nc_oc%3DAdqpSBxXeSE06DE3MkOBC9NGRKfT9zfXV5ZtjnXQXAP1LkZrn65llU1-siZ_0ZQEhps%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3D0nTUtFjsr273ZsJtb6mDyw%26_nc_tpa%3DQ5bMBQI5lQ-2MOvZu7kuNEGjFHSIF8bRHw6pnr282PtRH0VVLqw63kuXz-5oaBXq1YdkpLR0Lp1Ut3RV%26oh%3D00_AQFaztuiwktua18uq52B4DCbQ-XyqzOeLYI-etqSJ0nhXA%26oe%3D6A8950A0",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F769385861_18045155822646025_7036666063413449407_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D104%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DyeipMF3dzRcQ7kNvwGVF-qw%26_nc_oc%3DAdoQ1JmefYnFLp2TxJoFV5b3AIVloshT-AfCRtnPSIwp4PTvtvHg5pGg3BOAcvBKX30%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DXweA7b8wd8G-xdvYBhxvYQ%26_nc_tpa%3DQ5bMBQKg7ZvcGRD4PW3CuRvP-fOnnwMZgX_B2MqYwWfM43zfml-jXdmeBYJ_a8NEmyL2LWTBwxGC1WHu%26oh%3D00_AQF__i4CsbxqDkCjnL5Egs83-xtbxLCkl_Js7SB_AbFwZA%26oe%3D6A8637AE",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F766121968_18044833829646025_8481334694434233787_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D100%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DS7DSxmPyEUoQ7kNvwEoyWxr%26_nc_oc%3DAdqoH59k9xqe7fgFrklaIAmCJyqQOZdxTm_6POO4bYS8X_xOJkBk4pB0vsYQm78l45g%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DXweA7b8wd8G-xdvYBhxvYQ%26_nc_tpa%3DQ5bMBQL1p1PRI7SIo4Ipo-XCmLtYxk9qOekHeE7E1Y8i7gLsozr_VJtnDfg94AWmgvmOOmXbGux6d2ap%26oh%3D00_AQGOz7-MImf1xQuXIohumTXYdmy9lVYi4syyi3n1eUadUw%26oe%3D6A86555A",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F765897741_18043921445646025_5268640830773506705_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3D_AOMwkggT8YQ7kNvwGwtELJ%26_nc_oc%3DAdodspHI8dPloGCi_svrKK8DPYwB76158fNSRJN_M3OGDkyouNrbcMBepvxx_hWyOqA%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DbQbilCgFA0CZS07Dr8khXw%26_nc_tpa%3DQ5bMBQLjUeyT2QP7YlvBrnBJIabWaVe7lxlhkCUqWRJ0F0CHO8KpuL_nN4GsWxp7vqOWGi-ztYWhjdQD%26oh%3D00_AQExU2EZydcUJNIPNJR2DG0VDGY5YQtfFgDA41Wm1Pnggg%26oe%3D6A8097A8",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F766052166_18043210850646025_457358879855772765_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D106%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DB7Fqhdd138UQ7kNvwG8tSW3%26_nc_oc%3DAdoctA88L2vqekK_BZzSIi7Wvf6elJZ_qw-HCXDcAQdXf8Urp4jgULaYL1PLNsgnJ60%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3D7GvfdnMVbJtXDf1uRCbv_A%26_nc_tpa%3DQ5bMBQF0CQnd5HGuPwBbxdbc3tavJAFIHx4pKFM20gfyFSDWUij3GsPvpEQKnLUnnj-xw7X0Kabao6eG%26oh%3D00_AQEtjIC-ceZdaLFJ4XYAYhtABtczmRLFdECaCuKv-Hb2EQ%26oe%3D6A7D880F",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F765602187_18042952379646025_7183994202505103858_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D108%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3D0pDhG2nP-YcQ7kNvwFt_h9I%26_nc_oc%3DAdouApJPS4Xge3aALcjHk5GR4ve41VAcZxxsYvfF2n4eKqsMGKFrHacA3eP2ok3kmzo%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3De4SkL8jpo_gpewXcXmVmjQ%26_nc_tpa%3DQ5bMBQHlQZqn40y-fLyvkYLWv-BvLDGZjzRvbwbLP_xJGNX5s7-hASYPBRHAXIe90Q31u54AEB7HUgg6%26oh%3D00_AQGf4QpsUqlMYQY_ZRutj-RRF0CE3-PtxOamYaRQY5CbAQ%26oe%3D6A7AC391",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F764116119_18042673868646025_7290640125821264226_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D110%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DcmMqIWSvihAQ7kNvwGLFK_3%26_nc_oc%3DAdqCPWQDisqOXWnhu5L-WKlaCiWTWXNdZjS8YLYIU0bxGkVT669vAemZ18sYjkvO53I%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3De4SkL8jpo_gpewXcXmVmjQ%26_nc_tpa%3DQ5bMBQGPD-1QaMJDyweCRPCgiC-tYYeIMyzZbS-ky2ocnVKq5e7bUUF8Py0OeIAyc5bPHxZpUA2k9aIv%26oh%3D00_AQESApCuw_hFzFv1NptbwHQUP20CSv02UQY0dpA9-Sp_TA%26oe%3D6A7AE353",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.71878-15%2F763756642_1581309890404074_3913798824548414312_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D107%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%253D%253D%26_nc_ohc%3D00ATbXgzGj4Q7kNvwG1ao0U%26_nc_oc%3DAdro-fzvGs0E2fx1Z_3LiBH8dsLOUM_4PCGalj341rJ1l9NdDdO6Ntef9ZbNbaExu1U%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DygeTkH2ON_oJCKX4rmrJbw%26_nc_tpa%3DQ5bMBQHYKIA0GkMBalqv_YJuK9a3FClPMMa4FxCY34RGIEV6VaJFTZPY80guKS1Iodkt9fr6qxSTrgIV%26oh%3D00_AQFjy1rTpi0azJd0PDCAqxobnZh4MBNhHULexobgSdWgVA%26oe%3D6A77FE5E",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-cph2-1.cdninstagram.com%2Fv%2Ft51.82787-19%2F731037387_18031464179646025_4266863105891514573_n.jpg%3Fstp%3Ddst-jpg_e0_s150x150_tt6%26efg%3DeyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLmRqYW5nby41MjkuYzIifQ%26_nc_ht%3Dscontent-cph2-1.cdninstagram.com%26_nc_cat%3D101%26_nc_oc%3DQ6cZ2gE0LDHhBcFz5F3qGYvNXg9nR8bHCy5PSYi9MmohdZAwyYZY7Fm1lvhGxURNz__RjAk%26_nc_ohc%3DQXgM1-q2ThYQ7kNvwF_Y20N%26_nc_gid%3D5sej9if0eS5m2bK9TDMazw%26edm%3DACWDqb8BAAAA%26ccb%3D7-5%26ig_cache_key%3DGMu_kitJPjVphQ9AAM044lNj8TY7bmNDAQAB1501500j-ccb7-5%26oh%3D00_AQF1T5sLUSN9XTFDvu4Rh4WdOtAFTowhlOVSkx761psygQ%26oe%3D6A94ED08%26_nc_sid%3Dee9879",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax7-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F761545659_18042129404646025_6555163384756332262_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D101%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DGhF_6eH4TkIQ7kNvwHwWSiT%26_nc_oc%3DAdr0uub1Ao6ojraWod78KhTOLg8s5olYek_W7CO3MhW7hvLwnePOfQm7ndSoGDFGpiI%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax7-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DygeTkH2ON_oJCKX4rmrJbw%26_nc_tpa%3DQ5bMBQGgtSZ1XNY2QaxI5LkHYBiVdVfQYeW4hLDctn02HISBvBwmUbAJVBANH01cVIqjLzUdWrmDZ8A5%26oh%3D00_AQEzy9AGTAYPJlkXNAn-NEWHYs6rnZgyS2Jj0ImdBNoVTA%26oe%3D6A77FE35",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F761236890_18041683406646025_8358873772753936170_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D110%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DJ3kVx_hftcUQ7kNvwECWSg3%26_nc_oc%3DAdpqNKt6LH9mRPiYHrYSLc0QP5Ri5qp4qVkNOVODOYpSmMwzAcyRPwY0v_daoaeiQQc%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DBRICj31-CtvnmZQfMgv5ow%26_nc_tpa%3DQ5bMBQHawHxSgWvViPyn-Q-zpxil41Cij8mBETGYbJeP3WwNln6wRRaW-chcCQhfgBsc5YNGPsAfzvTa%26oh%3D00_AQEvCTgwfwBJpK21ZLHQ1Iy6iVFP21JZo_fUZKpQf20bLw%26oe%3D6A7525A1",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-2.cdninstagram.com%2Fv%2Ft51.82787-15%2F759871576_18041232551646025_446165074251644039_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D100%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3DXxpyAP0kY3AQ7kNvwGvwJZl%26_nc_oc%3DAdpAOGdeTxkykFalbUmST1jSaj24X8HpZSPYeiJ3zuB7kKkfRtj0HmoGtdjmfEeTTh8%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-2.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DBRICj31-CtvnmZQfMgv5ow%26_nc_tpa%3DQ5bMBQEDBC9KmG8ee6lXWybS6PBkjyfDmqDWLsZwb4k2vUZeKtPey7UbyWgg1Ak60XgoR9lC_GGhGvVT%26oh%3D00_AQGcxu5vGIAwvO2GAcQICQaHHN7MQ4tIpaVzd5NtG7vbKA%26oe%3D6A752DDB",
+    "https://phosphor.utils.elfsightcdn.com/?url=https%3A%2F%2Fscontent-lax3-1.cdninstagram.com%2Fv%2Ft51.82787-15%2F758400588_18040575905646025_6625038427472441593_n.jpg%3Fstp%3Ddst-jpg_e35_tt6%26_nc_cat%3D108%26ccb%3D7-5%26_nc_sid%3D18de74%26efg%3DeyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9%26_nc_ohc%3D9EV_AocAjgIQ7kNvwEtGvel%26_nc_oc%3DAdpIEa1XzoxSdRbzPMhKhKXmY46r5bPUXxPtbPiRZp_u8Y8cBLNUbzN0qcNF3VBqI5w%26_nc_zt%3D23%26_nc_ht%3Dscontent-lax3-1.cdninstagram.com%26edm%3DANo9K5cEAAAA%26_nc_gid%3DtGwNDF7aWrggo_nSYpjKJA%26_nc_tpa%3DQ5bMBQG-qH1lX1y3ObPBdaLaQjJQnXAPq2FfiL9CAVnB7ZjS0YO6ZPFLaE1EjzwS0H39ScVeRQsIs1wi%26oh%3D00_AQFDHht0MbhLNtiebtnImPKlUdl8tS9qyIOBdJpGqhxJTQ%26oe%3D6A722A3D"
+  ]
+}

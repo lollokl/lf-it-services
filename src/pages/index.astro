@@ -1,0 +1,48 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/home/Hero.astro';
+import LaunchOffer from '@/components/home/LaunchOffer.astro';
+import Diagnostic from '@/components/home/Diagnostic.astro';
+import About from '@/components/home/About.astro';
+import Portfolio from '@/components/home/Portfolio.astro';
+import Services from '@/components/home/Services.astro';
+import Clients from '@/components/home/Clients.astro';
+import BlogInsights from '@/components/home/BlogInsights.astro';
+import ContactProcess from '@/components/home/ContactProcess.astro';
+import { SITE } from '@/config/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'LF IT Services',
+  description: SITE.description,
+  url: SITE.url,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Osterwitzgasse 2-4',
+    addressLocality: 'Klagenfurt',
+    postalCode: '9020',
+    addressCountry: 'AT'
+  },
+  telephone: '+4367763686221',
+  email: 'hello@lorenzo-it.com',
+  priceRange: '€€'
+};
+---
+
+<BaseLayout
+  title={SITE.title}
+  description={SITE.description}
+  lang="de"
+  jsonLd={jsonLd}
+>
+  <Hero />
+  <LaunchOffer />
+  <Diagnostic />
+  <About />
+  <Portfolio />
+  <Services />
+  <Clients />
+  <BlogInsights />
+  <ContactProcess />
+</BaseLayout>
